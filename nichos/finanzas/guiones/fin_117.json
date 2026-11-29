@@ -1,0 +1,120 @@
+{
+  "titulo": "El tope legal que evita que te cobren de más en el arriendo",
+  "titulos_alternativos": [
+    "Cuánto es lo máximo que te pueden subir el arriendo este año",
+    "La regla de la inflación que protege el precio de tu arriendo"
+  ],
+  "tema": "Límite legal al incremento del arriendo de vivienda según la inflación del año anterior",
+  "texto_portada": "ARRIENDO ILEGAL",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu propietario no puede subirte el arriendo cuando quiera. La ley fija un límite máximo basado en la inflación del año anterior. Si te cobran más, estás regalando tu plata.",
+      "keywords": [
+        "casa",
+        "dinero"
+      ],
+      "prompt_ia": "A worried person standing in a living room looking at a rental contract document",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El incremento tiene un techo legal estricto. Si la inflación del año pasado fue del diez por ciento, ese es el máximo permitido para tu vivienda. Ningún contrato puede superar ese límite.",
+      "keywords": [
+        "inflacion",
+        "banco"
+      ],
+      "prompt_ia": "A percentage symbol graphic going up next to a stack of coins and a house key",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Límite máximo vs cobro abusivo",
+        "etiquetas": [
+          "Tope legal",
+          "Alza ilegal"
+        ],
+        "valores": [
+          10,
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Tampoco te pueden subir el precio en enero solo porque cambió el año. La ley exige que transcurran doce meses completos desde la firma o la última renovación de tu contrato.",
+      "keywords": [
+        "tiempo",
+        "presupuesto"
+      ],
+      "prompt_ia": "A wall calendar with twelve months highlighted and a clock nearby",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si pagas un millón de pesos y aceptas un alza ilegal del quince por ciento, regalas cincuenta mil pesos mensuales. Eso suma seiscientos mil pesos al año.",
+      "keywords": [
+        "calculadora",
+        "salario"
+      ],
+      "prompt_ia": "Close up of a calculator showing financial calculations next to paper money",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida anual por alza ilegal",
+        "etiquetas": [
+          "Plata regalada en doce meses"
+        ],
+        "valores": [
+          600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa la fecha de tu contrato antes de pagar de más. Suscríbete a Plata con Datos para cuidar tu dinero con datos reales.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A smiling young adult organizing financial papers peacefully at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "arriendo",
+    "inflacion",
+    "finanzas personales",
+    "derechos inquilino",
+    "ahorro",
+    "contrato de arrendamiento",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_117",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

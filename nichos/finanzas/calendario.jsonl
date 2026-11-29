@@ -283,3 +283,7 @@
 {"fecha": "2026-11-28", "hueco": "short_3", "destino": "facebook", "guion_id": "fin_115", "id": "2205550100024348", "hora": "2026-11-28T19:30:00-05:00", "anotado_en": "2026-11-28T17:27:36"}
 {"fecha": "2026-11-28", "hueco": "largo", "destino": "asignado", "guion_id": "fin_116", "hora": "18:00", "anotado_en": "2026-11-28T17:58:24"}
 {"fecha": "2026-11-28", "hueco": "largo", "destino": "youtube", "guion_id": "fin_116", "id": "m46hiO__9FY", "hora": "2026-11-28T18:00:00-05:00", "anotado_en": "2026-11-28T17:58:30"}
+{"fecha": "2026-11-29", "hueco": "short_1", "destino": "asignado", "guion_id": "fin_117", "hora": "07:30", "anotado_en": "2026-11-29T17:03:15"}
+{"fecha": "2026-11-29", "hueco": "short_2", "destino": "asignado", "guion_id": "fin_118", "hora": "12:30", "anotado_en": "2026-11-29T17:12:11"}
+{"fecha": "2026-11-29", "hueco": "short_2", "destino": "youtube", "guion_id": "fin_118", "id": "i_yD0lXztKg", "hora": "2026-11-29T12:30:00-05:00", "anotado_en": "2026-11-29T17:12:15"}
+{"fecha": "2026-11-29", "hueco": "short_2", "destino": "facebook", "guion_id": "fin_118", "id": "2351420178988000", "hora": "2026-11-29T12:30:00-05:00", "anotado_en": "2026-11-29T17:12:26"}

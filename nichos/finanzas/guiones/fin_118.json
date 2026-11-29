@@ -1,0 +1,116 @@
+{
+  "titulo": "El cobro oculto de las casas de cambio en el aeropuerto",
+  "titulos_alternativos": [
+    "Por qué pierdes plata al cambiar divisas en el aeropuerto",
+    "El truco de las casas de cambio al viajar"
+  ],
+  "tema": "Pérdida invisible por tasa de cambio abusiva en casas de cambio de aeropuertos",
+  "texto_portada": "PERDIENDO PLATA\nEN EL AEROPUERTO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "El aeropuerto se queda con parte de tu viaje. Crees que cambiar divisas allí es seguro y cómodo, pero pagas un sobreprecio sin notarlo.",
+      "keywords": [
+        "dinero",
+        "ciudad"
+      ],
+      "prompt_ia": "close up of money exchange booth counter at an international airport terminal",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Ellos anuncian cero comisión para atraerte. El truco real está en la tasa de cambio. Te venden cada dólar hasta un quince por ciento más caro que la tasa oficial.",
+      "keywords": [
+        "banco",
+        "monedas"
+      ],
+      "prompt_ia": "digital exchange rate board showing currency values in an airport",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo por dólar en pesos",
+        "etiquetas": [
+          "Tasa oficial",
+          "Aeropuerto"
+        ],
+        "valores": [
+          4000,
+          4600
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "En un cambio de cuatrocientos dólares, regalas más de doscientos mil pesos en pura comisión oculta. Ese dinero alcanzaba para varios días de transporte o comida en tu destino.",
+      "keywords": [
+        "calculadora",
+        "compras"
+      ],
+      "prompt_ia": "tourist holding passport and cash looking thoughtful in a foreign city street",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Retirar efectivo directamente en un cajero del país que visitas con tu tarjeta débito suele ser mucho más barato. Solo paga con tarjeta o cambia un mínimo en tu ciudad antes de salir.",
+      "keywords": [
+        "tarjeta",
+        "presupuesto"
+      ],
+      "prompt_ia": "person using a credit card at an automated teller machine abroad",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Protege tu bolsillo al viajar con datos reales. Sigue a Plata con Datos para cuidar tu dinero en cada decisión.",
+      "keywords": [
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "happy traveler walking confidently through an airport terminal",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "viajes",
+    "casas de cambio",
+    "aeropuerto",
+    "ahorro",
+    "tarjetas de credito",
+    "dólares"
+  ],
+  "verificacion": [],
+  "id": "fin_118",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
