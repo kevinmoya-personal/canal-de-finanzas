@@ -1,0 +1,126 @@
+{
+  "titulo": "El beneficio secreto de pagar tu impuesto predial antes",
+  "titulos_alternativos": [
+    "La rentabilidad real de pagar tus impuestos a tiempo",
+    "Por qué pagar el predial anticipado rinde tanto"
+  ],
+  "tema": "Rentabilidad del pago anticipado del impuesto predial o vehicular",
+  "texto_portada": "AHORRA EN IMPUESTOS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Pagar tus impuestos con descuento te da ganancias gigantes. Al liquidar el predial por anticipado obtienes diez por ciento de rebaja en solo dos meses. Eso supera a cualquier inversión del mercado.",
+      "keywords": [
+        "ciudad",
+        "dinero",
+        "inversion"
+      ],
+      "prompt_ia": "A high detailed shot of a city tax bill document next to shiny golden coins on a clean desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Imagina que tu impuesto predial cuesta un millón de pesos. Si pagas en enero desembolsas novecientos mil pesos. Te ahorras cien mil pesos de inmediato.",
+      "keywords": [
+        "casa",
+        "calculadora",
+        "monedas"
+      ],
+      "prompt_ia": "A cozy modern apartment house with a calculator standing beside money on a table",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo del impuesto predial",
+        "etiquetas": [
+          "Pago anticipado",
+          "Pago normal"
+        ],
+        "valores": [
+          900000,
+          1000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Esos cien mil pesos representan más del once por ciento de ganancia sobre lo invertido en sesenta días. Si anualizas ese rendimiento obtienes una rentabilidad efectiva cercana al setenta y siete por ciento.",
+      "keywords": [
+        "interes",
+        "datos",
+        "banco"
+      ],
+      "prompt_ia": "A sophisticated financial dashboard displaying high percentage yield charts",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Rentabilidad efectiva anual",
+        "etiquetas": [
+          "Rendimiento al anualizar"
+        ],
+        "valores": [
+          77
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si no tienes la plata completa vale la pena usar tu prima o mover saldo ahorrado. Ningún banco te pagará esa tasa sin asumir riesgos enormes.",
+      "keywords": [
+        "ahorro",
+        "presupuesto"
+      ],
+      "prompt_ia": "A person opening a smart banking app on smartphone with satisfied face",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa el calendario tributario de tu ciudad y asegura ese descuento hoy mismo. Suscríbete a Plata con Datos para tomar decisiones con números reales.",
+      "keywords": [
+        "tranquilidad",
+        "tiempo"
+      ],
+      "prompt_ia": "A calm person smiling while managing finances easily on a laptop in a bright room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "impuesto predial",
+    "descuento pago anticipado",
+    "finanzas personales",
+    "ahorro de dinero",
+    "rentabilidad efectiva"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "El ahorro de cien mil pesos al desembolsar novecientos mil representa una ganancia del once coma un por ciento sobre lo invertido. Además, al anualizar la tasa efectiva compuesta en seis periodos de dos meses, la rentabilidad efectiva anual es del setenta y siete por ciento (o del ochenta y nueve por ciento sobre el monto neto desembolsado), por lo que el valor de sesenta por ciento en la gráfica es erróneo."
+    }
+  ],
+  "id": "fin_121",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

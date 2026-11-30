@@ -1,0 +1,115 @@
+{
+  "titulo": "Cómo evitar el cuatro por mil entre tus cuentas",
+  "titulos_alternativos": [
+    "No pagues cuatro por mil al mover tu dinero",
+    "El truco para trasladar tu plata sin impuestos"
+  ],
+  "tema": "Exención del impuesto al cuatro por mil en transferencias entre cuentas del mismo titular",
+  "texto_portada": "EVITA EL\nCUATRO POR MIL",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Regalas dinero al mover tu plata entre tus propias cuentas. Crees que cambiar tu saldo de un banco a otro exige pagar impuestos de forma obligatoria.",
+      "keywords": [
+        "dinero",
+        "banco"
+      ],
+      "prompt_ia": "Close up of money slipping away from hands into abstract tax icons",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La norma tributaria exime del tributo a las transferencias hechas entre cuentas del mismo titular. Si ambos productos están a tu nombre, el impuesto no aplica.",
+      "keywords": [
+        "datos",
+        "salario"
+      ],
+      "prompt_ia": "Legal document showing official tax exemption stamps and green tick",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El cobro ocurre porque las entidades no cruzan esa información de forma automática. Debes tramitar la vinculación entre cuentas propias directamente en tu aplicación o sucursal.",
+      "keywords": [
+        "celular",
+        "banco"
+      ],
+      "prompt_ia": "Person interacting with mobile banking app on modern smartphone screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Al trasladar diez millones de pesos sin registrar las cuentas pierdes cuarenta mil pesos al instante. Hacer la solicitud adecuada mantiene tu capital completo.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "Financial calculator showing numbers with stacks of neat banknotes",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Impuesto en mover diez millones",
+        "etiquetas": [
+          "Sin trámite",
+          "Con exención"
+        ],
+        "valores": [
+          40000,
+          0
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Protege tus recursos con datos reales. Suscríbete a Plata con Datos para optimizar tu bolsillo cada semana.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "Happy person managing clean visual graphics of savings and personal finance",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "cuatro por mil",
+    "finanzas personales",
+    "ahorro",
+    "bancos",
+    "impuestos colombia",
+    "transferencias bancarias"
+  ],
+  "verificacion": [],
+  "id": "fin_120",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

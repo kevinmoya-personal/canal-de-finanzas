@@ -1,0 +1,218 @@
+{
+  "titulo": "El impacto oculto de cambiar la fecha de corte de tu tarjeta",
+  "titulos_alternativos": [
+    "Lo que nadie te dice sobre cambiar la fecha de corte bancaria",
+    "El peligro de mover la fecha de pago de tu tarjeta de crédito"
+  ],
+  "tema": "Impacto financiero e intereses al cambiar la fecha de corte de la tarjeta de crédito",
+  "texto_portada": "CUIDADO CON\nESTE CAMBIO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Cambiar el corte de tu tarjeta genera intereses dobles. Crees que ajustar esa fecha te dará un alivio en la quincena, pero en realidad puedes activar un cobro no planeado. Muchos usuarios llaman a su entidad financiera para cambiar el día de cierre buscando ordenar sus cuentas. Lo que pocos saben es que ese pequeño ajuste altera el periodo de facturación que está corriendo. El banco no perdona los días intermedios entre la fecha vieja y la fecha nueva. Al juntar dos periodos en un mismo mes, los intereses corrientes se recalculan sobre la totalidad de tus consumos. Si tienes compras diferidas a cuotas, el banco puede recalcular los cobros sobre días que creías exentos. Un simple trámite en la aplicación de tu entidad puede costarle a tu bolsillo miles de pesos adicionales en la siguiente factura.",
+      "keywords": [
+        "tarjeta",
+        "banco",
+        "interes"
+      ],
+      "prompt_ia": "Close up of a credit card being held over a banking app interface on a smartphone screen with financial charts in the background.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Entender el ciclo regular de tu tarjeta evita perder dinero por descuidos. El corte no es el día que debes pagar, sino la fecha en que el banco cierra el registro de tus compras mensuales. Desde ese día de cierre, tienes un plazo aproximado de quince días para realizar la consignación requerida. Si haces una compra justo al día siguiente del corte, obtienes hasta cuarenta y cinco días de financiamiento gratuito a cero por ciento de interés si cancelas el total a una cuota. Todo este sistema perfectamente diseñado depende de la regularidad exacta de treinta días entre cada cierre. Cuando pides una modificación de fecha, rompes de inmediato este ciclo natural. El sistema debe acomodar la transición creando un periodo más corto o más largo del habitual. Ninguno de esos dos escenarios te favorece si mantienes saldos pendientes.",
+      "keywords": [
+        "calculadora",
+        "tiempo",
+        "ahorro"
+      ],
+      "prompt_ia": "A calendar page with marked dates and a credit card lying next to a pair of glasses and a pen.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Financiamiento máximo sin interés",
+        "etiquetas": [
+          "Días libres de cobro"
+        ],
+        "valores": [
+          45
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si mueves la fecha de corte hacia adelante, creas un ciclo de facturación extendido. Por ejemplo, si tu fecha de corte era el día diez y la trasladas al día veinte, ese mes tu periodo no durará treinta días sino cuarenta días completos. Durante esos diez días adicionales, todas las compras que realices con el plástico se acumularán dentro del mismo extracto. Al recibir la factura de cobro, verás una cifra significativamente más alta a la habitual porque incluye un mes y medio de consumos. Además, la cuota de manejo o los seguros obligatorios asociados a tu cuenta se mantendrán vigentes sin ningún tipo de descuento. Muchas personas no prevén este sobrecosto en su presupuesto del mes y terminan aplazando el pago. Refinanciar un extracto elevado por no poder pagarlo completo genera intereses moratorios muy altos.",
+      "keywords": [
+        "compras",
+        "presupuesto",
+        "deuda"
+      ],
+      "prompt_ia": "A stressed person reviewing a long credit card bill statement on a wooden desk with a laptop.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Mover la fecha de corte hacia atrás causa un problema completamente distinto pero igual de peligroso. Si tu día de corte pasa del veinticinco al día cinco del mes, el banco emitirá dos facturas en un intervalo de solo diez días. El primer extracto cerrará el ciclo previo y el segundo registrará el nuevo periodo ajustado. Esto implica que tendrás que realizar dos pagos casi seguidos dentro del mismo mes calendario. Si tu salario ingresa de forma quincenal o mensual, es altamente probable que el segundo cobro te tome sin suficiente dinero en la cuenta. Si incumples una de las fechas límite, el sistema te cobrará de inmediato cargos por pago extemporáneo e intereses por mora. Un ajuste diseñado para buscar tranquilidad termina afectando gravemente tus finanzas del mes.",
+      "keywords": [
+        "salario",
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "An empty wallet next to two billing invoices showing overdue payment stamps.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Duración de ciclos en transición",
+        "etiquetas": [
+          "Ciclo regular",
+          "Ciclo extendido"
+        ],
+        "valores": [
+          30,
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Las compras que has diferido a varias cuotas sufren un impacto inmediato cuando cambias el corte. Los bancos calculan los intereses corrientes diarios aplicados al saldo de capital adeudado. Si el periodo de facturación se amplía a causa de la reprogramación de fecha, los días de financiamiento de esa cuota mensual aumentan. Eso significa que pagarás una mayor cantidad de pesos en intereses solo porque el ciclo duró cuarenta días en lugar de los treinta habituales. La entidad bancaria no va a regalarte esos días adicionales de plazo sobre el capital prestado. Cada día extra genera rendimientos a favor del banco que reducen tu capacidad de ahorro. Al concluir la transición, habrás abonado un costo financiero superior por la misma compra que habías planificado a cuotas fijas.",
+      "keywords": [
+        "interes",
+        "monedas",
+        "datos"
+      ],
+      "prompt_ia": "Stack of gold coins with a growing percentage arrow symbolizing daily compound interest growth.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "El cambio de la fecha de cierre impacta de forma directa tu puntaje en las centrales de riesgo. Las entidades financieras envían los reportes sobre el estado de tus deudas a las centrales en una fecha específica, generalmente haciendo coincidir ese informe con tu día de corte. Al modificar la fecha, puedes ocasionar que el sistema reporte dos veces tu saldo o registre un consumo inusualmente elevado en un solo periodo. Cuando los algoritmos de crédito detectan un uso superior al cincuenta por ciento de tu cupo disponible en una sola factura, tu calificación crediticia sufre una caída repentina. Un menor puntaje indica a las entidades que estás pasando por un momento de alto estrés financiero. Si buscas pedir un préstamo de vivienda o vehículo pronto, este detalle puede costarte una tasa más alta.",
+      "keywords": [
+        "casa",
+        "ciudad",
+        "trabajo"
+      ],
+      "prompt_ia": "A credit score gauge meter showing a pointer dropping into a yellow caution zone on a screen.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Límite recomendado de uso de cupo",
+        "etiquetas": [
+          "Uso máximo sugerido"
+        ],
+        "valores": [
+          50
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "La manera adecuada de solicitar la modificación de fecha requiere preparar muy bien tu presupuesto. En lugar de pedir el cambio a mitad de mes, el instante ideal para hacer el trámite es justo después de pagar el extracto mensual y dejando la tarjeta en saldo cero. Si dejas pagada la totalidad de las compras antes de modificar el ciclo, impides que la entidad bancaria liquide intereses sobre los saldos en el periodo de transición. Por ejemplo, con un saldo de un millón ochocientos mil pesos a una tasa del dos coma cinco por ciento mensual, te ahorras cuarenta y cinco mil pesos en intereses de transición. Asimismo, debes verificar si tu banco aplica alguna comisión por este ajuste o si limita el número de cambios permitidos por año. Solicita siempre el nuevo calendario con las fechas exactas de emisión y vencimiento para organizar tus cuentas sin fallas.",
+      "keywords": [
+        "celular",
+        "meta",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A clean desk with a laptop showing a zero balance banking overview and a notebook for budgeting.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Intereses de transición según saldo",
+        "etiquetas": [
+          "Saldo a cero",
+          "Con saldo pendiente"
+        ],
+        "valores": [
+          0,
+          45000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Sincronizar el cierre de tu tarjeta con la llegada de tus ingresos es la mejor estrategia financiera. El objetivo principal consiste en programar el vencimiento del pago para dos o tres días después de recibir tu salario o tu prima. De este modo, aseguras la liquidez necesaria para cancelar la totalidad del extracto sin exponerte a pagar únicamente el pago mínimo. Cuando cancelas el monto total antes de la fecha límite, aprovechas todo el financiamiento sin pagar un solo peso en intereses. Si eres trabajador independiente y tus clientes te pagan en fechas variables, escoge una fecha de corte que te otorgue un margen holgado tras tus mayores cobros. Gestionar tu tarjeta con datos claros protege tus ingresos y evita que entregues tu dinero en cobros innecesarios.",
+      "keywords": [
+        "emprender",
+        "inversion",
+        "jubilacion"
+      ],
+      "prompt_ia": "A professional checking financial planner on a tablet while enjoying a cup of coffee in a bright office.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Cambiar la fecha de tu tarjeta de crédito sin analizar los números puede costarte dinero en intereses imprevistos. Antes de comunicarte con tu banco para pedir cualquier cambio, evalúa tus saldos y calcula los días exactos del periodo de transición. Contar con información precisa es la única forma real de defender los ingresos que obtienes con tu trabajo diario. Si quieres aprender a manejar tus tarjetas con datos reales y evitar cobros ocultos de las entidades bancarias, suscríbete ahora mismo a Plata con Datos. Activa la campanita de notificaciones y comparte este contenido con alguien que necesite organizar sus deudas este mes. Nos vemos en el próximo video para continuar cuidando tu patrimonio con decisiones inteligentes.",
+      "keywords": [
+        "bolsa",
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "Financial data infographics glowing on a modern display background with a clean aesthetic.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "tarjetas de crédito",
+    "fecha de corte",
+    "intereses bancarios",
+    "finanzas personales",
+    "educación financiera",
+    "ahorro de dinero",
+    "errores financieros",
+    "historial crediticio",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "El valor de la gráfica para el ciclo en transición no coincidía con el texto de la sección, el cual especifica que el periodo acortado dura diez días y no cuarenta."
+    },
+    {
+      "seccion": "punto_6",
+      "motivo": "La gráfica incluía un valor de cuarenta y cinco mil pesos que no estaba respaldado ni explicado en el texto. Se incluyó un supuesto explícito y realista para Colombia (un saldo de un millón ochocientos mil pesos a una tasa mensual del dos coma cinco por ciento) para justificar la cifra."
+    }
+  ],
+  "id": "fin_122",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

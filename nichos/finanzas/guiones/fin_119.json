@@ -1,0 +1,117 @@
+{
+  "titulo": "Seguro de desempleo vs. fondo propio: el gran engaño",
+  "titulos_alternativos": [
+    "Por qué el seguro de desempleo destruye tu plata",
+    "El secreto para crear tu propio fondo de emergencia"
+  ],
+  "tema": "Comparación entre póliza de desempleo y fondo de reserva propio",
+  "texto_portada": "¡NO PAGUES\nESTE SEGURO!",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu seguro de desempleo te saca plata sin responderte. Pagas una mensualidad pensando que estás protegido, pero la mayoría de pólizas imponen condiciones casi imposibles para desembolsar.",
+      "keywords": [
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "A worried worker looking at an insurance policy contract with tiny print",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Imagina pagar cincuenta mil pesos cada mes al banco. Si en dos años mantienes tu trabajo, entregaste más de un millón de pesos que nunca regresarás a tu bolsillo.",
+      "keywords": [
+        "banco",
+        "salario"
+      ],
+      "prompt_ia": "A person putting money into a bank transaction counter with receipts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si guardas esa misma cifra en tu propio fondo de emergencia, el dinero no se pierde. Se queda a tu nombre, disponible para cualquier urgencia y generando rentabilidad continua.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A digital piggy bank accumulating gold coins on a modern clean table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "En tres años pagando la póliza pierdes un millón ochocientos mil pesos sin retorno. Mientras que en tu cuenta propia tienes ese millón ochocientos mil aumentando con intereses reales.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "A financial breakdown scale showing cash savings vs zero insurance payout",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Dinero acumulado en tres años",
+        "etiquetas": [
+          "Seguro",
+          "Fondo propio"
+        ],
+        "valores": [
+          0,
+          1800000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Controlar tus propios riesgos protege mucho mejor tu bolsillo que regalar primas mensuales. Suscríbete a Plata con Datos para tomar el control de tus finanzas hoy.",
+      "keywords": [
+        "meta",
+        "presupuesto"
+      ],
+      "prompt_ia": "A glowing shield made of gold coins protecting financial stability",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "fondo de emergencia",
+    "seguros",
+    "bancos",
+    "consejos financieros",
+    "dinero",
+    "colombia"
+  ],
+  "verificacion": [],
+  "id": "fin_119",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
