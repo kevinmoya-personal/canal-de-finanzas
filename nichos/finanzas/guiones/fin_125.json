@@ -1,0 +1,121 @@
+{
+  "titulo": "Avalúo catastral y comercial: la verdad del impuesto predial",
+  "titulos_alternativos": [
+    "Por qué el predial no usa el precio comercial de tu casa",
+    "Avalúo catastral versus comercial en tu impuesto predial"
+  ],
+  "tema": "Diferencia entre avalúo catastral y comercial en el impuesto predial",
+  "texto_portada": "AVALÚO REAL VS CATASTRAL",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu impuesto predial no sube si tu casa vale más. Muchos temen que la alcaldía les cobre el doble cuando su vivienda se valoriza, pero la realidad es muy diferente.",
+      "keywords": [
+        "casa",
+        "ciudad"
+      ],
+      "prompt_ia": "A residential neighborhood with houses and modern apartment buildings under a clear sky",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El avalúo catastral es la cifra oficial que asigna la ciudad a tu inmueble. Por norma general, suele equivaler al sesenta por ciento del precio real. Sobre este monto reducido se calcula tu cobro anual.",
+      "keywords": [
+        "datos",
+        "calculadora"
+      ],
+      "prompt_ia": "An official tax document on a wooden desk next to a calculator and pen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El valor comercial representa la plata que te pagaría un comprador hoy. Si remodelas la cocina o mejora tu barrio, este precio sube. Sin embargo, ese aumento no encarece tu recibo de forma inmediata.",
+      "keywords": [
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A modern renovated kitchen inside a cozy family home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Imagina una propiedad de doscientos millones de pesos en el mercado. Su avalúo catastral será cerca de ciento veinte millones. Pagarás tu impuesto predial basándote únicamente en la cantidad menor.",
+      "keywords": [
+        "casa",
+        "ahorro"
+      ],
+      "prompt_ia": "A miniature house resting on stacks of paper currency and coins",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Comparación de avalúos",
+        "etiquetas": [
+          "Avalúo comercial",
+          "Avalúo catastral"
+        ],
+        "valores": [
+          200000000,
+          120000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Verifica siempre la base del cobro en tu recibo para no regalar dinero. Suscríbete para proteger tu bolsillo con datos reales.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A person holding a financial report looking relaxed in a bright living room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "impuesto predial",
+    "avaluo catastral",
+    "avaluo comercial",
+    "finanzas personales",
+    "bienes raices",
+    "ahorro",
+    "finanzas colombia"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "hook demasiado largo"
+    }
+  ],
+  "id": "fin_125",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

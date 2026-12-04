@@ -1,0 +1,115 @@
+{
+  "titulo": "Las cesantías aumentan si trabajas los domingos",
+  "titulos_alternativos": [
+    "El cobro de festivos que sube tu liquidación",
+    "No pierdas dinero en la liquidación de tus cesantías"
+  ],
+  "tema": "Impacto del recargo dominical permanente en las cesantías",
+  "texto_portada": "RECUPERA TUS CESANTÍAS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Trabajar los domingos aumenta tus cesantías cada año. Muchos creen que los recargos festivos solo inflan la quincena actual, pero la ley obliga a sumarlos al promedio de tu salario base.",
+      "keywords": [
+        "trabajo",
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "A modern office environment with a worker looking at a calendar showing weekend shifts, close up shot",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si laboras domingos de forma habitual, tu sueldo se considera variable. En ese caso, la empresa debe promediar todos tus ingresos del último año para hacer la liquidación.",
+      "keywords": [
+        "tiempo",
+        "presupuesto"
+      ],
+      "prompt_ia": "A person reviewing employment contract documents at a clean desk with a laptop",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Un salario básico de un millón quinientos mil pesos sube a dos millones si agregas quinientos mil pesos en recargos. Ese promedio alto es la base real para calcular tu pago.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "A close up view of hands entering numbers on a desk calculator with payroll reports nearby",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Salario base de liquidación",
+        "etiquetas": [
+          "Salario básico",
+          "Con recargos"
+        ],
+        "valores": [
+          1500000,
+          2000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Muchos empleadores calculan tus cesantías solo con el básico. Si pasas por alto este detalle antes de febrero, perderás plata acumulada por tu esfuerzo festivo.",
+      "keywords": [
+        "estres",
+        "deuda"
+      ],
+      "prompt_ia": "An employee looking at a paycheck statement with a stressed facial expression",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa tu liquidación con lupa y exige lo que te corresponde por ley. Suscríbete a Plata con Datos para hacer valer tu dinero.",
+      "keywords": [
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A confident professional holding a smartphone showing a financial growth chart",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "cesantias",
+    "finanzas personales",
+    "liquidacion",
+    "derechos laborales",
+    "ahorro"
+  ],
+  "verificacion": [],
+  "id": "fin_123",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

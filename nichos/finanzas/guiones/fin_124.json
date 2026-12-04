@@ -1,0 +1,121 @@
+{
+  "titulo": "La trampa oculta al pagar el mínimo de tu tarjeta",
+  "titulos_alternativos": [
+    "Por qué tu banco aumenta las cuotas de tu tarjeta",
+    "El cobro automático que duplica tu deuda bancaria"
+  ],
+  "tema": "Tarjetas de crédito y refinanciación automática",
+  "texto_portada": "TRAMPA EN TU TARJETA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu banco refinancia tu tarjeta automáticamente sin avisarte. Si no pagas el valor total antes de la fecha límite, la entidad redifiere tu saldo a plazos muy largos.",
+      "keywords": [
+        "banco",
+        "tarjeta"
+      ],
+      "prompt_ia": "A detailed close up of a credit card resting on top of an official bank notice document",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Este ajuste automático altera las condiciones de tus compras. El sistema toma el dinero pendiente y lo traslada a treinta y seis cuotas con la tasa de interés más alta permitida.",
+      "keywords": [
+        "deuda",
+        "interes"
+      ],
+      "prompt_ia": "A modern graphic representation of credit card balances stretching into long time calendars",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Una compra de quinientos mil pesos diferida automáticamente a una tasa del dos coma cinco por ciento mensual termina costando cerca de setecientos sesenta mil pesos. Pagas más de un cincuenta por ciento adicional sin haberlo autorizado conscientemente.",
+      "keywords": [
+        "calculadora",
+        "dinero"
+      ],
+      "prompt_ia": "A visual comparison of monetary notes multiplying rapidly beside financial charts",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo total de la compra",
+        "etiquetas": [
+          "Una cuota",
+          "Treinta y seis cuotas"
+        ],
+        "valores": [
+          500000,
+          760000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Revisa el contrato y la aplicación de tu entidad. En la configuración puedes desactivar la rediferición automática para evitar que un pago parcial recalcule toda tu deuda.",
+      "keywords": [
+        "celular",
+        "presupuesto"
+      ],
+      "prompt_ia": "A hand tapping on a mobile phone interface displaying banking safety options and settings",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "No regales tu plata por descuido de la aplicación. Controla tus extractos cada mes y suscríbete a Plata con Datos para defender tu bolsillo.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A confident person examining clean financial records on a laptop screen in a modern home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "tarjeta de credito",
+    "finanzas personales",
+    "bancos",
+    "deudas",
+    "intereses",
+    "ahorro",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "Con la tasa de usura en Colombia (alrededor del dos coma cinco por ciento mensual), quinientos mil pesos a treinta y seis cuotas suman aproximadamente setecientos sesenta mil pesos, no un millón. Llegar al doble requeriría una tasa irreal superior al cuatro por ciento mensual."
+    }
+  ],
+  "id": "fin_124",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

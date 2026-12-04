@@ -1,0 +1,215 @@
+{
+  "titulo": "El cobro oculto por atrasarte unos días en tu tarjeta",
+  "titulos_alternativos": [
+    "Por qué tres días de mora destruyen tu bolsillo",
+    "La trampa de los gastos de cobranza en tu cuota"
+  ],
+  "tema": "Gastos de cobranza en deudas de consumo por pocos días de mora",
+  "texto_portada": "GASTOS OCULTOS MORA TARJETA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un retraso de tres días encarece tu deuda al instante. No es solamente el interés diario el que aumenta la cuenta cuando te pasas de la fecha límite de pago. En muchos países de América Latina las entidades financieras activan un cobro administrativo por la supuesta gestión de cobro. Ese recargo se suma de inmediato a la cuota mensual. Si tenías que pagar el lunes y pagaste el jueves, la factura no llega con unos pocos centavos extra. Llega con un cobro fijo o un porcentaje considerable sobre el saldo vencido. Muchas personas pagan esa suma sin revisar el extracto detallado del banco. Creen que se trata del interés de mora reglamentario, pero es una tarifa totalmente distinta. Entender cómo opera este mecanismo te ahorrará bastante plata en cada quincena.",
+      "keywords": [
+        "deuda",
+        "tarjeta",
+        "banco"
+      ],
+      "prompt_ia": "A close up shot of a smartphone displaying a banking notification next to a calendar with marked dates.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Los gastos de cobranza no son lo mismo que los intereses. Cuando te atrasas en el pago de tu tarjeta de crédito o crédito de consumo, se generan dos cobros paralelos. El primero es el interés de mora, que representa el costo legal por el dinero que no entregaste a tiempo. Ese valor se calcula por cada día de retraso y suele estar regulado por la tasa máxima que fija la autoridad financiera de cada país. El segundo cobro es la comisión por honorarios de cobranza. Este concepto busca reembolsar a la entidad el supuesto costo de enviarte mensajes, hacer llamadas telefónicas o contratar a una empresa externa para pedirte el pago. En la práctica, un solo mensaje de texto automatizado puede activar un cobro de miles de pesos en tu cuenta.",
+      "keywords": [
+        "interes",
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "A person reviewing financial bills and receipts with a calculator on a wooden desk.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "La trampa empieza desde los primeros cinco días de atraso. En la mayoría de los bancos, pasar la fecha de corte activa sistemas automáticos de mensajería. La ley en varios países exige que la gestión de cobro sea efectiva y real para poder facturar este gasto. Sin embargo, muchas instituciones cargan un cobro fijo de treinta y cinco mil pesos a la cuenta del usuario desde el día dos. Esto significa que si debías diez mil pesos por un café pagado a una cuota, el saldo total a pagar se eleva a cuarenta y cinco mil pesos, multiplicando por cuatro coma cinco el monto inicial de tu deuda. El banco justifica que debió procesar una alerta digital, pero para el usuario representa una penalización desproporcionada sobre un olvido de pocas horas.",
+      "keywords": [
+        "celular",
+        "dinero",
+        "estres"
+      ],
+      "prompt_ia": "A worried person holding a smartphone looking at an unexpected fee on a mobile banking screen.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Gasto de cobranza fijo día dos",
+        "etiquetas": [
+          "Cobro automático por mora corta"
+        ],
+        "valores": [
+          35000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Los porcentajes aplicados aumentan según el tiempo transcurrido. Durante los primeros treinta días de mora, las tarifas por honorarios de cobranza suelen rondar entre el diez por ciento del valor de la cuota vencida. Si el retraso supera los treinta días y llega a los sesenta días, esa penalización sube rápidamente al quince por ciento. Cuando la deuda pasa a cobro prejurídico a partir de los noventa días, la comisión alcanza hasta el veinte por ciento del total adeudado. En montos grandes, estos porcentajes significan cientos de miles de pesos adicionales que van directo al departamento de cobranza o a los bufetes de abogados externos contratados por la entidad bancaria.",
+      "keywords": [
+        "tiempo",
+        "presupuesto",
+        "monedas"
+      ],
+      "prompt_ia": "A wall clock ticking next to a stack of coins growing progressively taller.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Comisión de cobranza por tiempo",
+        "etiquetas": [
+          "1 a 30 días",
+          "31 a 60 días",
+          "Más de 90 días"
+        ],
+        "valores": [
+          10,
+          15,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Las notificaciones automáticas no deberían generar un cobro desmedido. La regulación financiera exige que para cobrar honorarios de cobranza deba existir una gestión humana y personalizada. Enviar un correo electrónico masivo o un mensaje de texto pregrabado cuesta centavos a la entidad financiera. A pesar de esto, el banco traslada un costo completo al usuario sin demostrar que realizó un esfuerzo real de negociación. Esta práctica golpea con fuerza a las personas con ingresos ajustados que suelen pagar pocos días después de la quincena por diferencias en sus fechas de cobro de salario. Recibir un cobro injustificado en ese intervalo destruye el presupuesto familiar del mes sin aviso previo.",
+      "keywords": [
+        "salario",
+        "familia",
+        "compras"
+      ],
+      "prompt_ia": "A family sitting at a dining table discussing monthly household budget planning.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "El impacto en compras pequeñas resulta especialmente devastador. Supongamos que tu cuota del mes era de cincuenta mil pesos en una tarjeta de crédito. Si te atrasas cinco días, el interés de mora puro representa apenas unos trescientos pesos. No obstante, al sumar la tarifa mínima de gastos de cobranza de quince mil pesos, el recargo total asciende a quince mil trescientos pesos. Esto significa que tu costo por pagar tarde no fue del uno por ciento, sino de más del treinta por ciento de la cuota original. Cuando repites este patrón durante varios meses al año, terminas entregando miles de pesos en penalizaciones que habrían servido para crear un fondo de ahorro personal.",
+      "keywords": [
+        "ahorro",
+        "monedas",
+        "tarjeta"
+      ],
+      "prompt_ia": "A hand placing coins into a clear glass jar labeled savings on a wooden desk.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Recargo en cuota de 50 mil pesos",
+        "etiquetas": [
+          "Interés de mora",
+          "Gastos cobranza"
+        ],
+        "valores": [
+          300,
+          15000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Existe una baja tasa de reclamos por desconocimiento del usuario. Cerca del ochenta y cinco por ciento de las personas que sufren estos cobros por moras de menos de cinco días nunca presentan un reclamo ante el banco. La mayoría asume que cualquier cargo adicional es una consecuencia legal e inevitable de no haber pagado a tiempo. Las entidades financieras conocen esta conducta y continúan cargando estas tarifas de forma automática en los sistemas. Si el cliente no revisa el desglose del extracto bancario, el pago se procesa sin oposición. Aprender a identificar la diferencia entre saldo principal, intereses devengados y honorarios te otorga argumentos sólidos para exigir devoluciones.",
+      "keywords": [
+        "banco",
+        "datos",
+        "trabajo"
+      ],
+      "prompt_ia": "An office worker studying complex financial charts and spreadsheets on a monitor.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Usuarios que no reclaman cobros",
+        "etiquetas": [
+          "Aceptan el cargo sin revisar"
+        ],
+        "valores": [
+          85
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Puedes evitar o revertir estos cargos con acciones concretas. Lo primero es automatizar el pago de tus deudas mediante débito automático con tus ingresos de la quincena. Si por algún motivo se genera el cobro por un retraso menor a tres días y solo recibiste un mensaje automatizado, debes comunicarte con el servicio al cliente. Solicita formalmente la demostración de la gestión de cobro efectiva o pide la exoneración del cargo por ser una mora corta. Muchas entidades eliminan ese cobro de inmediato al notar que el usuario conoce sus derechos financieros y exige claridad en los conceptos facturados.",
+      "keywords": [
+        "tranquilidad",
+        "meta",
+        "casa"
+      ],
+      "prompt_ia": "A relaxed person working peacefully on a laptop at home with sunlight streaming through a window.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Proteger tu plata requiere revisar cada renglón de tus extractos. No regales tu dinero por descuidos de pocos días ni por cobros automáticos sin sustento real. Conocer las reglas del sistema financiero te permite defender tu bolsillo frente a cobros injustos y mantener tus cuentas sanas. Suscríbete a Plata con Datos para dominar tus números y tomar las mejores decisiones con tu presupuesto diario.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "presupuesto"
+      ],
+      "prompt_ia": "A bright modern workspace with a laptop showcasing financial growth graphs and a cup of coffee.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "gastos de cobranza",
+    "tarjetas de credito",
+    "ahorro dinero",
+    "intereses de mora",
+    "bancos colombia",
+    "educacion financiera",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "Si el cargo de cobranza es de treinta y cinco mil pesos sobre una deuda de diez mil pesos, el total adeudado pasa a ser de cuarenta y cinco mil pesos, lo que equivale a multiplicar el valor inicial por cuatro coma cinco (o que el recargo por sí solo sea de tres coma cinco veces la deuda), no por cuatro."
+    }
+  ],
+  "id": "fin_126",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
