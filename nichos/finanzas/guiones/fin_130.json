@@ -1,0 +1,240 @@
+{
+  "titulo": "Cómo calcular tu indemnización por despido sin justa causa",
+  "titulos_alternativos": [
+    "Cuánto dinero te deben pagar si te despiden hoy",
+    "La fórmula exacta para calcular tu despido laboral"
+  ],
+  "tema": "Cálculo de indemnización laboral por despido sin justa causa según el tipo de contrato",
+  "texto_portada": "CALCULA TU DESPIDO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu jefe no puede despedirte sin pagar tu liquidación. Salir de la empresa sin previo aviso genera un susto enorme en tus finanzas familiares. La incertidumbre aprieta tu garganta cuando pienses en los compromisos del próximo mes. Sin embargo, la ley laboral protege tu bolsillo mediante una indemnización obligatoria cuando no existe un motivo válido de despido. Muchos trabajadores firman la carta de salida sin revisar las cuentas por afán o por miedo. Ese error cuesta millones de pesos que pertenecen legalmente a tu cuenta bancaria. Si entiendes la matemática de tu contrato, exiges hasta el último centavo que te corresponde. Hoy aprenderás a calcular exactamente cuánto vale tu salida sin justa causa.",
+      "keywords": [
+        "trabajo",
+        "dinero",
+        "estres"
+      ],
+      "prompt_ia": "Anxious employee receiving a termination letter inside a modern office setting while looking at financial bills.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El tipo de acuerdo firmado define completamente el método de cálculo. No es lo mismo tener un contrato a término fijo que uno a término indefinido. En el contrato a término fijo, las dos partes pactaron desde el primer momento la fecha exacta de terminación. Si el empleador rompe ese compromiso antes del día final sin una causa justificada, la ley exige que te indemnice pagando el valor exacto de los sueldos que faltaban por cumplirse. Tu indemnización equivale a los salarios del tiempo pendiente. Por ejemplo, si firmaste por doce meses y la empresa decide sacarte en el mes seis, el dinero que te deben no depende de tu antigüedad previa. Depende estrictamente de los meses que te restaban por laborar.",
+      "keywords": [
+        "trabajo",
+        "tiempo",
+        "calculadora"
+      ],
+      "prompt_ia": "Close up of a formal employment contract document with a calendar and pen resting on top of a wooden table.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Analicemos un número concreto para ver la fuerza de este derecho. Imagina que tu sueldo mensual equivale a dos millones de pesos. Tu contrato se pactó por un año completo, pero al cumplirse los seis meses de labor la gerencia decide prescindir de tus servicios sin justa causa. Como el contrato expiraba en seis meses más, la ley obliga a pagar exactamente esos seis meses restantes. Multiplicas dos millones por seis y obtienes doce millones de pesos de indemnización pura. Ese monto se suma a tu salario devengado y a las prestaciones sociales pendientes. Jamás permitas que te ofrezcan una suma menor argumentando que solo llevabas medio año en el puesto. En los contratos fijos, el futuro acordado se paga de contado.",
+      "keywords": [
+        "salario",
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A stacks of banknotes laid out next to a calculator showing financial compensation figures.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Indemnización contrato fijo",
+        "etiquetas": [
+          "Meses trabajados",
+          "Meses indeminizados"
+        ],
+        "valores": [
+          6,
+          6
+        ],
+        "prefijo": "",
+        "sufijo": " meses"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "La regla cambia rotundamente en los contratos a término indefinido. Aquí la matemática se basa en la antigüedad acumulada y en el nivel de tus ingresos. La normativa divide a los trabajadores en dos grandes grupos según su salario. Si tu remuneración mensual es inferior a diez salarios mínimos, la empresa debe reconocerte treinta días de sueldo por el primer año completo de trabajo. Es decir, si ganabas dos millones de pesos y duraste un año exacto antes del despido injustificado, la indemnización inicial será de dos millones de pesos. Este primer escalón garantiza una base sólida para afrontar la transición laboral mientras buscas una nueva vacante en tu sector.",
+      "keywords": [
+        "datos",
+        "calculadora",
+        "salario"
+      ],
+      "prompt_ia": "Financial data graphs on a laptop screen showing salary compensation tiers clearly divided.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Días pagados por primer año",
+        "etiquetas": [
+          "Menos de 10 mínimos",
+          "10 mínimos o más"
+        ],
+        "valores": [
+          30,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Qué ocurre si tu permanencia en la empresa supera los doce meses iniciales. Por cada año adicional acumulado después del primero, el empleador deberá sumar veinte días adicionales de salario a la indemnización base. Supón que trabajaste durante tres años completos ganando dos millones de pesos mensuales. El primer año te otorga treinta días de sueldo. El segundo año te otorga veinte días adicionales. El tercer año te otorga otros veinte días. Acumulas un total de setenta días de indemnización. Divides tu sueldo entre treinta para hallar el valor diario y lo multiplicas por setenta. Los años trabajados son tu mayor escudo económico frente a las decisiones imprevistas de tu empresa.",
+      "keywords": [
+        "tiempo",
+        "salario",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A timeline progress bar highlighting work tenure accumulation over multiple years on a desk.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Días por año adicional",
+        "etiquetas": [
+          "Menos de 10 mínimos",
+          "10 mínimos o más"
+        ],
+        "valores": [
+          20,
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Existe un matiz crucial para los salarios más altos. Cuando un empleado devenga diez salarios mínimos o más, la ley reduce los días pagados por indemnización. Por el primer año laborado no se liquidan treinta días, sino veinte días de salario. Por cada uno de los años subsecuentes al primero, la norma exige quince días en lugar de veinte. Esta diferenciación busca equilibrar la liquidez corporativa frente a ingresos elevados. Si estás en esta franja de sueldo, revisa detenidamente tu comprobante mensual. Muchas liquidaciones erróneas calculan mal los topes salariales y afectan de forma severa el saldo final que llega a tu cuenta bancaria.",
+      "keywords": [
+        "dinero",
+        "banco",
+        "datos"
+      ],
+      "prompt_ia": "A businessman reviewing analytical spreadsheet rows on a large monitor in a modern corporate office.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Indemnización sueldo alto",
+        "etiquetas": [
+          "Año uno",
+          "Año dos"
+        ],
+        "valores": [
+          20,
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "La inmensa mayoría de las personas no renuncia ni es despedida en un aniversario exacto. Casi siempre la salida ocurre con meses y días de fracción acumulados. La ley especifica que la indemnización por las fracciones de año se paga de manera proporcional. Imagina que trabajaste un año y seis meses. Por el primer año completo recibes tus treinta días correspondientes. Por los seis meses restantes, que representan exactamente la mitad de un año, recibes la mitad de veinte días, es decir, diez días adicionales. Las calculadoras del departamento de recursos humanos deben proyectar la prorrata exacta en días calendario. Ninguna fracción de tiempo laborado puede quedar regalada.",
+      "keywords": [
+        "calculadora",
+        "tiempo",
+        "salario"
+      ],
+      "prompt_ia": "Hands entering exact proportional calculation formulas into a scientific financial calculator.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Es obligatorio diferenciar entre la indemnización por despido y las prestaciones sociales ordinarias. Tu liquidación final se compone de dos paquetes separados. El primer paquete abarca lo que ya te ganaste con tu esfuerzo: cesantías, intereses sobre cesantías, prima de servicios y vacaciones pendientes. Todo eso te pertenece sin importar la causa de la salida. El segundo paquete es la indemnización por el despido sin causa justa, que actúa como sanción al empleador. Un engaño habitual consiste en sumar las vacaciones vencidas dentro del monto de la indemnización para simular un pago más alto. Exige que desglose cada concepto por separado antes de firmar la paz y salvo.",
+      "keywords": [
+        "deuda",
+        "estres",
+        "banco"
+      ],
+      "prompt_ia": "Two separate folders on a desk labeled statutory benefits and severance penalty fees.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_8",
+      "texto": "Si la empresa se demora en pagar tus salarios y prestaciones sociales al terminar el contrato, la ley impone castigos severos. El empleador que no cancela oportunamente la liquidación incurre en una sanción moratoria. Esa multa equivale a un día de salario por cada día de retraso en el pago de tus conceptos prestacionales. Si pasan tres meses sin que te consignen ese dinero legítimo, la empresa acumulará noventa días adicionales de sueldo en su cuenta de deuda contigo. Esta presión legal busca evitar que retengan tus recursos indebidamente. Revisa tus números, consulta la tabla de tu contrato y haz valer tus derechos laborales inmediatamente.",
+      "keywords": [
+        "banco",
+        "dinero",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A legal scale sitting next to an hourglass and monetary banknotes symbolising late payment penalties.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Sanción moratoria diaria",
+        "etiquetas": [
+          "Día de salario por día de mora"
+        ],
+        "valores": [
+          1
+        ],
+        "prefijo": "",
+        "sufijo": " día de sueldo"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Conocer tus derechos financieros y laborales evita que pierdas la plata de tu trabajo. Si este desglose matemático te dio claridad sobre tu situación, suscríbete ahora mismo al canal. Publicamos análisis detallados con datos reales para proteger tu bolsillo en cada decisión laboral y personal. Comparte este guion con aquel compañero que necesita conocer su cifra real hoy mismo. Activa la campana y mantén tus números bajo control.",
+      "keywords": [
+        "tranquilidad",
+        "datos",
+        "presupuesto"
+      ],
+      "prompt_ia": "A confident person smiling while closing a laptop in a bright home office.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "indemnizacion por despido",
+    "despido sin justa causa",
+    "liquidacion laboral",
+    "derecho laboral",
+    "contrato a termino fijo",
+    "contrato a termino indefinido",
+    "calculo de liquidacion",
+    "finanzas personales",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_8",
+      "motivo": "Según el artículo sesenta y cinco del Código Sustantivo del Trabajo de Colombia y la jurisprudencia de la Corte Suprema de Justicia, la sanción moratoria de un día de salario por cada día de retraso aplica sobre el no pago de salarios y prestaciones sociales al terminar el contrato, pero no aplica sobre la indemnización por despido sin justa causa."
+    }
+  ],
+  "id": "fin_130",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

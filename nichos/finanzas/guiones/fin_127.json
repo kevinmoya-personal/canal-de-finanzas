@@ -1,0 +1,120 @@
+{
+  "titulo": "El impuesto oculto que reduce la ganancia de tu CDT",
+  "titulos_alternativos": [
+    "Por qué tu CDT paga menos de lo prometido",
+    "La retención en la fuente devora el interés de tu CDT"
+  ],
+  "tema": "Pérdida de rentabilidad real en CDT por retención en la fuente",
+  "texto_portada": "CDT Y SU\nIMPUESTO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu CDT paga menos dinero del que pactaste. Al vencer la inversión, el banco aplica una retención automática sobre tus ganancias. Crees que recibes el total, pero la tasa anunciada no cuenta toda la historia.",
+      "keywords": [
+        "banco",
+        "inversion",
+        "dinero"
+      ],
+      "prompt_ia": "A person looking confused at a financial bank statement document showing deductions",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si inviertes diez millones de pesos al diez por ciento anual, esperas recibir un millón completo de interés. Sin embargo, la entidad financiera descuenta de inmediato la retención en la fuente legal.",
+      "keywords": [
+        "calculadora",
+        "banco",
+        "interes"
+      ],
+      "prompt_ia": "Close up of a calculator showing financial numbers next to banking paperwork",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Ese descuento de cuarenta mil pesos parece pequeño. Sin embargo, al descontar una inflación del cinco por ciento, tu ganancia real baja de quinientos mil a cuatrocientos sesenta mil pesos.",
+      "keywords": [
+        "inflacion",
+        "monedas",
+        "datos"
+      ],
+      "prompt_ia": "Coins slowly dissolving or shrinking on a clean desk background",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Ganancia real vs estimada",
+        "etiquetas": [
+          "Estimada",
+          "Real"
+        ],
+        "valores": [
+          500000,
+          460000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Evaluar el rendimiento real exige restar impuestos e inflación acumulada. Solo haciendo esa matemática sabrás si tu capital guardado mantiene su valor o si estás perdiendo poder de compra.",
+      "keywords": [
+        "ahorro",
+        "presupuesto",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person evaluating financial graphs on a laptop screen with focus",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Exige conocer la tasa neta antes de autorizar cualquier certificado a término. Suscríbete a Plata con Datos para cuidar tu dinero con cifras reales.",
+      "keywords": [
+        "dinero",
+        "meta"
+      ],
+      "prompt_ia": "A smartphone screen showing financial success and subscriber notification",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "CDT",
+    "retención en la fuente",
+    "finanzas personales",
+    "inversiones",
+    "inflación",
+    "educación financiera",
+    "ahorro"
+  ],
+  "verificacion": [],
+  "id": "fin_127",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

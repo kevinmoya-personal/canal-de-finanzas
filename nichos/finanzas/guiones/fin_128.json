@@ -1,0 +1,119 @@
+{
+  "titulo": "El efecto anclaje arruina tu próximo aumento de sueldo",
+  "titulos_alternativos": [
+    "No reveles tu sueldo actual en una entrevista",
+    "El error de negociación que reduce tu salario futuro"
+  ],
+  "tema": "El efecto anclaje en las negociaciones salariales",
+  "texto_portada": "EVITA ESTE\nERROR",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Revelas tu sueldo actual y arruinas tu aumento. La primera cifra que mencionas en una entrevista se convierte en el ancla del reclutador. Todo lo que te ofrezcan después girará alrededor de ese valor inicial.",
+      "keywords": [
+        "salario",
+        "estres"
+      ],
+      "prompt_ia": "A stressed professional during a job interview sitting across from a recruiter holding a pen and notebook.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El efecto anclaje hace que la otra persona ajuste sus expectativas al primer dato recibido. Si ganas tres millones de pesos y lo dices, la empresa te ofrecerá máximo tres millones quinientos mil. Pierdes la oportunidad de recibir la tarifa real del mercado.",
+      "keywords": [
+        "dinero",
+        "trabajo"
+      ],
+      "prompt_ia": "Close up of hands writing down numbers on a clipboard in a corporate office context.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Oferta según sueldo dicho",
+        "etiquetas": [
+          "Sueldo revelado",
+          "Oferta recibida"
+        ],
+        "valores": [
+          3000000,
+          3500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Esta brecha afecta toda tu proyección laboral. Una diferencia de quinientos mil pesos al mes equivale a seis millones menos al año. En una década, regalas sesenta millones de pesos por dejar un ancla baja.",
+      "keywords": [
+        "datos",
+        "tiempo"
+      ],
+      "prompt_ia": "A line chart showing money loss over a period of ten years with clean graphical elements.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida en diez años",
+        "etiquetas": [
+          "Dinero perdido por anclaje bajo"
+        ],
+        "valores": [
+          60000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para evitar la trampa, nunca des tu sueldo anterior. Pregunta cuál es el presupuesto asignado para la vacante. Cuando la empresa da el primer número, el ancla juega a tu favor.",
+      "keywords": [
+        "presupuesto",
+        "meta"
+      ],
+      "prompt_ia": "A confident person negotiating calmly across a modern office desk with a window view.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Negociar con datos protege tu futuro financiero desde el primer día. Cuida tu bolsillo y haz valer tu trabajo. Suscríbete a Plata con Datos para más consejos reales.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A person looking thoughtfully at a tablet screen displaying financial growth metrics in a clean home workplace.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "negociacion salarial",
+    "efecto anclaje",
+    "finanzas personales",
+    "aumento de sueldo",
+    "entrevista de trabajo",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_128",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

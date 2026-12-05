@@ -1,0 +1,125 @@
+{
+  "titulo": "Los cobros extra por atrasarte con tu banco",
+  "titulos_alternativos": [
+    "Cuánto cuestan las casas de cobro en tu deuda",
+    "El gasto oculto al ponerte al día con el banco"
+  ],
+  "tema": "Honorarios de cobranza prejudicial",
+  "texto_portada": "COBROS OCULTOS EN TU DEUDA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Retrasarte dos meses con tu deuda incrementa de forma notable la cuenta. Crees que solo acumulas intereses normales. Sin embargo, las agencias de cobro suman cobros adicionales por su gestión de contacto.",
+      "keywords": [
+        "deuda",
+        "banco"
+      ],
+      "prompt_ia": "A stressed person looking at a huge bill with surprise",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Cuando tu pago supera los treinta días de mora, el banco pasa tu cartera a una empresa externa. Esas firmas cobran honorarios de cobranza prejudicial. Este cobro oscila entre el diez y el veinte por ciento sobre todo el saldo pendiente.",
+      "keywords": [
+        "tarjeta",
+        "calculadora"
+      ],
+      "prompt_ia": "A collector agent making phone calls at a modern call center office",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Recargo por cobro prejudicial",
+        "etiquetas": [
+          "Deuda original",
+          "Con honorarios"
+        ],
+        "valores": [
+          1000000,
+          1200000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si debías un millón de pesos, el cobrador exige un millón doscientos mil para cerrar el caso. No es un interés de la tarjeta. Es el costo de las llamadas y cartas que te envían para recuperar el dinero.",
+      "keywords": [
+        "dinero",
+        "estres"
+      ],
+      "prompt_ia": "A stack of paper bills showing additional legal fees on top of credit statement",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Costo extra de cobranza",
+        "etiquetas": [
+          "Aumento del saldo final"
+        ],
+        "valores": [
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "La ley exige que la entidad demuestre gestiones reales antes de cobrar esos honorarios. Puedes negociar directamente con el banco la condonación de esos recargos extras antes de abonar el total.",
+      "keywords": [
+        "datos",
+        "presupuesto"
+      ],
+      "prompt_ia": "Hand shaking during a financial agreement meeting in a clean office",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "No regales tu plata en cobros injustificados. Entender las reglas del juego protege tu bolsillo cada mes. Suscríbete a Plata con Datos para tomar el control total de tus finanzas personales.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A happy family looking at their balanced household budget on a tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "cobranza prejudicial",
+    "mora bancaria",
+    "deudas",
+    "bancos",
+    "ahorro",
+    "educacion financiera"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "Retrasarse dos meses no duplica la deuda. En Colombia, los topes legales de la tasa de usura y los honorarios de cobranza prejudicial impiden que el saldo exigible se incremente en un ciento por ciento en un periodo tan corto."
+    }
+  ],
+  "id": "fin_129",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
