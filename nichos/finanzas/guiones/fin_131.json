@@ -1,0 +1,113 @@
+{
+  "titulo": "El peligro oculto de tus pequeños antojos diarios",
+  "titulos_alternativos": [
+    "Por qué los pequeños lujos bloquean tu ahorro",
+    "El sesgo financiero que destruye tu fondo de emergencia"
+  ],
+  "tema": "Impacto del sesgo del presente al priorizar pequeños lujos diarios frente a un fondo de emergencia",
+  "texto_portada": "ANTOJOS VS\nAHORRO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus lujos diarios están destruyendo tu tranquilidad financiera. El sesgo del presente te impulsa a preferir el placer inmediato de un gusto diario sobre tu protección futura. Tu mente ignora la emergencia de mañana por disfrutar hoy.",
+      "keywords": [
+        "compras",
+        "estres"
+      ],
+      "prompt_ia": "A person looking at a gourmet coffee in hands with a stressful background showing unpaid bills",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Gastar diez mil pesos al día en pequeños antojos parece inofensivo. Sin embargo, al cabo de un año ese hábito suma tres millones seiscientos cincuenta mil pesos. Es dinero que desaparece en lugar de respaldarte ante un imprevisto.",
+      "keywords": [
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A piggy bank filling up with coins representing accumulated daily micro-expenses",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Gasto anual en antojos diarios",
+        "etiquetas": [
+          "Costo total al año"
+        ],
+        "valores": [
+          3650000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Tu cerebro busca recompensas rápidas porque la urgencia parece lejana. Al llegar una emergencia real, la falta de un colchón financiero te obliga a pedir prestado con altos intereses. Transformas un capricho pequeño en una deuda costosa.",
+      "keywords": [
+        "deuda",
+        "interes"
+      ],
+      "prompt_ia": "A credit card cutting through a stack of cash bills tightly bound",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Separar un ahorro automático el día que cobras vence esa trampa mental. Guardar primero el dinero de tu fondo de emergencia te permite disfrutar del saldo restante con libertad y sin culpa.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A smartphone screen showing a successful automatic savings bank transfer confirmation",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "No dejes tu seguridad en manos del impulso del momento. Suscríbete a Plata con Datos para dominar tu dinero con información real.",
+      "keywords": [
+        "datos",
+        "meta"
+      ],
+      "prompt_ia": "A person looking confidently at a growing financial graph on a digital screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "fondo de emergencia",
+    "ahorro",
+    "sesgo del presente",
+    "psicologia del dinero",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_131",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

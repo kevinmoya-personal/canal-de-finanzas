@@ -1,0 +1,219 @@
+{
+  "titulo": "Área privada vs construida: la trampa del metro cuadrado",
+  "titulos_alternativos": [
+    "No compres vivienda sin entender el área privada y la construida",
+    "El costo real del metro cuadrado en tu próximo apartamento"
+  ],
+  "tema": "Diferencia entre área privada y área construida en la compra de finca raíz",
+  "texto_portada": "METRO CUADRADO\nENGAÑOSO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Pagas millones por muros que jamás podrás usar. Al comprar un apartamento, la publicidad suele mostrar un número grande y atractivo en el folleto de ventas. Ese número corresponde casi siempre al área construida total. La sorpresa llega cuando te entregan las llaves y mides el espacio real donde puedes colocar tus muebles. La diferencia entre lo que compras en el papel y lo que realmente puedes habitar suele ser de hasta un quince por ciento del espacio total. Si evalúas el precio de una vivienda usando el indicador equivocado, estás pagando un sobreprecio invisible por cada metro cuadrado útil. Entender la diferencia exacta entre el área privada y el área construida cuidará tus finanzas para siempre.",
+      "keywords": [
+        "casa",
+        "dinero",
+        "datos"
+      ],
+      "prompt_ia": "A architectural floor plan of a modern apartment overlaying a living room interior",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Las constructoras utilizan legalmente dos conceptos muy distintos para medir una misma propiedad. El área construida engloba toda la superficie delimitada por el perímetro exterior de la vivienda. Esto incluye los muros fachadas, las paredes divisorias entre apartamentos, las columnas estructurales y los buitrones por donde pasan las tuberías. En cambio, el área privada representa la superficie libre y habitable que queda dentro de las paredes. Es el suelo efectivo sobre el cual caminas, colocas tu cama y organizas tu hogar. La ley permite anunciar la cifra construida en las campañas comerciales, pero el valor financiero real para tus finanzas personales reside en el espacio que verdaderamente puedes disfrutar.",
+      "keywords": [
+        "casa",
+        "presupuesto",
+        "calculadora"
+      ],
+      "prompt_ia": "A floor plan breakdown separating total building boundaries from usable living spaces",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Imagina que encuentras un apartamento cuyo precio total es de trescientos millones de pesos. La constructora te ofrece setenta metros cuadrados construidos. Al dividir el costo total entre esos metros, obtienes un precio aparente de cuatro millones doscientos ochenta y cinco mil setecientos catorce pesos el metro cuadrado. Sin embargo, cuando revisas los documentos técnicos descubres que el área privada real es de solo sesenta metros cuadrados. Al hacer la división correcta con el área privada usable, el costo real se eleva a cinco millones de pesos por metro cuadrado. Estabas asumiendo un costo unitario bastante más bajo del que estás pagando en realidad por tu espacio habitable.",
+      "keywords": [
+        "calculadora",
+        "inversion",
+        "datos"
+      ],
+      "prompt_ia": "A calculator displaying numbers beside property blue prints and house models",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo por metro cuadrado real",
+        "etiquetas": [
+          "Precio metro construído",
+          "Precio metro privado"
+        ],
+        "valores": [
+          4285714,
+          5000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Los muros estructurales y las columnas son indispensables para la seguridad del edificio, pero no añaden espacio utilizable a tu rutina diaria. En los proyectos modernos en torre, los ductos de ventilación y las grandes estructuras ocupan un volumen considerable. En promedio, estos elementos constructivos consumen cerca del quince por ciento de toda la superficie total que pagas al adquirir el bien. Eso significa que por cada cien metros cuadrados construidos que compras, estás pagando quince metros cuadrados de concreto sólido, ladrillos y tuberías. Cuando analizas una propiedad como inversión, no debes calcular la rentabilidad proyectada sobre el aire o el ladrillo, sino sobre la superficie útil de uso real.",
+      "keywords": [
+        "casa",
+        "dinero",
+        "estres"
+      ],
+      "prompt_ia": "A close up of unfinished concrete walls and structural pillars inside a modern building construction site",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Espacio en muros y columnas",
+        "etiquetas": [
+          "Promedio de superficie no habitable"
+        ],
+        "valores": [
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "La diferencia entre estas dos medidas incide de manera permanente en los gastos fijos del inmueble. El valor de la cuota de administración se calcula con base en el coeficiente de copropiedad asignado en el reglamento de propiedad horizontal. En la mayoría de edificios, este coeficiente se determina utilizando el área construida o el área privada de tu inmueble. Si tu apartamento tiene muchos muros exteriores pesados o formas irregulares, podrías pagar una cuota mensual más elevada sin disfrutar de más metros interiores habitables. De igual manera, al arrendar la vivienda, los inquilinos solo valoran la amplitud real disponible. Un arrendatario paga por el espacio habitable, no por el grosor de las paredes que dividen el pasillo.",
+      "keywords": [
+        "presupuesto",
+        "banco",
+        "dinero"
+      ],
+      "prompt_ia": "A person reviewing monthly expense bills and house keys on a wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Cuando decidas vender el inmueble en el futuro, los compradores informados harán su propia comparación de mercado. Si vendes una propiedad promocionando solo el área construida, los peritos evaluadores bancarios ajustarán el valor según el área privada real durante el avalúo comercial. Los bancos conceden préstamos hipotecarios basados en el valor fijado por el avalúo oficial. Si existe un desfase desproporcionado entre lo que pides y los metros privados reales, el comprador tendrá problemas para financiar la compra. Conocer este dato te evita sorpresas amargas al negociar la reventa de tu propiedad.",
+      "keywords": [
+        "deuda",
+        "banco",
+        "tranquilidad"
+      ],
+      "prompt_ia": "An appraiser taking notes with a clipboard inside a sunlit residential apartment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Los balcones y las terrazas representan otro punto crítico en el análisis métrico. En los planos comerciales, la constructora suele sumar los metros del balcón dentro del área privada total. En una propiedad de ochenta metros cuadrados construidos, podrías tener sesenta y cinco metros de área interna habitable, cinco metros de balcón y diez metros de muros. Aunque un balcón ofrece esparcimiento, no tiene el mismo valor de uso ni el mismo costo constructivo que una habitación o una cocina. Al comparar dos apartamentos de igual precio y misma área total, elige siempre aquel que te ofrezca una mayor proporción de área privada interna utilizable.",
+      "keywords": [
+        "casa",
+        "inversion",
+        "datos"
+      ],
+      "prompt_ia": "A scenic balcony with view of a city skyline next to a modern apartment living room",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Distribución real de metros",
+        "etiquetas": [
+          "Área interna",
+          "Balcón",
+          "Muros y columnas"
+        ],
+        "valores": [
+          65,
+          5,
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " m²"
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Antes de firmar la promesa de compraventa o entregar cualquier cuota de separación, debes exigir la ficha técnica y la memoria descriptiva. Verifica en los folletos y en los planos arquitectónicos la casilla específica señalada como área privada libre. Multiplica el área privada por el costo del metro cuadrado promedio del sector para saber si el negocio es justo. En un apartamento como el del ejemplo, la diferencia de costo por metro real utilizable representa setecientos catorce mil pesos adicionales por metro cuadrado sobre la oferta inicial. Exigir claridad desde el principio es la mejor herramienta financiera para negociar descuentos o tomar mejores decisiones de inversión.",
+      "keywords": [
+        "ahorro",
+        "calculadora",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A detailed legal contract document with highlighting markers on real estate specifications",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Sobreprecio por metro útil",
+        "etiquetas": [
+          "Diferencia promedio por metro cuadrado usable"
+        ],
+        "valores": [
+          714000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Evaluar la compra de un inmueble exige mirar más allá del marketing de las constructoras. Comparar siempre los precios basándote en el área privada te garantiza pagar únicamente por los metros que vas a vivir o arrendar. La información objetiva protege tu patrimonio y maximiza tus ahorros al invertir en bienes raíces. Suscríbete a Plata con Datos para seguir aprendiendo a analizar tus decisiones financieras con números reales.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A person writing financial goals on a notebook next to a smartphone showing growth charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finca raiz",
+    "area privada",
+    "area construida",
+    "comprar apartamento",
+    "precio metro cuadrado",
+    "inversion inmobiliaria",
+    "plata con datos",
+    "finanzas personales"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "La división de trescientos millones de pesos entre setenta metros cuadrados resulta en cuatro millones doscientos ochenta y cinco mil setecientos catorce pesos por metro cuadrado, no cuatro millones doscientos ochenta y cinco mil pesos."
+    },
+    {
+      "seccion": "punto_7",
+      "motivo": "La cifra de setecientos catorce mil pesos depende directamente del precio y metraje del inmueble de la sección dos. Se declara explícitamente el supuesto para que la cifra sea verificable."
+    }
+  ],
+  "id": "fin_134",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,119 @@
+{
+  "titulo": "El impuesto oculto al remodelar tu vivienda",
+  "titulos_alternativos": [
+    "Impuesto de delineacion urbana en tu presupuesto",
+    "El cobro municipal que arruina tu remodelacion"
+  ],
+  "tema": "Impuesto de delineación urbana en remodelaciones de vivienda",
+  "texto_portada": "IMPUESTO OCULTO\nAL REMODELAR",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Una pared tumbada sin permiso destruye tus finanzas. Antes de renovar tu vivienda, debes calcular el impuesto de delineación urbana. Muchos olvidan este gasto obligatorio.",
+      "keywords": [
+        "casa",
+        "presupuesto"
+      ],
+      "prompt_ia": "A modern living room under renovation with exposed brick wall and construction tools placed on a wooden floor",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Este cobro municipal se aplica a las construcciones o remodelaciones de vivienda. En varias ciudades, la tarifa alcanza el tres por ciento sobre el presupuesto total de la obra.",
+      "keywords": [
+        "ciudad",
+        "dinero"
+      ],
+      "prompt_ia": "A modern city hall building with urban landscape architecture blueprints laid on a desk",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Tarifa habitual del impuesto",
+        "etiquetas": [
+          "Porcentaje sobre presupuesto de obra"
+        ],
+        "valores": [
+          3
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si gastas cincuenta millones de pesos en materiales y mano de obra, pagas un millón quinientos mil pesos al municipio antes de colocar el primer ladrillo.",
+      "keywords": [
+        "calculadora",
+        "inversion"
+      ],
+      "prompt_ia": "Hands using a calculator next to construction plans and stacks of Colombian peso bills",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Presupuesto de obra frente a impuesto",
+        "etiquetas": [
+          "Costo de obra",
+          "Impuesto inicial"
+        ],
+        "valores": [
+          50000000,
+          1500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Omitir este trámite frena tus trabajos y genera sanciones por infracción urbanística. Ajustar los números con anticipación protege tus ahorros y evita líos legales.",
+      "keywords": [
+        "estres",
+        "ahorro"
+      ],
+      "prompt_ia": "A stressed homeowner looking at legal documents with a stop notice seal on a house construction site",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Construir sin números claros destruye tu tranquilidad. Suscríbete a Plata con Datos para cuidar el dinero de tu hogar.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A smiling family standing happily in front of their newly renovated bright living room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "impuesto de delineación urbana",
+    "remodelación de vivienda",
+    "presupuesto de obra",
+    "licencia de construcción",
+    "finanzas personales",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_133",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

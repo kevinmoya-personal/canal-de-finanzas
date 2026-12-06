@@ -1,0 +1,126 @@
+{
+  "titulo": "El costo real del salario integral frente al ordinario",
+  "titulos_alternativos": [
+    "Salario integral o salario ordinario cual conviene mas",
+    "El engaño del salario integral que pocos ven"
+  ],
+  "tema": "Comparación financiera entre salario integral y salario ordinario",
+  "texto_portada": "SALARIO INTEGRAL\n¿CONVIENE?",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un salario integral alto engaña tu presupuesto mensual. A primera vista parece una fortuna enorme. Sin embargo, pierdes cobros adicionales valiosos al final del año.",
+      "keywords": [
+        "salario",
+        "presupuesto",
+        "dinero"
+      ],
+      "prompt_ia": "A professional employee looking at a paycheck statement with a serious expression in a modern office",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El sueldo ordinario te otorga la prima semestral, las cesantías y sus intereses. Esas prestaciones equivalen a recibir casi un dieciocho por ciento adicional sobre tu pago base.",
+      "keywords": [
+        "trabajo",
+        "monedas"
+      ],
+      "prompt_ia": "Stacks of coins and legal employment documents on a wooden desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Beneficio extra por año",
+        "etiquetas": [
+          "Ordinario",
+          "Integral"
+        ],
+        "valores": [
+          18,
+          0
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si te proponen un pago integral, exige mínimo un treinta por ciento más. Si te ofrecen menos, en realidad estás ganando menos plata por tu tiempo.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "Hands working on a financial spreadsheet using a calculator",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Aumento mínimo necesario",
+        "etiquetas": [
+          "Sobre el sueldo base"
+        ],
+        "valores": [
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Al terminar el contrato, tu liquidación se calcula sobre una cifra reducida. Un salario integral desprotege tus fondos para momentos de desempleo.",
+      "keywords": [
+        "estres",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person reflecting calmly while looking at bank statements at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Haz las cuentas completas antes de cambiar de trabajo. Suscríbete al canal para cuidar tu dinero con datos reales.",
+      "keywords": [
+        "meta",
+        "inversion"
+      ],
+      "prompt_ia": "A piggy bank beside a growing green plant symbolizing financial security",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "salario integral",
+    "salario ordinario",
+    "cesantías",
+    "prima legal",
+    "finanzas personales",
+    "contrato laboral",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "La prima semestral (ocho coma treinta y tres por ciento), las cesantías (ocho coma treinta y tres por ciento) y los intereses sobre cesantías (uno por ciento) suman un diecisiete coma sesenta y seis por ciento del salario base, no un treinta por ciento (el treinta por ciento es el factor prestacional legal del salario integral)."
+    }
+  ],
+  "id": "fin_132",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
