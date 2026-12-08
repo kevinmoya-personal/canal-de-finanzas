@@ -1,0 +1,116 @@
+{
+  "titulo": "Por qué ganar más dinero te deja igual de quebrado",
+  "titulos_alternativos": [
+    "El peligro oculto de aumentar tus gastos al ganar más plata",
+    "La trampa del aumento de sueldo que arruina tu presupuesto"
+  ],
+  "tema": "Inflación del estilo de vida",
+  "texto_portada": "MÁS SUELDO\nMÁS DEUDAS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu nuevo sueldo alto no evitará tus deudas. Recibes un ascenso y subes tus gastos de inmediato al mismo nivel. Al final del mes sigues igual de colgado.",
+      "keywords": [
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "A person looking at a paycheck with a mixed expression of joy and sudden concern",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La mente busca recompensas rápidas tras un logro laboral. Cambias el celular, pides comida a domicilio y buscas un arriendo más alto. Esos pequeños lujos elevan tus gastos fijos para siempre.",
+      "keywords": [
+        "celular",
+        "compras",
+        "casa"
+      ],
+      "prompt_ia": "A person upgrading their lifestyle with luxury items and expensive meals",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si pasas de ganar dos millones de pesos a tres millones, no gastes ese millón extra. Ahorrar el cincuenta por ciento de ese aumento te deja quinientos mil pesos libres cada mes.",
+      "keywords": [
+        "presupuesto",
+        "ahorro",
+        "calculadora"
+      ],
+      "prompt_ia": "A piggy bank being filled with extra money next to a financial plan",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ahorro mensual recomendado",
+        "etiquetas": [
+          "Cincuenta por ciento del aumento"
+        ],
+        "valores": [
+          500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Subir tus gastos al ritmo de tus ingresos te encadena a tu puesto de trabajo. Sin un colchón financiero, un imprevisto destruye tu tranquilidad en cuestión de días.",
+      "keywords": [
+        "trabajo",
+        "estres",
+        "deuda"
+      ],
+      "prompt_ia": "A stressed worker sitting at a desk covered with bills and paperwork",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "La riqueza no depende de cuánto ganas, sino de cuánta plata conservas cada mes. Suscríbete a Plata con Datos y protege tus ingresos hoy.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A peaceful person reviewing growing financial charts on a laptop at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "presupuesto",
+    "salario",
+    "colombia",
+    "inflacion del estilo de vida"
+  ],
+  "verificacion": [],
+  "id": "fin_138",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

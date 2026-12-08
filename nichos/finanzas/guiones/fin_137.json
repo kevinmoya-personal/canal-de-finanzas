@@ -1,0 +1,124 @@
+{
+  "titulo": "El peligro oculto de los créditos educativos variables",
+  "titulos_alternativos": [
+    "Cómo la inflación destruye tu crédito de estudio",
+    "La verdad sobre las tasas variables en tu deuda estudiantil"
+  ],
+  "tema": "Impacto de la tasa de interés variable e inflación en créditos educativos",
+  "texto_portada": "CRÉDITO EDUCATIVO\nTE AHOGA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu crédito educativo se infla mientras estudias. Aceptas una tasa variable pensando únicamente en tu graduación. Sin embargo, cuando la inflación sube, la deuda aumenta sin parar.",
+      "keywords": [
+        "deuda",
+        "estres"
+      ],
+      "prompt_ia": "A worried university student looking at a large stack of bills in a classroom",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Muchos préstamos de estudio se ajustan según la inflación anual. Si la inflación es del diez por ciento, tu saldo adeudado se incrementa en esa misma proporción. Pagas cada mes, pero el capital no baja.",
+      "keywords": [
+        "inflacion",
+        "banco"
+      ],
+      "prompt_ia": "A financial chart showing a steep upward curve representing inflation and debt",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Aumento del saldo por inflación",
+        "etiquetas": [
+          "Incremento directo"
+        ],
+        "valores": [
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Al graduarte, entras al mercado laboral esperando ganar un millón de pesos. Sin embargo, la cuota recalculada del préstamo puede devorar la mitad de tu sueldo recién ganado.",
+      "keywords": [
+        "salario",
+        "presupuesto"
+      ],
+      "prompt_ia": "A young professional holding a paycheck with half of it disappearing in taxes and debt",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Distribución del salario inicial",
+        "etiquetas": [
+          "Pago del crédito",
+          "Dinero libre"
+        ],
+        "valores": [
+          500000,
+          500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Hacer abonos extraordinarios directamente al capital durante la carrera reduce la base sobre la que se calcula el ajuste. Un esfuerzo pequeño te ahorra millones en intereses futuros.",
+      "keywords": [
+        "ahorro",
+        "dinero"
+      ],
+      "prompt_ia": "A hand putting extra coins directly into a glass jar labeled capital investment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa siempre la letra pequeña de tu contrato financiero antes de matricularte. Suscríbete a Plata con Datos para cuidar tu dinero con decisiones informadas.",
+      "keywords": [
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person reading a contract with a magnifying glass with a clear light background",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "credito educativo",
+    "tasa variable",
+    "inflacion",
+    "finanzas personales",
+    "deuda universitaria",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "Se confunden puntos porcentuales con el porcentaje de inflación. Si la inflación es del diez por ciento, el saldo se incrementa en ese mismo diez por ciento; subir diez puntos porcentuales implica una variación diferente."
+    }
+  ],
+  "id": "fin_137",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

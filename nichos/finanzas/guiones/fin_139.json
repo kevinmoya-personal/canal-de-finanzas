@@ -1,0 +1,215 @@
+{
+  "titulo": "Por qué un aumento de sueldo no siempre te hace más rico",
+  "titulos_alternativos": [
+    "La trampa del salario nominal y la inflación",
+    "La ilusión monetaria que empobrece tu bolsillo"
+  ],
+  "tema": "La ilusión monetaria y por qué un incremento salarial nominal no garantiza mayor poder de compra",
+  "texto_portada": "AUMENTO FALSO DE SUELDO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un aumento de sueldo puede dejarte más pobre. Celebras con entusiasmo cuando tu jefe anuncia un aumento del diez por ciento en tu salario. Sientes que al fin podrás ahorrar más dinero o pagar tus deudas pendientes. Sin embargo, al ir al supermercado a fin de mes notas algo extraño. La misma cuenta de siempre ahora cuesta mucho más que antes. Tu cuenta bancaria muestra un número más alto, pero tu carrito de compras lleva exactamente los mismos productos. Esto ocurre porque confundimos la cantidad de billetes con la capacidad real de comprar cosas. La ilusión monetaria es una trampa mental muy común en nuestra economía. Caer en ella te hace celebrar ganancias en papel mientras tu poder adquisitivo disminuye sin que lo notes.",
+      "keywords": [
+        "salario",
+        "compras",
+        "dinero"
+      ],
+      "prompt_ia": "A stressed worker holding a paycheck while looking at expensive grocery store receipts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El salario nominal es la cantidad exacta de dinero que recibes por tu trabajo cada quincena. Si ganas tres millones de pesos, ese es tu valor nominal. Por otro lado, el salario real representa la cantidad de bienes y servicios que puedes comprar con ese dinero. Imagina que el año pasado podías comprar diez canastas de alimentos con tu sueldo completo. Si este año ganas más pesos, pero solo puedes comprar nueve canastas iguales, tu salario real bajó. Tu cerebro tiende a fijarse solo en la cifra grande que entra a la cuenta débito. Esa fijación en el valor nominal crea una falsa sensación de riqueza y seguridad económica. Comprender la diferencia entre estos dos conceptos es el primer paso para proteger tu bolsillo.",
+      "keywords": [
+        "banco",
+        "compras",
+        "datos"
+      ],
+      "prompt_ia": "A concept illustration comparing banknotes with a grocery basket losing items",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Analicemos una situación cotidiana para entender la matemática del salario real. Imagina que recibes un incremento del diez por ciento en tu salario nominal durante este año. Al mismo tiempo, la inflación global o los precios del mercado suben un doce por ciento. En papel recibes más billetes a fin de mes, pero perdiste casi un uno coma ocho por ciento de tu capacidad de compra original. Para no perder dinero en términos reales, tu sueldo debe subir exactamente al mismo ritmo o por encima del aumento de precios. Si la inflación supera tu aumento salarial, en realidad estás trabajando por menos valor cada hora. Los números en tu extracto bancario crecen, pero el costo de la vida sube más rápido. Sin datos exactos, es fácil interpretar un retroceso económico como un triunfo personal.",
+      "keywords": [
+        "inflacion",
+        "calculadora",
+        "salario"
+      ],
+      "prompt_ia": "A balance scale with salary increase on one side and inflation weight on the other",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Aumento Salarial vs Inflación",
+        "etiquetas": [
+          "Aumento salarial",
+          "Inflación"
+        ],
+        "valores": [
+          10,
+          12
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Existe otro factor silencioso que reduce el valor de tu nuevo sueldo al instante. Cuando tu salario nominal sube, también aumentan los impuestos y las aportaciones a la seguridad social. En muchos países de la región, un incremento salarial puede moverte a una escala tributaria superior. Esto significa que la retención en la fuente sobre tu sueldo sube de manera automática. Al final del mes, el dinero neto que entra a tu cuenta bancaria es menor a lo que calculaste en papel. Por ejemplo, un aumento del diez por ciento en bruto puede convertirse en apenas seis por ciento después de descuentos legales. Antes de festejar un aumento o negociar tu contrato, debes calcular el impacto de los impuestos. El dinero bruto impresiona a la vista, pero solo el dinero neto paga las facturas cotidianas.",
+      "keywords": [
+        "banco",
+        "presupuesto",
+        "dinero"
+      ],
+      "prompt_ia": "A paycheck showing gross income being reduced by tax deductions",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Aumento Bruto vs Neto",
+        "etiquetas": [
+          "Aumento bruto",
+          "Aumento neto"
+        ],
+        "valores": [
+          10,
+          6
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "La ilusión monetaria activa una trampa psicológica llamada inflación del estilo de vida. Al ver un número más alto en la quincena, de inmediato elevas tus gastos diarios sin necesidad. Empiezas a pedir comida a domicilio con mayor frecuencia o cambias de vehículo de forma apresurada. Asumes compromisos financieros más caros porque crees que ahora tienes un presupuesto mucho más holgado. Sin embargo, si tu sueldo solo subió a la par con los precios del mercado, no tienes dinero extra disponible. Tus gastos fijos de arriendo, servicios y comida ya absorben todo ese incremento nominal. Al sumar deudas adicionales a una capacidad de compra estancada, el estrés financiero aparece rápido. Gastar más solo por tener billetes más grandes te encadena a vivir al límite de tus ingresos.",
+      "keywords": [
+        "estres",
+        "casa",
+        "tarjeta"
+      ],
+      "prompt_ia": "A person looking worried while holding multiple credit cards and luxury shopping bags",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "La inflación oficial que reporta el gobierno es un promedio general de toda la economía. Sin embargo, tu inflación personal depende de la forma exacta en que gastas tu dinero cada mes. Si gastas la mayor parte de tu sueldo en alimentos y arriendo, la realidad puede ser más severa. Los productos de la canasta básica suelen subir más rápido que los servicios o los bienes de lujo. Un incremento salarial del ocho por ciento puede parecer justo según el índice general del mercado. Pero si la comida que compras subió quince por ciento, tu presupuesto familiar sufre un impacto negativo grave. Cada hogar enfrenta una presión económica diferente según su estilo de vida y sus responsabilidades. Medir solo el índice oficial te impide ver la velocidad real con la que se erosiona tu patrimonio.",
+      "keywords": [
+        "inflacion",
+        "familia",
+        "compras"
+      ],
+      "prompt_ia": "A family at a dining table looking at a chart of rising food prices",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Aumento vs Precios Alimentos",
+        "etiquetas": [
+          "Aumento salarial",
+          "Inflación alimentos"
+        ],
+        "valores": [
+          8,
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Cuando la inflación se mantiene alta, los bancos centrales suben las tasas de interés para frenar el consumo. Esto provoca que el costo del crédito y el uso de las tarjetas se vuelva más caro. Si tienes deudas a tasa variable o piensas pedir un préstamo para vivienda, el impacto es directo. Tu nuevo salario nominal puede consumirse por completo al pagar cuotas mensuales más elevadas que antes. Lo que parecía un alivio financiero se convierte en una trampa para tu presupuesto personal. Los bancos cobran más por prestarnos dinero mientras la plata en tu cuenta pierde capacidad de compra. Endeudarse pensando que el aumento salarial cubrirá las cuotas adicionales es un error muy común. Las tasas elevadas reducen la holgura del hogar y anulan cualquier avance en tu salario nominal.",
+      "keywords": [
+        "interes",
+        "deuda",
+        "banco"
+      ],
+      "prompt_ia": "A bank building with high interest rate percentage symbols weighing down on debt documents",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Para vencer la ilusión monetaria debes ajustar la forma en que mides tus finanzas personales. Primero, calcula siempre tus ingresos en términos reales antes de tomar compromisos financieros largos. Resta la inflación de tu categoría de gasto al porcentaje de tu nuevo incremento salarial. Si el resultado es cero o negativo, debes mantener un presupuesto austero y no incrementar gastos innecesarios. Segundo, utiliza la llegada de un aumento para automatizar tu ahorro en lugar de elevar tu consumo diario. Destina la mitad de cualquier incremento bruto hacia tu fondo de emergencia o inversiones seguras. De esta forma proteges tu poder adquisitivo contra la depreciación y construyes tranquilidad patrimonial a largo plazo. Controlar las emociones ante el dinero es el secreto fundamental de una economía saludable.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person organizing savings jars and investment charts calmly at a desk",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ahorro del Aumento Salarial",
+        "etiquetas": [
+          "Porcentaje recomendado para ahorro"
+        ],
+        "valores": [
+          50
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Entender tus finanzas con datos reales te protege de tomar decisiones basadas en ilusiones. Recibir más dinero en la quincena se siente muy bien, pero proteger tu poder de compra es lo que realmente te dará tranquilidad. No permitas que la inflación silenciosa consuma los frutos de tu esfuerzo de todo el año. Analiza tus números con cabeza fría, ajusta tu presupuesto y toma el control de tu dinero hoy mismo. Suscríbete a Plata con Datos para dominar la información financiera que cuida tu bolsillo cada semana.",
+      "keywords": [
+        "datos",
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A subscriber clicking a follow button on a financial analytics channel",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "inflacion",
+    "salario real",
+    "finanzas personales",
+    "ilusión monetaria",
+    "poder adquisitivo",
+    "ahorro",
+    "presupuesto",
+    "bancos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "El cálculo de la pérdida de poder adquisitivo no se realiza mediante una resta directa (diez por ciento menos doce por ciento). La fórmula del salario real da como resultado uno coma diez dividido entre uno coma doce, lo que equivale a una pérdida real del uno coma setenta y nueve por ciento (casi un uno coma ocho por ciento), y no del dos por ciento."
+    }
+  ],
+  "id": "fin_139",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

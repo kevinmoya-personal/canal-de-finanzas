@@ -1,0 +1,124 @@
+{
+  "titulo": "Cómo elegir entre renta fija y variable según tu plazo",
+  "titulos_alternativos": [
+    "El error al invertir a corto plazo en la bolsa",
+    "Renta fija o variable según tu horizonte de inversión"
+  ],
+  "tema": "Horizonte de inversión y elección entre renta fija y renta variable",
+  "texto_portada": "DÓNDE INVERTIR\nTU PLAZO MANDA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Corres un alto riesgo de perder plata si inviertes a un año en acciones. El tiempo que dejas tu dinero guardado determina el tipo de fondo que debes elegir.",
+      "keywords": [
+        "inversion",
+        "tiempo"
+      ],
+      "prompt_ia": "A stressed investor looking at financial market charts on a computer screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si necesitas tu plata en doce meses para unas vacaciones o la cuota de tu casa, la renta fija es la opción correcta. Te entrega rendimientos predecibles sin el susto de caídas repentinas.",
+      "keywords": [
+        "casa",
+        "tranquilidad",
+        "banco"
+      ],
+      "prompt_ia": "A happy family receiving keys to a new residential apartment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Para metas a diez o veinte años como tu jubilación, la renta variable aprovecha el interés compuesto. Aunque la bolsa oscile mes a mes, el tiempo absorbe las caídas y multiplica tu patrimonio.",
+      "keywords": [
+        "jubilacion",
+        "bolsa",
+        "interes"
+      ],
+      "prompt_ia": "An elderly couple walking peacefully in a green park",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Con un horizonte a diez años la renta variable entrega en promedio un diez por ciento anual, mientras que la renta fija rinde cerca del cuatro por ciento. El plazo reduce el riesgo.",
+      "keywords": [
+        "datos",
+        "dinero",
+        "calculadora"
+      ],
+      "prompt_ia": "A financial desk with a calculator and digital reports showing graphs",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rendimiento promedio a diez años",
+        "etiquetas": [
+          "Renta fija",
+          "Renta variable"
+        ],
+        "valores": [
+          4,
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Tu plazo de inversión manda sobre la rentabilidad. Suscríbete a Plata con Datos para aprender a mover tus ahorros con datos reales.",
+      "keywords": [
+        "meta",
+        "ahorro"
+      ],
+      "prompt_ia": "A smartphone showcasing personal finance apps with steady growth",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "renta fija",
+    "renta variable",
+    "inversiones",
+    "horizonte de inversion",
+    "ahorro",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "Afirmar categóricamente que se perderá dinero al invertir a un año en acciones es incorrecto, pues es un mercado volátil que puede generar ganancias o pérdidas en ese horizonte; lo adecuado es mencionar el alto riesgo."
+    }
+  ],
+  "id": "fin_136",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

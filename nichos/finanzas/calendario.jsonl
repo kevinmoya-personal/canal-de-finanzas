@@ -325,3 +325,11 @@
 {"fecha": "2026-12-06", "hueco": "largo", "destino": "asignado", "guion_id": "fin_134", "hora": "18:00", "anotado_en": "2026-12-06T17:28:44"}
 {"fecha": "2026-12-06", "hueco": "largo", "destino": "youtube", "guion_id": "fin_134", "id": "O-cYJuPqueE", "hora": "2026-12-06T18:00:00-05:00", "anotado_en": "2026-12-06T17:28:50"}
 {"fecha": "2026-12-07", "hueco": "short_1", "destino": "asignado", "guion_id": "fin_135", "hora": "07:30", "anotado_en": "2026-12-07T21:34:24"}
+{"fecha": "2026-12-08", "hueco": "short_1", "destino": "asignado", "guion_id": "fin_136", "hora": "07:30", "anotado_en": "2026-12-08T20:09:42"}
+{"fecha": "2026-12-08", "hueco": "short_2", "destino": "asignado", "guion_id": "fin_137", "hora": "12:30", "anotado_en": "2026-12-08T20:15:08"}
+{"fecha": "2026-12-08", "hueco": "short_3", "destino": "asignado", "guion_id": "fin_138", "hora": "19:30", "anotado_en": "2026-12-08T20:19:52"}
+{"fecha": "2026-12-08", "hueco": "short_3", "destino": "youtube", "guion_id": "fin_138", "id": "JEEOc5Ykoys", "hora": "2026-12-08T19:30:00-05:00", "anotado_en": "2026-12-08T20:19:56"}
+{"fecha": "2026-12-08", "hueco": "short_3", "destino": "facebook", "guion_id": "fin_138", "id": "1876651096686210", "hora": "2026-12-08T19:30:00-05:00", "anotado_en": "2026-12-08T20:20:05"}
+{"fecha": "2026-12-08", "hueco": "largo", "destino": "asignado", "guion_id": "fin_139", "hora": "18:00", "anotado_en": "2026-12-08T20:46:43"}
+{"fecha": "2026-12-08", "hueco": "largo", "destino": "youtube", "guion_id": "fin_139", "id": "kJWs99ZTb18", "hora": "2026-12-08T18:00:00-05:00", "anotado_en": "2026-12-08T20:46:49"}
+{"fecha": "2026-12-08", "hueco": "post_2", "destino": "facebook", "id": "122120190159513443", "imagen": "/home/runner/work/canal-de-finanzas/canal-de-finanzas/nichos/finanzas/output/posts/2026-12-08_2.png", "hora": "21:00", "anotado_en": "2026-12-08T20:47:25"}
