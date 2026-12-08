@@ -1,0 +1,131 @@
+{
+  "titulo": "El golpe de la inflación en el mantenimiento de tu carro",
+  "titulos_alternativos": [
+    "Por qué reparar tu carro usado cuesta el doble hoy",
+    "El costo oculto de aplazar el taller mecánico"
+  ],
+  "tema": "Efecto de la inflación en los costos de mantenimiento y repuestos de vehículos usados",
+  "texto_portada": "REPARAR TU CARRO CUESTA MÁS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un mantenimiento aplazado cuesta el doble por los daños mecánicos acumulados. Dejar tu vehículo sin cambio de aceite desgasta repuestos importados que suben de precio cada mes.",
+      "keywords": [
+        "inflacion",
+        "presupuesto"
+      ],
+      "prompt_ia": "A worried car owner looking at a mechanical engine bay in a garage",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Los repuestos para vehículos usados subieron por encima del índice general. Un kit de distribución que costaba cuatrocientos mil pesos hoy supera los seiscientos mil pesos fácilmente.",
+      "keywords": [
+        "inflacion",
+        "compras",
+        "datos"
+      ],
+      "prompt_ia": "Car spare parts like timing belts and filters laid out on a table with a price tag",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo kit de distribución",
+        "etiquetas": [
+          "Antes",
+          "Hoy"
+        ],
+        "valores": [
+          400000,
+          600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Ignorar un ruido leve en las pastillas de freno para cuidar la plata hoy destruye tu bolsillo. Dañar los discos por falta de cambio multiplica por tres tu factura final.",
+      "keywords": [
+        "calculadora",
+        "estres",
+        "presupuesto"
+      ],
+      "prompt_ia": "A mechanic inspecting worn brake pads on a vehicle tire wheel",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "El mantenimiento preventivo anual exige cerca del cinco por ciento del valor del auto. Esperar a una falla correctiva mayor eleva el gasto al quince por ciento.",
+      "keywords": [
+        "dinero",
+        "datos",
+        "deuda"
+      ],
+      "prompt_ia": "A person looking stressfully at a detailed mechanic invoice bill inside a car",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto anual sobre valor del carro",
+        "etiquetas": [
+          "Preventivo",
+          "Correctivo"
+        ],
+        "valores": [
+          5,
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Aparta una cuota fija en tu presupuesto mensual para el taller mecánico. Suscríbete a Plata con Datos y cuida el dinero de tu hogar con información real.",
+      "keywords": [
+        "tranquilidad",
+        "presupuesto",
+        "ahorro"
+      ],
+      "prompt_ia": "A happy driver behind the steering wheel driving safely on a clean city street",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "mantenimiento de carros",
+    "inflacion",
+    "presupuesto familiar",
+    "vehiculos usados",
+    "ahorro de dinero",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "Afirmar que el mantenimiento aplazado cuesta el doble por la inflación es erróneo. Con la inflación promedio de Colombia de entre el cuatro y el cinco por ciento anual, los precios no se duplican en el corto plazo; el aumento drástico en el costo al aplazar un mantenimiento se debe al deterioro de las piezas y daños mecánicos acumulados."
+    }
+  ],
+  "id": "fin_135",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
