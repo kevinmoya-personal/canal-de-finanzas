@@ -1,0 +1,136 @@
+{
+  "titulo": "Tu liquidación debe incluir la dotación que no te dieron",
+  "titulos_alternativos": [
+    "Cobrar en dinero las dotaciones pendientes al renunciar",
+    "El pago que tu empresa te debe si no te dio uniformes"
+  ],
+  "tema": "Compensación en dinero por dotación laboral no entregada al finalizar el contrato",
+  "texto_portada": "COBRA TUS\nUNIFORMES",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu empresa tiene la obligación de entregarte dotación si ganabas menos de dos salarios mínimos. Sin embargo, este beneficio es en especie y la ley colombiana prohíbe pagarlo en efectivo al terminar tu contrato.",
+      "keywords": [
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "A close up of a signed formal employment contract document sitting on a clean wooden office desk beside an envelope with cash.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Al finalizar el contrato la regla no cambia a un pago en dinero. Para recibir dinero por las dotaciones no entregadas, debes demostrar ante un juez que tuviste que comprar tu propia ropa de trabajo para laborar.",
+      "keywords": [
+        "trabajo",
+        "presupuesto"
+      ],
+      "prompt_ia": "A neatly folded business outfit and work shoes placed on a polished table inside a modern office room.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Este derecho en especie aplica si llevas más de tres meses en la empresa. Cada cuatro meses debieron entregarte un par de zapatos y un vestido de trabajo apropiado para tus funciones.",
+      "keywords": [
+        "calculadora",
+        "dinero"
+      ],
+      "prompt_ia": "A hand holding a calculator over financial papers on a desk next to stack of coins.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Valor compensatorio estimado",
+        "etiquetas": [
+          "Una dotación",
+          "Dos dotaciones",
+          "Tres dotaciones"
+        ],
+        "valores": [
+          200000,
+          400000,
+          600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "No busques este valor en el desglose de tu liquidación final. Si sufriste un perjuicio económico al tener que comprar tus prendas, tienes tres años para reclamar una indemnización ante la justicia laboral.",
+      "keywords": [
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A professional worker reviewing a printed financial report with a pen in hand in a bright room.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Recuperar lo que te deben protege tus finanzas en la transición laboral. Síguenos en Plata con Datos para defender tu bolsillo.",
+      "keywords": [
+        "ahorro",
+        "meta"
+      ],
+      "prompt_ia": "A confident worker walking out of an office building into a sunny city street holding a portfolio.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "liquidacion laboral",
+    "dotacion de trabajo",
+    "derechos laborales",
+    "finanzas personales",
+    "plata con datos",
+    "derecho laboral colombia",
+    "pago de uniformes",
+    "salario minimo"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "En Colombia, el artículo doscientos treinta y cuatro del Código Sustantivo del Trabajo prohíbe expresamente el pago de la dotación en dinero, y la jurisprudencia aclara que no es un rubro que se liquide ni se pague automáticamente en efectivo al finalizar el contrato."
+    },
+    {
+      "seccion": "punto_1",
+      "motivo": "Es erróneo afirmar que la regla cambia al terminar el contrato para obligar a pagar dinero. Según la Corte Suprema de Justicia, la no entrega de dotaciones no da derecho a recibir dinero en la liquidación, salvo que el trabajador demuestre judicialmente haber incurrido en un gasto propio por no recibir las prendas."
+    },
+    {
+      "seccion": "punto_2",
+      "motivo": "Aunque los plazos de entrega y la antigüedad exigida son correctos, no existe una equivalencia monetaria fija de compensación como seiscientos mil pesos, pues las dotaciones no forman parte de una tabla ni de una liquidación laboral directa."
+    },
+    {
+      "seccion": "punto_3",
+      "motivo": "La dotación jamás aparece como rubro a pagar dentro de la liquidación final o paz y salvo. Si bien la prescripción de las acciones laborales es de tres años, lo que se reclama ante la justicia es una indemnización por perjuicios probados y no un saldo directo acumulado."
+    }
+  ],
+  "id": "fin_142",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

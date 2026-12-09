@@ -1,0 +1,124 @@
+{
+  "titulo": "El peligro oculto de los bonos de alimentación en tu pensión",
+  "titulos_alternativos": [
+    "Por qué los vales de comida bajan tu jubilación",
+    "Los bonos no salariales pueden arruinar tu futura pensión"
+  ],
+  "tema": "Impacto de los vales o bonos no salariales en la liquidación de la pensión",
+  "texto_portada": "BONOS QUE RESTAN PENSIÓN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Los bonos de alimentación reducen tu futura pensión. Recibir parte de tu sueldo en vales parece un gran beneficio libre de impuestos. Sin embargo, ese dinero no suma para tu jubilación.",
+      "keywords": [
+        "salario",
+        "jubilacion",
+        "dinero"
+      ],
+      "prompt_ia": "A worker receiving monthly digital meal vouchers on a smartphone screen, subtle shadow showing financial impact",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si ganas tres millones de pesos pero un millón entra como bono de alimentación, tu empresa solo cotiza sobre dos millones a tu pensión. Reduces un tercio de tu base contributiva sin darte cuenta.",
+      "keywords": [
+        "trabajo",
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A pay slip dividing income into base salary and meal vouchers, highlighting pension base difference",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Base de cotización real",
+        "etiquetas": [
+          "Sueldo real",
+          "Base cotizada"
+        ],
+        "valores": [
+          3000000,
+          2000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Ese menor aporte mensual acumula un impacto gigante con los años. Al jubilarte, tu mesada puede bajar hasta un treinta por ciento frente a lo que habías proyectado.",
+      "keywords": [
+        "jubilacion",
+        "datos",
+        "tiempo"
+      ],
+      "prompt_ia": "An older person looking at pension projection graphs showing reduced monthly payout",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida en mesada pensional",
+        "etiquetas": [
+          "Reducción potencial"
+        ],
+        "valores": [
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Evalúa siempre si te conviene aceptar auxilios no salariales. El ahorro de impuestos de hoy se convierte en una pérdida permanente en el dinero de tu vejez.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person reviewing an employment contract with a pen and magnifying glass",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa la letra pequeña de tus bonos para proteger tu retiro. Suscríbete a Plata con Datos para tomar el control de tu bolsillo con información real.",
+      "keywords": [
+        "datos",
+        "meta"
+      ],
+      "prompt_ia": "Financial growth indicators with solid data graphics representing smart decisions",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "jubilación",
+    "pensión",
+    "bonos de alimentación",
+    "vales de comida",
+    "auxilios no salariales",
+    "ahorro",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_140",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

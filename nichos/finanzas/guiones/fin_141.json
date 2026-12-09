@@ -1,0 +1,124 @@
+{
+  "titulo": "Por qué malgastas el dinero inesperado tan rápido",
+  "titulos_alternativos": [
+    "La trampa mental que destruye tu bono extra",
+    "El sesgo de contabilidad mental que quema tu plata"
+  ],
+  "tema": "Sesgo de contabilidad mental",
+  "texto_portada": "DINERO EXTRA\nTE ENGAÑA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un bono imprevisto se evapora antes que tu sueldo. Crees que es un regalo libre y terminas malgastándolo sin pensar.",
+      "keywords": [
+        "dinero",
+        "salario"
+      ],
+      "prompt_ia": "A person receiving surprise money looking excited while holding cash",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Tu cerebro trata un peso ganado con sudor de forma distinta a un dinero imprevisto. Tendemos a gastar el dinero extra de manera impulsiva en antojos, mientras que cuidamos con más rigor el sueldo regular.",
+      "keywords": [
+        "presupuesto",
+        "compras"
+      ],
+      "prompt_ia": "A brain split into two distinct financial categories showing money management",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto en antojos por origen",
+        "etiquetas": [
+          "Dinero extra",
+          "Sueldo regular"
+        ],
+        "valores": [
+          80,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Esta trampa psicológica destruye tu capacidad de ahorro. Si sumas cada bonificación o devolución del año, descubres una fortuna. Ese saldo servía para pagar tu tarjeta o construir tu tranquilidad.",
+      "keywords": [
+        "deuda",
+        "tarjeta",
+        "ahorro"
+      ],
+      "prompt_ia": "A person looking at credit card debt and missing savings opportunities",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para vencer este sesgo aplica la regla de las veinticuatro horas. Cuando recibas plata inesperada, guárdala un día entero antes de tocarla. Tu mente enfriará el impulso y tratará ese monto con la misma seriedad.",
+      "keywords": [
+        "tiempo",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A clock ticking next to a piggy bank showing patience and self control",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Espera antes de gastar",
+        "etiquetas": [
+          "Horas para enfriar el impulso"
+        ],
+        "valores": [
+          24
+        ],
+        "prefijo": "",
+        "sufijo": " horas"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "El valor de un peso no cambia según su origen. Asigna cada centavo a tus metas reales antes de malgastarlo. Suscríbete a Plata con Datos para dominar tus finanzas.",
+      "keywords": [
+        "meta",
+        "datos"
+      ],
+      "prompt_ia": "A person organizing coin stacks with clear financial goals in mind",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "contabilidad mental",
+    "psicologia financiera",
+    "ahorro",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "La afirmación de que se gasta exactamente el ochenta por ciento del dinero extra en antojos frente al veinte por ciento del sueldo regular no es una cifra de conocimiento general ni un dato estadístico universalmente aceptado."
+    }
+  ],
+  "id": "fin_141",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

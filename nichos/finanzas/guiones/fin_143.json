@@ -1,0 +1,215 @@
+{
+  "titulo": "Cómo calcular la inflación futura usando bonos del Estado",
+  "titulos_alternativos": [
+    "El truco de los bonos para predecir la inflación",
+    "Calcula la inflación esperada con este dato del mercado"
+  ],
+  "tema": "Estimación de la inflación esperada mediante la comparación de bonos de tasa fija y bonos indexados a la inflación",
+  "texto_portada": "PREDICE LA\nINFLACIÓN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus ahorros perderán valor si no entiendes la inflación. Tu banco y los grandes inversionistas no adivinan el futuro cuando mueven su dinero. Ellos usan un cálculo matemático muy sencillo comparando dos tipos de bonos de deuda pública. Esta cuenta te permite saber con anticipación si estás tomando la decisión correcta al amarrar una tasa fija. Aprender a interpretar este número te da una ventaja enorme sobre el ciudadano común. En este video aprenderás a calcular la inflación esperada usando datos reales del mercado.",
+      "keywords": [
+        "datos",
+        "dinero",
+        "inversion"
+      ],
+      "prompt_ia": "A clean visual representation of financial markets, financial graphics on sleek monitors with gold elements and subtle glowing data points",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La inflación es el enemigo silencioso de tus finanzas personales. Si guardas un millón de pesos debajo del colchón o en una cuenta tradicional, el próximo año vas a comprar menos cosas con el mismo billete. Por eso, antes de prestar tu dinero o hacer una inversión a largo plazo, necesitas calcular cuánto valor va a perder esa plata en el tiempo. Las encuestas de opinión suelen equivocarse con frecuencia. Los precios en el supermercado suben sin avisar. Sin embargo, existe un lugar donde millones de personas arriesgan su patrimonio basándose en proyecciones reales: el mercado de deuda pública.",
+      "keywords": [
+        "inflacion",
+        "compras",
+        "ahorro"
+      ],
+      "prompt_ia": "Shopping cart inside a supermarket with prices rising, clean high quality studio lighting",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Cuando un gobierno necesita recursos financieros para sus proyectos, emite títulos de deuda conocidos como bonos. Como inversionista, tienes dos caminos principales para prestar tu dinero al Estado. El primer camino es el bono de tasa fija. En este contrato, el emisor te promete pagar exactamente el mismo porcentaje cada año hasta el vencimiento del título. Por ejemplo, te ofrecen un rendimiento del diez por ciento anual. El segundo camino es el bono indexado a la inflación. En este caso, el bono no promete una cifra fija final, sino que te paga un porcentaje base más lo que suba el costo de vida durante ese periodo.",
+      "keywords": [
+        "banco",
+        "deuda",
+        "inversion"
+      ],
+      "prompt_ia": "Two wooden signs pointing in different financial directions on a clean desk with financial documents",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rendimiento ofrecido por tipo de bono",
+        "etiquetas": [
+          "Bono Tasa Fija",
+          "Bono Indexado Base"
+        ],
+        "valores": [
+          10,
+          4
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Analicemos primero la opción de la tasa fija. Supongamos que compras un bono que te paga el diez por ciento anual a un plazo de cinco años. Si la inflación de tu país se mantiene baja, digamos en un cuatro por ciento, tu ganancia real será excelente. Estarás ganando seis puntos porcentuales por encima del aumento general de los precios. Sin embargo, el riesgo aparece cuando la economía se complica. Si la inflación se dispara al doce por ciento, tu rendimiento del diez por ciento se queda corto. En esa situación, pierdes poder de compra aunque el gobierno te entregue puntual cada peso prometido.",
+      "keywords": [
+        "interes",
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "A graph showing a fixed line while a red inflation line rises above it, clean business aesthetic",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rendimiento real frente a inflación alta",
+        "etiquetas": [
+          "Tasa Fija",
+          "Inflación Alta"
+        ],
+        "valores": [
+          10,
+          12
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El bono indexado funciona como un escudo protector contra la subida de precios. Imaginemos que este título te ofrece una tasa fija del cuatro por ciento más el ajuste de la inflación anual. Si el costo de vida sube un tres por ciento, tu ganancia total será del siete por ciento. Pero si la inflación se trepa al doce por ciento, tu rendimiento total subirá automáticamente al dieciséis por ciento. Este mecanismo asegura que tu plata siempre conserve su capacidad de compra original más una ganancia constante. Por esta razón, los grandes inversionistas buscan estos títulos cuando temen un aumento inesperado en los precios.",
+      "keywords": [
+        "tranquilidad",
+        "inversion",
+        "monedas"
+      ],
+      "prompt_ia": "A protective glowing shield over stacks of coins and investment certificates",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rendimiento del bono indexado por escenario",
+        "etiquetas": [
+          "Inflación Baja",
+          "Inflación Alta"
+        ],
+        "valores": [
+          7,
+          16
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Aquí es donde aparece la magia de la matemática financiera. Si ambos bonos tienen el mismo plazo y el mismo emisor, su nivel de riesgo es idéntico. Por lo tanto, la diferencia entre sus rendimientos representa la expectativa exacta de inflación del mercado. La fórmula es muy sencilla. Tomas la tasa del bono de renta fija y le restas la tasa base del bono indexado. Si el bono tradicional paga diez por ciento y el bono protegido paga cuatro por ciento más inflación, la resta da seis por ciento. Esa cifra de seis por ciento es la inflación anual promedio que el mercado espera para los próximos años.",
+      "keywords": [
+        "calculadora",
+        "datos",
+        "presupuesto"
+      ],
+      "prompt_ia": "Hands using a sleek modern calculator next to organized financial breakdown sheets",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Inflación implícita calculada por el mercado",
+        "etiquetas": [
+          "Inflación esperada anual"
+        ],
+        "valores": [
+          6
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Con este dato en la mano, tomar decisiones financieras se vuelve mucho más claro. Supongamos que el mercado proyecta una inflación del seis por ciento para los próximos años. Si tú analizas la economía y crees que el costo de vida va a subir por encima de esa cifra, tu mejor opción es el bono indexado. Ganarás más dinero protegiéndote contra la subida de precios. En cambio, si confías en que la inflación caerá por debajo del seis por ciento, te conviene amarrar la tasa fija del diez por ciento. Dejas de adivinar el futuro y comienzas a actuar con datos concretos del mercado.",
+      "keywords": [
+        "meta",
+        "bolsa",
+        "tiempo"
+      ],
+      "prompt_ia": "An investor looking at two clear strategic options on digital boards, professional environment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Este concepto no solo sirve para grandes inversionistas de la bolsa. También te ayuda a evaluar productos cotidianos como un depósito a término fijo o un crédito de vivienda. Cuando vas al banco a negociar un préstamo o a guardar tus ahorros, comparar estas tasas te indica si las entidades financieras esperan momentos difíciles o etapas de estabilidad. Si los bancos ofrecen tasas fijas muy altas en comparación con los títulos protegidos, te están enviando una señal clara: ellos anticipan que el costo de vida seguirá elevado por bastante tiempo y buscan cubrir su propio riesgo.",
+      "keywords": [
+        "casa",
+        "tarjeta",
+        "salario"
+      ],
+      "prompt_ia": "A modern bank interior with clean architectural lines and professional consultation tables",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Entender los números detrás del mercado te da el control de tu dinero. Ya no necesitas depender de rumores ni de opiniones sin fundamento para proteger tu patrimonio. La diferencia entre las tasas de los bonos te entrega una brújula precisa para anticipar la inflación y poner tu plata a trabajar en el lugar correcto. Si quieres seguir aprendiendo a tomar mejores decisiones financieras con datos reales y de forma sencilla, suscríbete a Plata con Datos y activa la campana de notificaciones. Nos vemos en el próximo video.",
+      "keywords": [
+        "tranquilidad",
+        "trabajo",
+        "familia"
+      ],
+      "prompt_ia": "A person looking confidently at a laptop screen with financial charts showing growth in a bright room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "inflacion esperada",
+    "bonos de deuda",
+    "tasa fija vs indexada",
+    "finanzas personales",
+    "plata con datos",
+    "inversiones",
+    "mercado financiero",
+    "educacion financiera"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "hook demasiado largo"
+    }
+  ],
+  "id": "fin_143",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
