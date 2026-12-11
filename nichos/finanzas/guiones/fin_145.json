@@ -1,0 +1,125 @@
+{
+  "titulo": "El impuesto oculto al vender tu casa usada",
+  "titulos_alternativos": [
+    "La retención que reduce la venta de tu vivienda",
+    "Lo que pierdes al vender tu inmueble en la notaría"
+  ],
+  "tema": "Retención en la fuente al vender vivienda usada",
+  "texto_portada": "IMPUESTO AL\nVENDER CASA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Perderás millones en la notaría al vender tu casa. Crees que todo el dinero del comprador entra directo a tu bolsillo, pero la retención en la fuente reduce tu ganancia neta en la misma firma.",
+      "keywords": [
+        "casa",
+        "dinero",
+        "datos"
+      ],
+      "prompt_ia": "A person signing real estate documents at a notary office with a house key on the table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El estado cobra el uno por ciento del valor total del inmueble como retención. Si vendes una vivienda en trescientos millones de pesos, tres millones se quedan en la notaría antes de recibir tu plata.",
+      "keywords": [
+        "calculadora",
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A hand typing on a calculator next to official tax documents and paper money",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Venta frente a retención",
+        "etiquetas": [
+          "Precio de venta",
+          "Retención inmediata"
+        ],
+        "valores": [
+          300000000,
+          3000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Muchos vendedores olvidan este gasto y comprometen dinero que no van a recibir. Al calcular la inicial de tu próximo inmueble o pagar deudas, ese descuento inesperado desajusta todo tu presupuesto.",
+      "keywords": [
+        "estres",
+        "deuda",
+        "meta"
+      ],
+      "prompt_ia": "A worried person looking at financial balance sheets and house blueprints",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si la vivienda no era tu residencia habitual o tuviste una gran ganancia ocasional, la carga tributaria final al declarar renta puede ser todavía mayor. Planea tus números con anticipación.",
+      "keywords": [
+        "inversion",
+        "banco",
+        "tranquilidad"
+      ],
+      "prompt_ia": "An organized folder with tax returns and real estate contracts beside a pen",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Retención en notaría",
+        "etiquetas": [
+          "Descuento del valor de venta"
+        ],
+        "valores": [
+          1
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Conocer las reglas del juego protege tu patrimonio antes de firmar cualquier escritura. Suscríbete a Plata con Datos para defender tus finanzas con cifras reales.",
+      "keywords": [
+        "tranquilidad",
+        "datos",
+        "ahorro"
+      ],
+      "prompt_ia": "A modern smartphone screen displaying growing financial charts and data analysis",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "retencion en la fuente",
+    "vender casa",
+    "bienes raices",
+    "impuestos colombia",
+    "finanzas personales",
+    "ganancia ocasional",
+    "notaria"
+  ],
+  "verificacion": [],
+  "id": "fin_145",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

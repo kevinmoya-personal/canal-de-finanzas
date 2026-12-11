@@ -1,0 +1,121 @@
+{
+  "titulo": "Un día de retraso en tu tarjeta te cobra intereses retroactivos",
+  "titulos_alternativos": [
+    "El costo oculto de pagar tu tarjeta un día después",
+    "Por qué pagar un día tarde tu tarjeta sale tan caro"
+  ],
+  "tema": "Intereses retroactivos por pago tardío de tarjeta de crédito",
+  "texto_portada": "UN DÍA\nTARDE",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un día de atraso destruye tus compras a una cuota. Pagas el saldo al día siguiente creyendo que no pasa nada. Sin embargo, el banco cobra intereses retroactivos desde el momento exacto en que compraste.",
+      "keywords": [
+        "tarjeta",
+        "interes"
+      ],
+      "prompt_ia": "A close up of a calendar page with a red circle around a overdue date next to a credit card",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El beneficio de cero intereses dura únicamente si cumples la fecha límite. Si te pasas por veinticuatro horas, el banco cancela ese alivio y calcula intereses diarios por cada uso de tu tarjeta.",
+      "keywords": [
+        "banco",
+        "deuda"
+      ],
+      "prompt_ia": "A glowing credit card on a dark surface with financial figures floating around it",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Imagina un mercado de un millón de pesos pagado a una cuota. Si olvidas pagar el lunes y cancelas el martes, no te cobran únicamente el día de mora. Te cobran treinta y un días de intereses retroactivos desde la fecha de compra.",
+      "keywords": [
+        "compras",
+        "calculadora"
+      ],
+      "prompt_ia": "A modern supermarket receipt next to a digital calculator showing high numbers",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Días cobrados en intereses",
+        "etiquetas": [
+          "Pago a tiempo",
+          "Un día tarde"
+        ],
+        "valores": [
+          0,
+          31
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para evitar este cobro en tu plata, programa la deducción automática tres días antes del vencimiento. Un descuido pequeño arruina la estrategia de tu presupuesto diario.",
+      "keywords": [
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A smartphone screen showing an automated bank payment app notification success",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Verifica la fecha de corte de tus tarjetas hoy mismo. Suscríbete a Plata con Datos para defender tu bolsillo con información real.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A serene person looking at a organized financial dashboard on a laptop with green indicators",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "tarjeta de credito",
+    "finanzas personales",
+    "intereses",
+    "deudas",
+    "ahorro",
+    "bancos",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "Es incorrecto decir que no cobran el día de mora. Al pagar un día tarde, la entidad financiera cobra el interés de mora por ese día de retraso y adiciona los intereses corrientes retroactivos desde el momento de la compra (treinta y un días acumulados si transcurrieron treinta días desde la compra hasta la fecha de vencimiento)."
+    }
+  ],
+  "id": "fin_144",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

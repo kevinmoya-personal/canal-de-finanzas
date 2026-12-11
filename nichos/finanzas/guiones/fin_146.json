@@ -1,0 +1,126 @@
+{
+  "titulo": "Tu CDT puede hacerte perder plata sin darte cuenta",
+  "titulos_alternativos": [
+    "La trampa oculta detrás de la rentabilidad de tu CDT",
+    "Por qué ganas intereses en el CDT pero compras menos"
+  ],
+  "tema": "Rentabilidad real del CDT frente a la inflación subyacente",
+  "texto_portada": "CDT EN ENGAÑO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu CDT te está quitando dinero en silencio. Crees que ganas intereses al dejar tu plata guardada, pero la realidad es diferente.",
+      "keywords": [
+        "banco",
+        "dinero",
+        "estres"
+      ],
+      "prompt_ia": "A worried person looking at a bank certificate document with falling money icons",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Imagina que un banco te ofrece diez por ciento al año. Dejas diez millones de pesos y al final te devuelven once millones. Parece un excelente negocio a simple vista.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "monedas"
+      ],
+      "prompt_ia": "Close up of hands holding a stack of bank notes and coin piles growing",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Retorno nominal del CDT",
+        "etiquetas": [
+          "Monto inicial",
+          "Monto final"
+        ],
+        "valores": [
+          10000000,
+          11000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "La trampa aparece cuando la inflación sube doce por ciento ese mismo año. Tus once millones de pesos compran menos cosas hoy que tus diez millones hace doce meses.",
+      "keywords": [
+        "inflacion",
+        "compras",
+        "presupuesto"
+      ],
+      "prompt_ia": "Supermarket checkout counter with price tags rising quickly",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Tasa CDT vs Inflación",
+        "etiquetas": [
+          "Tasa CDT",
+          "Inflación"
+        ],
+        "valores": [
+          10,
+          12
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si el interés nominal no supera la inflación real, tu ganancia es solo una ilusión óptica. Perdiste poder de compra en el camino.",
+      "keywords": [
+        "calculadora",
+        "datos",
+        "interes"
+      ],
+      "prompt_ia": "Financial analytics dashboard showing negative real returns in red graphics",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Analiza siempre la rentabilidad real antes de congelar tus ahorros. Síguenos para cuidar tu plata con datos reales todos los días.",
+      "keywords": [
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "Person reviewing personal finance charts on a phone calmly",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "cdt",
+    "inflacion",
+    "finanzas personales",
+    "ahorro",
+    "inversiones",
+    "plata con datos",
+    "rentabilidad real"
+  ],
+  "verificacion": [],
+  "id": "fin_146",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

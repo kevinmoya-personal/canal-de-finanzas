@@ -1,0 +1,211 @@
+{
+  "titulo": "El costo real del efecto marco en las ofertas",
+  "titulos_alternativos": [
+    "Por qué los descuentos inflados destruyen tus finanzas",
+    "La trampa del precio tachado y los falsos ahorros"
+  ],
+  "tema": "Finanzas personales y sesgos cognitivos en las compras con descuento",
+  "texto_portada": "FALSOS\nDESCUENTOS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Gastas más plata cuando compras cosas con descuento. Ves una etiqueta roja con un precio tachado gigante y sientes que ganas dinero al pagar. Sin embargo tu cerebro cae atrapado en una trampa mental llamada efecto marco. Las tiendas presentan los precios de una forma diseñada para que pienses en lo que ahorras y nunca en el dinero que sale de tu cuenta bancaria. Crees que ganaste doscientos mil pesos en una rebaja espectacular. La realidad es que gastaste ochocientos mil pesos en un producto que jamás estuvo en tu presupuesto mensual. En este análisis con datos reales te mostraré el costo verdadero detrás de las promociones comerciales. Descubrirás por qué las supuestas ofertas destruyen tus finanzas personales sin que te des cuenta.",
+      "keywords": [
+        "compras",
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A stressed shopper looking at a red discount tag in a modern retail store, conceptual lighting",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El precio de referencia es la primera herramienta de manipulación que usan los comercios. Cuando ves un producto marcando un valor inicial de un millón de pesos que hoy cuesta quinientos mil pesos tu mente fija la cifra más alta. Ese fenómeno se conoce como anclaje. El vendedor sabe que casi nadie habría pagado un millón de pesos por ese artículo en días normales. Al inflar el precio original y luego tacharlo transforman una compra cualquiera en una urgencia aparente. Crees que te regalaron la mitad del valor total. En verdad el precio final de quinientos mil pesos ya incluye todo el margen de ganancia de la tienda. Tu presupuesto no ganó nada y perdiste plata real a cambio de una rebaja ficticia.",
+      "keywords": [
+        "banco",
+        "datos",
+        "monedas"
+      ],
+      "prompt_ia": "A price tag with a high crossed out number and a lower sale price, minimalist style",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Precio inflado frente al valor real",
+        "etiquetas": [
+          "Precio tachado",
+          "Precio en oferta"
+        ],
+        "valores": [
+          1000000,
+          500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El verdadero costo de un descuento se calcula comparando el gasto total contra la utilidad real. Si compras una chaqueta de cuatrocientos mil pesos con el cincuenta por ciento de descuento pagas doscientos mil pesos. Mucha gente afirma con orgullo que se ahorró doscientos mil pesos en la caja. Ese cálculo matemático está profundamente equivocado. Si la chaqueta no estaba en tu lista de necesidades previas tu ahorro neto fue exactamente de cero pesos. Tu costo real fue un gasto imprevisto de doscientos mil pesos que salieron de tu bolsillo. No ganaste plata en la transacción. Simplemente transferiste los ahorros de tu futuro hacia la caja registradora de un centro comercial por impulso.",
+      "keywords": [
+        "ahorro",
+        "compras",
+        "dinero"
+      ],
+      "prompt_ia": "A receipt showing zero actual savings with financial ledger details around it",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto real frente a ahorro percibido",
+        "etiquetas": [
+          "Precio original",
+          "Gasto realizado",
+          "Ahorro neto real"
+        ],
+        "valores": [
+          400000,
+          200000,
+          0
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Las promociones aparentes suelen esconder cargos adicionales que eliminan cualquier beneficio teórico. Imagina que encuentras un televisor en un sitio web con un descuento publicitado de cien mil pesos sobre el precio de mercado. Te apresuras a completar la transacción para no perder la oportunidad. Sin embargo al llegar a la pantalla final de pago se agregan el costo del envío rápido el seguro de transporte y las comisiones de la plataforma. Todos esos conceptos suman ciento veinte mil pesos extra en la cuenta. El supuesto beneficio desapareció por completo y terminaste pagando más plata que en una tienda física local. La promoción funcionó como un anzuelo psicológico perfecto.",
+      "keywords": [
+        "celular",
+        "tarjeta",
+        "calculadora"
+      ],
+      "prompt_ia": "Online checkout shopping cart on a smartphone showing hidden added fees at checkout",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Para evaluar una rebaja debes calcular cuántas horas de trabajo te cuesta ese gasto. Supongamos que tu salario por hora equivale a diez mil pesos libres de impuestos y transporte. Si ves una oferta de un celular por ochocientos mil pesos que antes valía un millón la publicidad resalta un ahorro de doscientos mil pesos. En lugar de mirar esa cifra en pantalla convierte el precio final a tu tiempo de vida. Pagando ochocientos mil pesos estás entregando ochenta horas completas de tu trabajo en la empresa. Al medir las compras en tiempo laboral la emoción del descuento se desvanece por completo. Te das cuenta de si el artículo vale dos semanas de esfuerzo.",
+      "keywords": [
+        "trabajo",
+        "tiempo",
+        "salario"
+      ],
+      "prompt_ia": "An hourglass combined with coins and a workday clock, financial concept",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Tiempo de trabajo requerido",
+        "etiquetas": [
+          "Horas de trabajo necesarias"
+        ],
+        "valores": [
+          80
+        ],
+        "prefijo": "",
+        "sufijo": " horas"
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "La estrategia de ofrecer tres productos por el precio de dos representa otra distorsión frecuente. Las tiendas te obligan a comprar mayor cantidad para acceder al descuento unitario. Si un producto cuesta treinta mil pesos y la promoción exige llevar tres para regalarte uno pagas sesenta mil pesos en total. Si originalmente solo necesitabas una unidad tu gasto presupuestado se duplicó de inmediato. Pagaste treinta mil pesos adicionales por artículos que probablemente se vencerán en la despensa o quedarán archivados en un cajón. El comercio multiplicó su volumen de venta mientras tu liquidez mensual sufrió un golpe evitable disfrazado de compra inteligente.",
+      "keywords": [
+        "compras",
+        "presupuesto",
+        "estres"
+      ],
+      "prompt_ia": "Supermarket shelves stacked with excess packaged items and promotional banners",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "El marco promocional se vuelve más peligroso cuando se combina con el crédito a cuotas. La publicidad te ofrece un computador de dos millones de pesos pagando doce cuotas mensuales de ciento ochenta mil pesos. Tu cerebro procesa un número pequeño y asume que la compra es económica. Al multiplicar doce cuotas por ciento ochenta mil pesos descubres que el costo final asciende a dos millones ciento sesenta mil pesos. El diferido devoró cualquier rebaja y te generó un sobreprecio del ocho por ciento en intereses. Asumiste una deuda durante un año entero simplemente por no hacer la multiplicación del costo total antes de firmar la transacción.",
+      "keywords": [
+        "deuda",
+        "tarjeta",
+        "interes"
+      ],
+      "prompt_ia": "A credit card bill with expanding monthly installment numbers, financial stress concept",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo contado frente a credito",
+        "etiquetas": [
+          "Precio de contado",
+          "Total financiado"
+        ],
+        "valores": [
+          2000000,
+          2160000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Para proteger tu dinero necesitas aplicar un filtro de valor neto antes de cada pago. El primer paso consiste en ignorar el cartel rojo y el precio tachado. Hazte una pregunta sencilla pero honesta: ¿pagaría el precio final por este objeto si no tuviera ningún anuncio de oferta? El segundo paso es esperar veinticuatro horas antes de usar tu tarjeta para enfriar la prisa emocional del momento. Las promociones por tiempo limitado buscan cancelar tu pensamiento analítico. Si después de un día entero el producto sigue siendo necesario y encaja en tus cuentas mensuales compras con tranquilidad. Evaluar las cosas por su valor real cuida tus finanzas.",
+      "keywords": [
+        "tranquilidad",
+        "meta",
+        "casa"
+      ],
+      "prompt_ia": "A person calmly evaluating a shopping decision with a notepad and pen at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Aprender a detectar los sesgos en los precios de referencia es fundamental para mantener tu tranquilidad financiera. La próxima vez que veas un gran descuento calcula el gasto neto real y las horas de trabajo que exige esa compra. No dejes que las técnicas de venta elijan el destino de la plata que tanto esfuerzo te cuesta ganar. Si quieres ver más análisis con datos reales sobre finanzas personales y hábitos de consumo inteligente suscríbete hoy mismo al canal. Deja un me gusta para apoyar este contenido y activa las notificaciones. Comparte este video con alguien que necesite cuidar su presupuesto en las próximas compras.",
+      "keywords": [
+        "inversion",
+        "jubilacion",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A growing green chart of financial savings with a shield representing budget protection",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "descuentos falsos",
+    "efecto marco",
+    "ahorro real",
+    "educacion financiera",
+    "trucos de ventas",
+    "presupuesto mensual"
+  ],
+  "verificacion": [],
+  "id": "fin_147",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

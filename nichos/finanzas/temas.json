@@ -1,8 +1,5 @@
 {
   "short": [
-    "Pagar la tarjeta de crédito un día después de la fecha límite genera intereses desde la compra.",
-    "La retención en la fuente al vender una vivienda usada reduce significativamente la ganancia neta esperada.",
-    "Un CDT puede ofrecer rentabilidad positiva en el papel pero perder dinero frente a la inflación subyacente.",
     "El costo real por kilómetro de un carro incluye depreciación, seguro y mantenimiento, no solo gasolina.",
     "Dividir tus ingresos en tres cuentas diferentes evita que gastes el dinero destinado a compromisos fijos.",
     "El método avalancha ahorra más dinero en intereses que el método bola de nieve al pagar deudas.",
@@ -14,5 +11,20 @@
     "El arrendatario no está obligado a pagar el desgaste natural del inmueble al finalizar el contrato arrendamiento.",
     "Manejar sin seguro de responsabilidad civil expone todo tu patrimonio familiar ante un eventual accidente grave."
   ],
-  "largo": []
+  "largo": [
+    "Cálculo del impacto de las vacaciones disfrutadas sobre la base de retención en la fuente y liquidación laboral",
+    "El mecanismo de refinanciación de deudas mediante compra de cartera y el impacto real de los plazos extendidos",
+    "La regla del cuatro por ciento para la jubilación aplicada a portafolios de renta fija en mercados latinoamericanos",
+    "La metodología del presupuesto de base cero aplicada a familias con ingresos fijos para eliminar fugas de capital",
+    "El efecto del desfase temporal entre los incrementos de salario mínimo y la aceleración de la inflación acumulada",
+    "Cálculo detallado de la tasa interna de retorno en la compra de parqueaderos frente al arrendamiento de vivienda",
+    "El fenómeno de la fatiga de decisiones financieras y su relación directa con los gastos de impulso vespertinos",
+    "Cálculo de la penalización implícita al pagar impuestos o servicios básicos utilizando tarjetas de crédito con cuotas",
+    "Impacto financiero de los aportes voluntarios a pensión en la optimización de la retención en la fuente",
+    "La diferencia en rentabilidad entre reinvertir intereses mensualmente frente a recibir rendimientos al vencimiento del título",
+    "El cálculo del subsidio a la tasa de interés hipotecaria y el impacto real al vencer dicho beneficio",
+    "El sesgo de escasez y las ventas de liquidación como detonantes del endeudamiento no planificado en el hogar",
+    "El costo total de un crédito de libre inversión pignorando aportes de ahorro o inversiones en renta fija",
+    "El costo oculto de la depreciación acumulada de electrodomésticos dentro del presupuesto de mantenimiento del hogar"
+  ]
 }
