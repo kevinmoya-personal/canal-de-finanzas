@@ -1,0 +1,229 @@
+{
+  "titulo": "El impacto real de las vacaciones en tu retención y liquidación",
+  "titulos_alternativos": [
+    "Por qué tus vacaciones aumentan la retención en la fuente",
+    "El cálculo exacto de las vacaciones en tu liquidación laboral"
+  ],
+  "tema": "Impacto de las vacaciones disfrutadas y compensadas en la base de retención en la fuente y la liquidación laboral",
+  "texto_portada": "VACACIONES E IMPUESTOS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus vacaciones pagadas reducen tu sueldo del mes. Crees que salir a descansar no afecta tu bolsillo porque la ley garantiza tu pago. Sin embargo, cuando el dinero de tus días libres coincide con tu salario mensual en el mismo desprendible de nómina, el cálculo de los impuestos cambia por completo. Muchos trabajadores se sorprenden al ver que reciben menos plata de la esperada justo antes de salir de viaje. La razón está en la base impositiva del desprendible. Entender cómo la retención en la fuente y la liquidación laboral procesan estos pagos te evitará sorpresas amargas.",
+      "keywords": [
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "A close-up of a pay slip showing deduction lines with a pen pointing at taxes, high detail modern office setting",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Para comprender el impacto financiero primero debemos aclarar qué son las vacaciones disfrutadas. La norma laboral establece que por cada año de servicios continuos tienes derecho a quince días hábiles de descanso remunerado. Es fundamental entender que este pago no constituye una bonificación extra ni un regalo de la empresa. Se trata de tu mismo salario mensual pagado por adelantado correspondiente al tiempo en que estarás ausente. Si tu salario es fijo de cuatro millones de pesos, el valor diario equivale a dividir esa cifra entre treinta días. Cuando tomas las vacaciones, la empresa liquida esos quince días tomados y los separa contablemente del sueldo por los días efectivamente trabajados en el mes. Esta separación es legalmente obligatoria y busca mantener el registro de tu tiempo de descanso.",
+      "keywords": [
+        "salario",
+        "trabajo"
+      ],
+      "prompt_ia": "A professional calendar on a clean desk with highlighted vacation days next to a calculator",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El problema principal surge con el momento del pago y su efecto en la retención en la fuente. Las empresas tienen la obligación de pagar el valor de las vacaciones antes de que el empleado inicie su periodo de descanso. Si tus vacaciones comienzan a mitad de mes, el empleador te depositará la quincena laborada más la totalidad de las vacaciones por adelantado. Este giro anticipado provoca una acumulación inusual de dinero en una sola nómina. Al consolidar dos pagos en un mismo periodo contable, la cifra bruta de tu desprendible aumenta de forma artificial. El sistema impositivo no analiza si ese dinero corresponde a semanas futuras de descanso, sino que toma la cifra total ingresada en el mes para aplicar la tabla de retención.",
+      "keywords": [
+        "presupuesto",
+        "banco",
+        "estres"
+      ],
+      "prompt_ia": "A worried employee looking at a smartphone banking application showing complex balance updates",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Analicemos un cálculo numérico para ver el impacto real en el impuesto. Supongamos un trabajador con un salario mensual de seis millones de pesos. En un mes ordinario, sus deducciones permitidas reducen la base y la retención en la fuente es cercana a cero. Pero si en ese mes le adelantan tres millones de pesos correspondientes a quince días de vacaciones disfrutadas, su ingreso bruto percibido escala a nueve millones de pesos. Al aplicar la tabla legal sobre esa base aumentada de nueve millones, la retención en la fuente ya no se calcula sobre el rango habitual. La deducción fiscal puede saltar a más de trescientos quince mil pesos en ese solo pago. El empleado siente que le quitaron más dinero del debido por el simple hecho de irse a descansar.",
+      "keywords": [
+        "calculadora",
+        "dinero"
+      ],
+      "prompt_ia": "Financial charts showing a sudden spike in tax deductions on a modern laptop screen",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Base impositiva mensual con vacaciones",
+        "etiquetas": [
+          "Mes normal",
+          "Mes con vacaciones"
+        ],
+        "valores": [
+          6000000,
+          9000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Existen dos métodos legales para calcular esta retención conocidos como procedimiento uno y procedimiento dos. En el procedimiento uno, que es el más utilizado en la mayoría de empresas, la retención se liquida mes a mes con los ingresos efectivamente pagados dentro de ese periodo. Esto genera que el mes en que disfrutas las vacaciones tengas un descuento impositivo severo, mientras que el mes siguiente, al volver al trabajo y recibir el saldo restante de la nómina, tu deducción sea menor. En el procedimiento dos, la empresa calcula una tarifa fija semestral basada en tus ingresos promedio del año anterior. Aunque el procedimiento dos suaviza las fluctuaciones mensuales, el incremento del ingreso bruto por las vacaciones pagadas por anticipado sigue elevando la base sobre la cual se aplica el porcentaje.",
+      "keywords": [
+        "datos",
+        "tiempo"
+      ],
+      "prompt_ia": "A tax consultant comparing two accounting legal balance sheets on an organized wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Existe una duda muy frecuente sobre si irte de vacaciones perjudica tus prestaciones sociales futuras. La respuesta técnica es no. El tiempo en que estás disfrutando de tus vacaciones remuneradas cuenta legalmente como tiempo de servicio activo. Esto significa que durante tus días de descanso sigues acumulando tiempo válido para el pago de la prima de servicios, el auxilio de cesantías y los intereses sobre las cesantías. Asimismo, la empresa continúa pagando los aportes a la seguridad social en salud y pensión sobre tu salario base. Tu antigüedad laboral no se interrumpe en ningún momento. Por tanto, el cálculo de tu liquidación laboral no se reduce por el hecho de haber disfrutado de tu descanso legal durante el año.",
+      "keywords": [
+        "jubilacion",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A happy person sitting comfortably on a beach chair looking at a serene tropical landscape representing peace of mind",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "La situación cambia radicalmente cuando las vacaciones no se disfrutan sino que se pagan al finalizar el contrato. Si renuncias o te despiden, la empresa liquida esos días en dinero. Comparemos un escenario donde tres millones de pesos corresponden a vacaciones disfrutadas frente a diez millones de pesos por vacaciones compensadas al retiro. Este último pago no realiza aportes a pensión ni salud. No obstante, en materia tributaria, la totalidad de los diez millones pagados por vacaciones compensadas entra a la base de retención en la fuente de la liquidación final. Dado que se pagan junto con el salario del último mes y la indemnización si la hubiera, el golpe fiscal del último pago suele ser monumental.",
+      "keywords": [
+        "deuda",
+        "compras"
+      ],
+      "prompt_ia": "An employee holding an official employment termination letter inside a glass office room",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Pago acumulado por liquidación",
+        "etiquetas": [
+          "Vacaciones disfrutadas",
+          "Vacaciones compensadas"
+        ],
+        "valores": [
+          3000000,
+          10000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Veamos el efecto de acumular vacaciones durante varios años antes de renunciar. Muchos empleados prefieren no salir a descansar para recibir una cifra abultada al momento de su retiro. Imaginemos una liquidación final donde se acumularon tres periodos de descanso pendientes equivalentes a quince millones de pesos solo por ese concepto. Al sumar este valor al último sueldo, la base gravable del mes aumenta de forma considerable. Aunque las cesantías están exentas de retención en la fuente, las vacaciones compensadas sí tributan en su totalidad. Por este motivo, el pago acumulado puede sufrir una retención inmediata cercana a los dos millones seiscientos mil pesos que van directo a impuestos.",
+      "keywords": [
+        "meta",
+        "monedas"
+      ],
+      "prompt_ia": "A stacks of cash coins next to tax form documents on a dark professional table",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Retención en liquidación acumulada",
+        "etiquetas": [
+          "Impuesto retenido"
+        ],
+        "valores": [
+          2600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_8",
+      "texto": "Para evitar sorpresas desfavorables con tu dinero existen estrategias sencillas de planificación. La primera recomendación es disfrutar de las vacaciones año a año en lugar de acumularlas por periodos prolongados. Al tomar tus descansos de forma periódica, evitas que los pagos compensados al final del contrato inflen desmedidamente tu base gravable en un solo mes. La segunda acción es revisar tu desprendible de pago antes de salir de viaje. Si sabes que tu retención aumentará durante el mes del anticipo, ajusta tu presupuesto personal sabiendo que en el periodo inmediatamente posterior el pago neto se estabilizará. La información clara te permite anticipar las variaciones de la nómina sin afectar la tranquilidad de tu hogar.",
+      "keywords": [
+        "presupuesto",
+        "casa"
+      ],
+      "prompt_ia": "A couple planning household budget on a digital tablet at a cozy dining table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Entender la matemática de tu nómina te otorga el control absoluto de tus finanzas. Las vacaciones son un derecho laboral que debes disfrutar sin sufrir descalabros financieros por no prever los descuentos de impuestos. Si esta explicación te sirvió para aclarar tus números y proteger tu sueldo, suscríbete a Plata con Datos. Traemos análisis contables sencillos y prácticos para cuidar tu dinero todos los días.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A glowing YouTube subscribe button animation over a clean financial graph background",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "vacaciones disfrutadas",
+    "retencion en la fuente",
+    "liquidacion laboral",
+    "nomina",
+    "finanzas personales",
+    "impuestos colombia",
+    "cesantias",
+    "derecho laboral",
+    "salario",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "La cifra de retención en la fuente calculada sobre un ingreso bruto de nueve millones de pesos es errónea según la tabla del artículo 383 del Estatuto Tributario colombiano. Tras restar los aportes obligatorios a seguridad social (ocho coma cinco por ciento) y la renta exenta laboral del veinticinco por ciento, la base gravable se ubica en aproximadamente seis millones ciento cuarenta y dos mil pesos, lo que genera una retención cercana a trescientos quince mil pesos y no de ochocientos mil pesos."
+    },
+    {
+      "seccion": "punto_6",
+      "motivo": "Los valores de la gráfica incluyen la cifra de tres millones de pesos para vacaciones disfrutadas, pero este valor no aparecía mencionado en el texto de la sección."
+    },
+    {
+      "seccion": "punto_7",
+      "motivo": "En Colombia, según el numeral cuarto del artículo 206 del Estatuto Tributario, las cesantías y sus intereses están exentos del impuesto sobre la renta y de retención en la fuente para la gran mayoría de trabajadores (cuyo ingreso mensual promedio no supere los 350 UVT). Por lo tanto, sumar las cesantías para inflar la base gravable y afirmar que se genera una retención de cinco millones de pesos es incorrecto."
+    }
+  ],
+  "id": "fin_151",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

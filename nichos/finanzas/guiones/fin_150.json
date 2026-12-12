@@ -1,0 +1,119 @@
+{
+  "titulo": "El método avalancha para pagar deudas y ahorrar dinero",
+  "titulos_alternativos": [
+    "Avalancha vs bola de nieve: cómo pagar menos intereses",
+    "La forma más rápida de salir de deudas según los números"
+  ],
+  "tema": "Estrategia para saldar deudas con el método avalancha",
+  "texto_portada": "PAGA MENOS\nINTERESES",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Regalas plata al banco eligiendo mal tus deudas. Muchos saldan el saldo más pequeño por emoción. Sin embargo, atacar primero la tasa de interés más alta frena el cobro más caro de inmediato.",
+      "keywords": [
+        "deuda",
+        "banco"
+      ],
+      "prompt_ia": "A worried person looking at credit card statements and bills on a wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El método bola de nieve busca borrar rápido la cuenta más pequeña. Te da un alivio psicológico pronto, pero ignora lo que te cuesta el dinero prestado cada mes.",
+      "keywords": [
+        "tarjeta",
+        "estres"
+      ],
+      "prompt_ia": "A small credit card bill on a clean desk next to a pen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El método avalancha ataca la deuda con mayor interés. Con esta estrategia maximizas el ahorro total en intereses y reduces el costo final de tus deudas en comparación con otros métodos.",
+      "keywords": [
+        "interes",
+        "calculadora"
+      ],
+      "prompt_ia": "A modern calculator sitting beside neat financial documents",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ahorro en intereses",
+        "etiquetas": [
+          "Reducción del costo total"
+        ],
+        "valores": [
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para usarlo, organiza tus créditos de mayor a menor tasa. Paga la cuota mínima en todos y canaliza cada peso libre al cobro que más te destruye la quincena.",
+      "keywords": [
+        "presupuesto",
+        "dinero"
+      ],
+      "prompt_ia": "A structured monthly budget spreadsheet open on a laptop screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Priorizar la matemática frente a la emoción acelera tu libertad financiera. Síguenos para tomar mejores decisiones con tu salario.",
+      "keywords": [
+        "tranquilidad",
+        "salario"
+      ],
+      "prompt_ia": "A relaxed person sitting by a window drinking coffee with financial peace of mind",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "metodo avalancha",
+    "pagar deudas",
+    "bola de nieve vs avalancha",
+    "ahorro de intereses",
+    "deudas colombia",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "La cifra del veinte por ciento no es verificable porque el porcentaje exacto de ahorro en intereses depende de los saldos de las deudas, sus tasas de interés y el monto adicional aportado cada mes."
+    }
+  ],
+  "id": "fin_150",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

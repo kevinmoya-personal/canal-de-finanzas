@@ -1,0 +1,121 @@
+{
+  "titulo": "El costo real de tener carro no es solo la gasolina",
+  "titulos_alternativos": [
+    "El verdadero valor por kilómetro de tu vehículo",
+    "Lo que de verdad te cuesta mover tu carro"
+  ],
+  "tema": "Costo real por kilómetro de un vehículo",
+  "texto_portada": "EL COSTO REAL\nDE TU CARRO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu carro consume más plata de la que crees. Pensar que solo gastas en gasolina es un error grave que destruye tu presupuesto.",
+      "keywords": [
+        "dinero",
+        "ciudad"
+      ],
+      "prompt_ia": "A driver refueling a car at a gas station while looking thoughtful at the fuel meter in a modern city street",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El mayor costo es la depreciación silenciosa. Un vehículo pierde cerca del diez por ciento de su valor cada año solo por salir al tráfico.",
+      "keywords": [
+        "presupuesto",
+        "datos"
+      ],
+      "prompt_ia": "A sleek modern car parked on a urban street with subtle visual representation of value declining",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida de valor anual",
+        "etiquetas": [
+          "Depreciación del vehículo"
+        ],
+        "valores": [
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Súmale el seguro obligatorio, los impuestos y los repuestos. Cuando divides esos gastos anuales entre los kilómetros recorridos, el costo por trayecto sube al doble.",
+      "keywords": [
+        "tarjeta",
+        "calculadora"
+      ],
+      "prompt_ia": "A person reviewing car maintenance bills and insurance documents beside a desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Distribución real de gastos",
+        "etiquetas": [
+          "Gasolina",
+          "Depreciación",
+          "Mantenimiento y seguro"
+        ],
+        "valores": [
+          30,
+          40,
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si usas tu vehículo para trabajar o viajar, calcula bien. Rodar diez kilómetros no cuesta solo un litro de combustible, cuesta hasta tres veces más.",
+      "keywords": [
+        "tiempo",
+        "trabajo"
+      ],
+      "prompt_ia": "A car odometer turning speed on a paved highway showing distance traveled",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Mide el costo real de tu transporte antes de tu próximo viaje. Suscríbete a Plata con Datos para cuidar tu bolsillo.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A happy driver smiling calmly inside a well-maintained vehicle driving towards sunrise",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "costo de carro",
+    "gastos de auto",
+    "presupuesto vehicular",
+    "ahorro de dinero",
+    "depreciacion"
+  ],
+  "verificacion": [],
+  "id": "fin_148",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

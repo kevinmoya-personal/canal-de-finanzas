@@ -1,0 +1,122 @@
+{
+  "titulo": "Las tres cuentas bancarias que salvan tu sueldo",
+  "titulos_alternativos": [
+    "El método de las tres cuentas para no quedarte sin plata",
+    "Separa tus ingresos en tres cuentas y evita deudas"
+  ],
+  "tema": "Dividir ingresos en tres cuentas bancarias para controlar el presupuesto",
+  "texto_portada": "TRES CUENTAS\nPARA TU PLATA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu salario se esfuma porque lo guardas todo junto. Mezclar el dinero del arriendo con tus salidas diarias provoca que te quedes sin plata antes de fin de mes.",
+      "keywords": [
+        "salario",
+        "banco"
+      ],
+      "prompt_ia": "A worried person looking at a single digital bank balance on a smartphone screen.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Destina la mitad de tu sueldo a una cuenta exclusiva para compromisos fijos. Al separar de inmediato el pago del arriendo y los servicios públicos, eliminas el riesgo de gastártelo.",
+      "keywords": [
+        "presupuesto",
+        "casa"
+      ],
+      "prompt_ia": "A neat folder or digital account icon showing money reserved for housing and utilities.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Destinado a compromisos fijos",
+        "etiquetas": [
+          "Gastos fijos obligatorios"
+        ],
+        "valores": [
+          50
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Envía un veinte por ciento a una segunda cuenta destinada solo al ahorro o la inversión. Este capital trabaja para tus metas de largo plazo sin sufrir por tus antojos del fin de semana.",
+      "keywords": [
+        "ahorro",
+        "inversion"
+      ],
+      "prompt_ia": "A growing plant emerging from a piggy bank representing long term wealth accumulation.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Deja el treinta por ciento restante en tu cuenta principal para tus compras personales. Al ver este saldo disponible real, gastas con libertad absoluta sin comprometer tus facturas.",
+      "keywords": [
+        "tarjeta",
+        "compras"
+      ],
+      "prompt_ia": "A happy person making a leisure purchase using a credit card without worry.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Regla de las tres cuentas",
+        "etiquetas": [
+          "Fijos",
+          "Libre",
+          "Ahorro"
+        ],
+        "valores": [
+          50,
+          30,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Organizar tu dinero en tres cuentas automatiza tu disciplina y acaba con el estrés financiero. Síguenos en Plata con Datos para tomar el control de tu economía.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A person looking calm and confident reviewing clear financial metrics on a tablet.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "presupuesto",
+    "cuentas bancarias",
+    "plata con datos",
+    "educacion financiera",
+    "gastos fijos"
+  ],
+  "verificacion": [],
+  "id": "fin_149",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

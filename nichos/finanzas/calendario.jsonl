@@ -344,3 +344,7 @@
 {"fecha": "2026-12-10", "hueco": "short_2", "destino": "asignado", "guion_id": "fin_145", "hora": "12:30", "anotado_en": "2026-12-11T01:20:52"}
 {"fecha": "2026-12-10", "hueco": "short_3", "destino": "asignado", "guion_id": "fin_146", "hora": "19:30", "anotado_en": "2026-12-11T01:24:17"}
 {"fecha": "2026-12-10", "hueco": "largo", "destino": "asignado", "guion_id": "fin_147", "hora": "18:00", "anotado_en": "2026-12-11T01:46:59"}
+{"fecha": "2026-12-11", "hueco": "short_1", "destino": "asignado", "guion_id": "fin_148", "hora": "07:30", "anotado_en": "2026-12-12T01:17:47"}
+{"fecha": "2026-12-11", "hueco": "short_2", "destino": "asignado", "guion_id": "fin_149", "hora": "12:30", "anotado_en": "2026-12-12T01:21:13"}
+{"fecha": "2026-12-11", "hueco": "short_3", "destino": "asignado", "guion_id": "fin_150", "hora": "19:30", "anotado_en": "2026-12-12T01:24:44"}
+{"fecha": "2026-12-11", "hueco": "largo", "destino": "asignado", "guion_id": "fin_151", "hora": "18:00", "anotado_en": "2026-12-12T01:49:28"}
