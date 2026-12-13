@@ -1,0 +1,122 @@
+{
+  "titulo": "El truco del cupo en tu tarjeta de crédito",
+  "titulos_alternativos": [
+    "Por qué aceptar más cupo mejora tu puntaje",
+    "Cómo subir tu puntaje usando tu tarjeta de crédito"
+  ],
+  "tema": "Tarjeta de crédito y porcentaje de utilización",
+  "texto_portada": "MÁS CUPO\nMEJOR PUNTAJE",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "¿Rechazas el aumento de cupo en tu tarjeta? Podrías estar dañando tu historial crediticio sin saberlo. Muchos le temen a la tentación de gastar más.",
+      "keywords": [
+        "tarjeta",
+        "banco"
+      ],
+      "prompt_ia": "A close up shot of a plastic credit card held by a hand in a modern room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Los bancos miden tu riesgo con el porcentaje de uso. Si debes un millón de pesos y tu cupo es de dos millones, estás utilizando el cincuenta por ciento de tu crédito.",
+      "keywords": [
+        "deuda",
+        "calculadora"
+      ],
+      "prompt_ia": "A person looking at a financial calculator on a wooden table near financial documents",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Uso con cupo original",
+        "etiquetas": [
+          "Deuda",
+          "Cupo total"
+        ],
+        "valores": [
+          1000000,
+          2000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si el banco sube tu cupo a cuatro millones de pesos y mantienes la deuda en un millón, tu uso baja de inmediato al veinticinco por ciento.",
+      "keywords": [
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "Stack of banknotes placed neatly on top of a home budget ledger",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Uso con mayor cupo",
+        "etiquetas": [
+          "Deuda",
+          "Nuevo cupo"
+        ],
+        "valores": [
+          1000000,
+          4000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Mantener ese indicador por debajo del treinta por ciento demuestra excelente salud financiera. Eso mejora tu puntaje y facilita préstamos más baratos.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A relaxed person reviewing clean financial charts on a laptop screen at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Acepta el cupo extra pero no gastes ni un peso adicional. Suscríbete a Plata con Datos para cuidar tu bolsillo con datos reales.",
+      "keywords": [
+        "meta",
+        "ahorro"
+      ],
+      "prompt_ia": "A glass piggy bank next to a notepad with personal finance goals written on it",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "tarjeta de credito",
+    "puntaje crediticio",
+    "scoring bancario",
+    "ahorro",
+    "historial crediticio",
+    "deudas"
+  ],
+  "verificacion": [],
+  "id": "fin_154",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

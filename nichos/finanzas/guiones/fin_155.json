@@ -1,0 +1,229 @@
+{
+  "titulo": "La trampa oculta de la compra de cartera y el plazo del crédito",
+  "titulos_alternativos": [
+    "¿Conviene comprar cartera? El peligro de extender tus plazos",
+    "Compra de cartera: cómo la cuota baja te hace pagar el doble"
+  ],
+  "tema": "Mecanismo de refinanciación de deudas mediante compra de cartera e impacto de plazos extendidos",
+  "texto_portada": "COMPRA CARTERA\n¿TRAMPA O AHORRO?",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu cuota mensual baja pero terminarás pagando el doble. La compra de cartera promete aliviar tu bolsillo hoy mismo. Te ofrecen unificar tus deudas con una tasa menor y te prometen que vas a respirar tranquilo. A primera vista la propuesta suena como un salvavidas perfecto. Entregas tus tarjetas de crédito cargadas y el nuevo banco las liquida por ti. La cuota del mes siguiente cae a la mitad de inmediato. Lo que no te explican con claridad es el costo real de diferir el capital a cinco o siete años. Al extender el tiempo de pago, los intereses se acumulan día tras día en silencio. Lo que parecía un gran alivio termina drenando la tranquilidad de tu futuro. En este video analizamos con datos exactos cómo funciona el negocio de refinanciar deudas. Descubrirás el impacto matemático de los plazos extendidos y sabrás exactamente cuándo conviene aceptar una compra de cartera y cuándo debes rechazarla para no perder millones de pesos.",
+      "keywords": [
+        "deuda",
+        "banco",
+        "presupuesto"
+      ],
+      "prompt_ia": "A worried person looking at credit card statements and monthly bills at a wooden table with coffee",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La compra de cartera es un mecanismo financiero donde una entidad bancaria adquiere tus deudas vigentes. Supón que tienes una tarjeta de crédito y un préstamo libre inversión con intereses altos. Otro banco se ofrece a pagar la totalidad de esos compromisos y consolidar todo en un solo crédito. La promesa principal es ofrecerte una tasa de interés preferencial y unificar tus pagos en una sola fecha del mes. Esto simplifica tu administración porque dejas de hacer múltiples transferencias. Además, el asesor comercial te muestra una cifra tentativa de pago mensual mucho más baja que tus cobros actuales. Para una persona asfixiada por los gastos diarios, la oferta resulta irresistible. Sin embargo, cambiar de acreedor no borra tu capital adeudado. Simplemente cambia la estructura de tu contrato y ahí es donde se esconden los verdaderos riesgos.",
+      "keywords": [
+        "banco",
+        "tarjeta",
+        "dinero"
+      ],
+      "prompt_ia": "A modern bank building office with shiny glass interior and formal financial documents on a table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El peligro real radica en el plazo de amortización que eliges para el nuevo crédito. Supongamos que tienes una deuda total de diez millones de pesos. Si la pagas en tres años a una tasa del veinticinco por ciento anual, terminas devolviendo algo más de catorce millones de pesos. Ahora bien, el banco te propone refinanciar esos diez millones a una tasa menor del veintiuno por ciento anual, pero extiende el plazo a seis años. La cuota mensual disminuye bastante y sientes que te sobra dinero en el bolsillo. Sin embargo, al cabo de los seis años habrás desembolsado casi diecisiete millones de pesos. Pagaste cerca de tres millones adicionales a pesar de haber conseguido una tasa más baja. El factor tiempo vence al beneficio de la tasa reducida y termina encareciendo tu saldo final.",
+      "keywords": [
+        "calculadora",
+        "interes",
+        "tiempo"
+      ],
+      "prompt_ia": "Close up of a calculator on desk surrounded by charts showing interest calculations and time scales",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo total según el plazo",
+        "etiquetas": [
+          "Plazo 3 años",
+          "Compra a 6 años"
+        ],
+        "valores": [
+          14000000,
+          17000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Los costos ocultos en el contrato suelen pasar desapercibidos durante la negociación inicial. Al refinanciar deudas, casi todas las entidades financieras exigen un seguro de vida del deudor. Este seguro se cobra mensualmente y su valor aumenta de acuerdo con el plazo del crédito. Con una cuota aproximada de dieciséis mil seiscientos pesos mensuales, un plazo de seis años implica pagar setenta y dos cuotas que suman un millón doscientos mil pesos en seguros que no aportan un solo peso a saldar tu capital. A esto debemos sumar los cobros por estudio de crédito o gastos de consolidación que algunos bancos aplican al iniciar el proceso. Si tenías un crédito antiguo que estaba cerca de finalizar, reiniciar el calendario te obliga a pagar intereses pesados al comienzo. En las primeras cuotas de un crédito largo, la mayor parte de tu dinero va a intereses y casi nada reduce la deuda principal.",
+      "keywords": [
+        "datos",
+        "presupuesto",
+        "dinero"
+      ],
+      "prompt_ia": "Fingers pointing at small print text on a financial contract document on a clean desk",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pagos de seguro acumulados",
+        "etiquetas": [
+          "Costo extra en 6 años por seguros"
+        ],
+        "valores": [
+          1200000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Existe un riesgo psicológico gigantesco cuando tus plásticos quedan totalmente limpios. Al momento en que el nuevo banco cancela el saldo de tus tarjetas de crédito, esas líneas quedan disponibles de inmediato. Muchas personas caen en la tentación de volver a usarlas para compras cotidianas o gustos imprevistos. En cuestión de pocos meses se encuentran pagando la cuota del nuevo crédito consolidado y, al mismo tiempo, los extractos de las tarjetas reutilizadas. Esta conducta duplica la carga financiera inicial y conduce directamente al sobreendeudamiento extremo. El beneficio de la compra de cartera se destruye si no existe una disciplina de presupuesto inflexible. Si no cancelas los cupos liberados o los reduces al mínimo, habrás creado un problema el doble de grande para tu bolsillo.",
+      "keywords": [
+        "compras",
+        "estres",
+        "tarjeta"
+      ],
+      "prompt_ia": "A hand shopping online with a modern credit card in a brightly lit room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "La compra de cartera sí puede ser un negocio brillante si se ejecuta con rigor estratégico. El primer escenario favorable ocurre cuando logras una tasa sensiblemente menor sin aumentar los meses del contrato. Si te faltaban tres años para terminar y compras la cartera al mismo plazo, cada punto porcentual de rebaja entra directo a tu bolsillo. El segundo escenario ventajoso consiste en aceptar la baja de cuota pero destinar el excedente a hacer abonos extraordinarios al capital. Si mantenías una cuota de quinientos mil pesos y la compra la baja a trescientos mil, abonas los doscientos mil restantes directo a la deuda principal. De esta manera liquidas el préstamo en mucho menos tiempo y pagas doce millones quinientos mil pesos en total, ahorrando millones en intereses netos.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A piggy bank placed next to a growing green plant and stacked coins on a wooden desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Ahorro total con abonos directos",
+        "etiquetas": [
+          "Sin abonos a 6 años",
+          "Con abonos al capital"
+        ],
+        "valores": [
+          17000000,
+          12500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Para negociar de manera inteligente debes seguir un protocolo riguroso antes de aceptar cualquier firma. Primero, solicita a tu banco actual una certificación de saldo con fecha de corte precisa. Luego, pide al banco oferente una proyección de cuotas bajo la modalidad de plazo idéntico al que te resta. Nunca permitas que el asesor comercial extienda los meses por defecto para venderte la cuota más baja del mercado. Exige por escrito el valor de la tasa efectiva anual y el costo del seguro de deudor mensual. Compara siempre el costo financiero total y no únicamente la tasa de interés nominal. Si el costo financiero total del nuevo banco es menor que el de tu deuda original, la operación es favorable.",
+      "keywords": [
+        "trabajo",
+        "calculadora",
+        "banco"
+      ],
+      "prompt_ia": "A person reviewing financial charts and typing on a laptop in a bright office environment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Hagamos un ejercicio matemático rápido para evaluar la decisión final. Imaginemos una deuda de quince millones de pesos con una tasa del veintiocho por ciento anual a cuatro años. La cuota mensual es alta, pero el costo total al cabo de cuatro años asciende a veinticuatro millones de pesos. Si compras la cartera a una tasa del dieciocho por ciento anual al mismo plazo de cuatro años, el pago total disminuye a veintiún millones de pesos. El ahorro real y directo es de tres millones de pesos netos. En cambio, si aceptas esa misma tasa del dieciocho por ciento pero extiendes el plazo a siete años, el costo final sube a veinticinco millones quinientos mil pesos. El plazo determina si ganas o pierdes plata.",
+      "keywords": [
+        "monedas",
+        "datos",
+        "deuda"
+      ],
+      "prompt_ia": "Coins being arranged in neat stacks on a desk alongside printed financial graphs",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Comparativa de pago final",
+        "etiquetas": [
+          "Original 4 años",
+          "Compra 4 años",
+          "Compra 7 años"
+        ],
+        "valores": [
+          24000000,
+          21000000,
+          25500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Refinanciar tus deudas es una herramienta matemática potente que requiere disciplina y cabeza fría. No permitas que una cuota mensual pequeña enmascare un pago final desproporcionado. Si aprovechas una compra de cartera para bajar tasas y mantener plazos cortos, tomarás el control real de tu dinero. Destina los ahorros generados a construir un fondo de emergencia o a liquidar deudas secundarias. El conocimiento financiero es la mejor protección contra los costos invisibles del sistema. Suscríbete al canal Plata con Datos para seguir tomando decisiones informadas con análisis numéricos reales. Activa las notificaciones y dinos en los comentarios si has considerado comprar tu cartera este año.",
+      "keywords": [
+        "tranquilidad",
+        "meta",
+        "salario"
+      ],
+      "prompt_ia": "A smiling person sitting comfortably in a modern living room looking at a mobile phone screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "compra de cartera",
+    "refinanciacion de deudas",
+    "finanzas personales",
+    "tasas de interes",
+    "tarjetas de credito",
+    "ahorro de dinero",
+    "credito bancario",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "Error tipografico en veintiveinticinco y la cifra total pagada a seis anos al veintiuno por ciento anual equivale a dieciseis coma nueve millones de pesos, por lo que es casi diecisiete millones y no mas de diecisiete millones."
+    },
+    {
+      "seccion": "punto_3",
+      "motivo": "La cifra de un millon doscientos mil pesos en seguros no es verificable al no explicitar el valor del seguro mensual."
+    },
+    {
+      "seccion": "punto_5",
+      "motivo": "Al abonar quinientos mil pesos mensuales a un capital de diez millones al veintiuno por ciento anual, la deuda se liquida en veinticinco meses pagando doce coma cinco millones de pesos en total, no once coma cinco millones."
+    },
+    {
+      "seccion": "punto_7",
+      "motivo": "Los calculos financieros de los totales a pagar son incorrectos para los plazos y tasas indicados."
+    }
+  ],
+  "id": "fin_155",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,122 @@
+{
+  "titulo": "La trampa de ganar más sueldo y seguir sin plata",
+  "titulos_alternativos": [
+    "Por qué tus gastos suben al mismo tiempo que tu sueldo",
+    "La razón psicológica por la que el dinero nunca te alcanza"
+  ],
+  "tema": "Adaptación hedónica e inflación del estilo de vida",
+  "texto_portada": "GANAS MÁS Y SIGUES IGUAL",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu nuevo sueldo alto no te dejará plata libre. Tu cerebro se acostombra de inmediato al gasto y exige más. Es la trampa de la adaptación hedónica.",
+      "keywords": [
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "A worried young person looking at a modern smartphone balance app in a cafe",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Supón que recibes un aumento de dos millones a tres millones de pesos. La felicidad dura apenas unas semanas. Pronto, los consumos más caros se convierten en tu nueva normalidad.",
+      "keywords": [
+        "presupuesto",
+        "compras"
+      ],
+      "prompt_ia": "A person buying expensive shopping bags in a modern mall with credit cards",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Aumento de sueldo y gasto paralelo",
+        "etiquetas": [
+          "Sueldo anterior",
+          "Nuevo sueldo",
+          "Nuevo gasto"
+        ],
+        "valores": [
+          2000000,
+          3000000,
+          3000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Este fenómeno ocurre porque ajustas tus expectativas vitales al nuevo nivel de ingresos. Si antes no guardabas nada con dos millones, ahora ahorras exactamente lo mismo con tres millones.",
+      "keywords": [
+        "estres",
+        "ahorro"
+      ],
+      "prompt_ia": "A stressed professional staring at bills and receipts at a home desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para romper este ciclo, congela tus gastos por tres meses tras recibir un aumento. Guarda automáticamente la mitad de cualquier ingreso extra antes de que llegue a tu cuenta.",
+      "keywords": [
+        "meta",
+        "tranquilidad",
+        "inversion"
+      ],
+      "prompt_ia": "A piggy bank beside a growing green plant on a wooden desk representing savings",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ahorro del sueldo extra",
+        "etiquetas": [
+          "Porcentaje recomendado a guardar"
+        ],
+        "valores": [
+          50
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Ganar más plata sirve únicamente si conservas la diferencia. Aprende a dominar tus finanzas personales con datos reales. Sigue al canal para proteger tu bolsillo cada semana.",
+      "keywords": [
+        "datos",
+        "deuda"
+      ],
+      "prompt_ia": "A confident person reviewing financial graphs on a laptop screen peacefully",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "adaptacion hedonica",
+    "ahorro",
+    "presupuesto",
+    "plata con datos",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_152",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

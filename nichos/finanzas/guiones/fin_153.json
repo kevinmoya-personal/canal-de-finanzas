@@ -1,0 +1,126 @@
+{
+  "titulo": "La suspensión de contrato reduce tus vacaciones y cesantías",
+  "titulos_alternativos": [
+    "Licencia no remunerada: el impacto oculto en tu liquidación",
+    "Esto pierde tu liquidación si pides un permiso sin sueldo"
+  ],
+  "tema": "Impacto de la suspensión temporal del contrato de trabajo en las prestaciones sociales",
+  "texto_portada": "LICENCIA SIN SUELDO\nTE QUITA PLATA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "¿Pediste un permiso sin sueldo este año? Esa suspensión del contrato le resta días a tus vacaciones y a tus cesantías acumuladas.",
+      "keywords": [
+        "trabajo",
+        "salario"
+      ],
+      "prompt_ia": "A worried employee standing in a corporate office looking at a calendar on the wall",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Durante el tiempo de licencia no remunerada la ley liquida menos días laborales. Ese periodo sin trabajar no cuenta para acumular el derecho a tu descanso remunerado.",
+      "keywords": [
+        "calculadora",
+        "tiempo"
+      ],
+      "prompt_ia": "Close up of hands using a calculator over financial employment documents",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si ganas dos millones de pesos y suspendes tu contrato un mes, tus cesantías anuales bajan de dos millones a un millón ochocientos treinta y tres mil trescientos treinta y tres pesos.",
+      "keywords": [
+        "dinero",
+        "datos"
+      ],
+      "prompt_ia": "Stack of banknotes decreasing in height on a clean desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Cesantías anuales por salario",
+        "etiquetas": [
+          "Año completo",
+          "Con un mes de licencia"
+        ],
+        "valores": [
+          2000000,
+          1833333
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Ten en cuenta que tu prima de servicios también se descuenta. La norma obliga a liquidar la prima únicamente sobre los días efectivamente laborados en el semestre.",
+      "keywords": [
+        "tranquilidad",
+        "presupuesto"
+      ],
+      "prompt_ia": "A happy worker reviewing payroll receipts with a pen and smiling",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Calcula bien el costo real de una licencia temporal antes de solicitarla en tu trabajo. Sigue a Plata con Datos para cuidar tu dinero siempre.",
+      "keywords": [
+        "ahorro",
+        "datos"
+      ],
+      "prompt_ia": "A smartphone screen showing modern financial graphics and charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "cesantías",
+    "vacaciones",
+    "contrato de trabajo",
+    "derecho laboral",
+    "licencia no remunerada",
+    "finanzas personales",
+    "liquidación laboral",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "La cifra expresada en palabras en el texto no incluía los trescientos treinta y tres pesos finales, lo que genera una inconsistencia con el valor de la gráfica y con la liquidación matemática exacta sobre trescientos treinta días laborados."
+    },
+    {
+      "seccion": "punto_3",
+      "motivo": "La afirmación es incorrecta. En Colombia, la prima de servicios se liquida de manera proporcional a los días efectivamente laborados en el semestre, por lo que la suspensión del contrato por licencia no remunerada sí reduce el valor a recibir."
+    }
+  ],
+  "id": "fin_153",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
