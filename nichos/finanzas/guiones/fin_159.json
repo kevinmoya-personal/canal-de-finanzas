@@ -1,0 +1,211 @@
+{
+  "titulo": "La regla del cuatro por ciento no funciona en Latinoamérica",
+  "titulos_alternativos": [
+    "Por qué fallará tu jubilación si usas la regla del cuatro por ciento",
+    "El cálculo de retiro que destruirá tus ahorros en pesos"
+  ],
+  "tema": "La regla del cuatro por ciento adaptada a la renta fija latinoamericana",
+  "texto_portada": "RETIRO REAL EN LATAM",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu plan de retiro del cuatro por ciento fallará aquí. Copiar una fórmula financiera de Estados Unidos para jubilarte en Latinoamérica con renta fija es una trampa peligrosa. Mucha gente cree que solo necesita guardar veinticinco veces su gasto anual para vivir de sus rendimientos el resto de su vida. Sin embargo los datos de nuestra economía demuestran que ese cálculo matemático se rompe rápidamente. En este análisis vas a descubrir por qué la inflación y la devaluación locales destruyen esa regla tradicional y cuál es el porcentaje real que necesitas para proteger tu libertad financiera sin quedarte en cero.",
+      "keywords": [
+        "jubilacion",
+        "dinero",
+        "datos"
+      ],
+      "prompt_ia": "A senior man looking at complex financial charts on a tablet screen with a serious thoughtful expression",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La regla del cuatro por ciento nació de un famoso estudio universitario en Estados Unidos durante los años noventa. El experimento analizó décadas de historia financiera para encontrar cuánto dinero podías retirar cada año de tu patrimonio sin que tu cuenta se agotara durante tres décadas. La conclusión fue que si retirabas el cuatro por ciento el primer año y luego ajustabas ese monto según la inflación tu capital sobrevivía en el noventa y cinco por ciento de los escenarios analizados. Ese estudio asumía un portafolio diversificado con acciones globales y bonos de alta seguridad en una moneda fuerte. El problema surge cuando intentas aplicar este mismo porcentaje directamente a la renta fija de un país latinoamericano.",
+      "keywords": [
+        "inversion",
+        "tiempo",
+        "calculadora"
+      ],
+      "prompt_ia": "A detailed financial study document on a desk next to a calculator and a mug of coffee",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Éxito histórico del retiro",
+        "etiquetas": [
+          "Regla del 4%",
+          "Regla del 6%"
+        ],
+        "valores": [
+          95,
+          55
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Muchos ahorradores en la región se entusiasman cuando ven cuentas de renta fija o certificados de depósito que pagan un diez o doce por ciento anual en moneda local. A primera vista parece que podrías retirar un cuatro por ciento y todavía te sobraría un seis o siete por ciento para seguir haciendo crecer tu plata. La realidad es que las tasas altas existen precisamente porque la inflación de nuestros países es históricamente elevada y volátil. Si la tasa de interés es del diez por ciento pero la inflación del año llega al ocho por ciento tu rendimiento real es de apenas el dos por ciento. Al retirar un cuatro por ciento en ese escenario estás consumiendo tu capital real aunque el saldo nominal en tu banco parezca aumentar.",
+      "keywords": [
+        "banco",
+        "interes",
+        "inflacion"
+      ],
+      "prompt_ia": "A bank account balance interface on a smartphone with rising percentage charts",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rendimiento real en renta fija",
+        "etiquetas": [
+          "Tasa nominal",
+          "Inflación",
+          "Rendimiento real"
+        ],
+        "valores": [
+          10,
+          8,
+          2
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "El verdadero enemigo del jubilado en Latinoamérica no es la volatilidad del mercado sino el costo de vida acumulado. Si mantienes un portafolio compuesto únicamente por renta fija tradicional tus ganancias nominales pagarán impuestos antes de compensar la pérdida de valor de tu moneda. Imagina que tienes trescientos millones de pesos guardados. Para mantener tu estilo de vida el próximo año necesitarás comprar el mismo mercado pagar el mismo arriendo y cubrir los mismos servicios pero todo habrá subido de precio. Si retiras plata calculada sobre el valor inicial sin considerar que la inflación local tiene picos imprevistos tu poder de compra caerá dramáticamente en menos de diez años.",
+      "keywords": [
+        "presupuesto",
+        "compras",
+        "casa"
+      ],
+      "prompt_ia": "A person in a supermarket looking thoughtfully at grocery prices and an expense list",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El riesgo cambiario es otro factor determinante que el modelo tradicional norteamericano no contempla. Las monedas de la región tienden a perder terreno frente al dólar en períodos de incertidumbre económica global. Esto significa que muchos productos que consumes a diario desde la tecnología hasta ciertos alimentos y vehículos se encarecen al ritmo del dólar aunque tus ahorros estén en renta fija local. Depender cien por ciento de la renta fija en moneda nacional te expone a una pérdida repentina de poder adquisitivo cada vez que el tipo de cambio sufre una devaluación fuerte. Un portafolio verdaderamente blindado debe contemplar esta devaluación estructural.",
+      "keywords": [
+        "monedas",
+        "datos",
+        "ciudad"
+      ],
+      "prompt_ia": "Currency notes of various Latin American countries alongside US dollar bills on a table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Entonces cuál es la tasa de retiro verdaderamente segura para un portafolio de renta fija en nuestra región. Los análisis financieros adaptados a economías emergentes sugieren que la cifra segura se ubica entre el dos coma cinco y el tres por ciento anual. Reducir la tasa de retiro del cuatro al tres por ciento cambia por completo los números del juego. Esto significa que para vivir con tranquilidad durante un retiro largo sin agotar tu capital no necesitas veinticinco veces tu gasto anual sino aproximadamente treinta y tres veces ese monto. Esta diferencia le da a tu patrimonio el margen de maniobra necesario para soportar los ciclos de alta inflación sin romper tu presupuesto.",
+      "keywords": [
+        "tranquilidad",
+        "meta",
+        "ahorro"
+      ],
+      "prompt_ia": "A calm investor examining financial plan projections on a laptop in a bright home office",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Tasa segura de retiro en Latam",
+        "etiquetas": [
+          "Tasa máxima recomendada"
+        ],
+        "valores": [
+          3
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Para proteger tus ahorros de la inflación no basta con dejar la plata en depósitos a término tradicional. Una estrategia eficaz en renta fija consiste en incorporar títulos de deuda pública o instrumentos financieros que estén explititamente indexados a la inflación de tu país. Estos activos garantizan que el capital conserve su valor real al sumar la variación del costo de vida más una tasa fija adicional. Combinar instrumentos indexados con un porcentaje de activos dolarizados permite construir un portafolio de bajo riesgo que de verdad soporta la prueba del tiempo en el contexto latinoamericano.",
+      "keywords": [
+        "bolsa",
+        "deuda",
+        "inversion"
+      ],
+      "prompt_ia": "Diverse financial asset charts illustrating fixed income and inflation-protected bonds",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Hagamos un cálculo práctico con números redondos para entender el impacto en tu vida diaria. Si tus gastos de manutención mensuales equivalen a cuatro millones de pesos tu gasto anual suma cuarenta y ocho millones. Con la regla tradicional del cuatro por ciento necesitarías acumular mil doscientos millones de pesos para retirarte. Pero si aplicas la tasa ajustada del tres por ciento para economías locales el capital objetivo sube a mil seiscientos millones de pesos. Tener esta cifra clara desde hoy te evita sorpresas amargas en el futuro y te permite ajustar tus metas de ahorro desde ahora mismo.",
+      "keywords": [
+        "salario",
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A notepad with handwritten financial calculations next to a calculator on a wooden desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Capital requerido en pesos",
+        "etiquetas": [
+          "Regla del 4%",
+          "Regla ajustada 3%"
+        ],
+        "valores": [
+          1200,
+          1600
+        ],
+        "prefijo": "$ ",
+        "sufijo": " M"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Construir un retiro seguro no requiere adivinar el futuro pero sí exige hacer las matemáticas con los datos de nuestra realidad. Si quieres aprender a proteger tu dinero y tomar decisiones financieras basadas en datos reales y sin falsas promesas suscríbete al canal Plata con Datos. Cada semana desglosamos los números que mueven tu bolsillo para que construyas tranquilidad financiera paso a paso.",
+      "keywords": [
+        "tranquilidad",
+        "datos",
+        "dinero"
+      ],
+      "prompt_ia": "A screen showing financial growth charts with a clean professional subscribe button interface",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "jubilacion",
+    "finanzas personales",
+    "regla del 4 por ciento",
+    "renta fija",
+    "ahorro e inversion",
+    "libertad financiera",
+    "inflacion latam"
+  ],
+  "verificacion": [],
+  "id": "fin_159",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

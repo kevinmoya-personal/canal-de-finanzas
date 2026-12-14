@@ -1,0 +1,116 @@
+{
+  "titulo": "Cómo invertir un monto fijo al mes y evitar pérdidas",
+  "titulos_alternativos": [
+    "La estrategia simple para invertir sin comprar en máximos",
+    "Invierte un monto fijo mensual y protege tu dinero"
+  ],
+  "tema": "Inversión recurrente y promediación de costos (Dollar Cost Averaging)",
+  "texto_portada": "INVIERTE FIJO CADA MES",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Arruinas tu plata buscando el momento perfecto para invertir. Intentar adivinar cuándo el mercado sube o baja suele salir muy caro. Casi siempre terminas comprando cuando todo está en su punto más alto.",
+      "keywords": [
+        "estres",
+        "inversion",
+        "dinero"
+      ],
+      "prompt_ia": "A frustrated investor looking at stock charts on a laptop screen with fluctuating red and green lines in a modern office",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Existe una estrategia sencilla para evitar este error. En lugar de meter todo tu dinero de golpe, inviertes un monto fijo cada mes. Por ejemplo, cien mil pesos todos los primeros de mes sin importar qué pase.",
+      "keywords": [
+        "ahorro",
+        "presupuesto",
+        "calculadora"
+      ],
+      "prompt_ia": "Hands placing paper money into a transparent piggy bank next to a modern smartphone with a finance app",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Cuando los precios suben, tu dinero compra menos unidades. Pero cuando caen, esos mismos cien mil pesos compran mucho más. Así promedias el costo de compra y proteges tu capital de las caídas.",
+      "keywords": [
+        "bolsa",
+        "monedas",
+        "compras"
+      ],
+      "prompt_ia": "Conceptual visual showing balance scales with coins and stock growth arrows on a clean neutral background",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Los datos demuestran que la disciplina constante le gana a adivinar el mercado. Mantener este hábito durante diez años reduce casi a cero la posibilidad de perder dinero por entrar en el peor momento.",
+      "keywords": [
+        "datos",
+        "tiempo",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A clear clean financial chart showing long term upward trend with smooth consistent growth points",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Años recomendados de inversión constante",
+        "etiquetas": [
+          "Tiempo mínimo sugerido"
+        ],
+        "valores": [
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " años"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Pon tu ahorro en automático y deja que el tiempo trabaje para ti. Suscríbete a Plata con Datos para tomar mejores decisiones.",
+      "keywords": [
+        "meta",
+        "banco"
+      ],
+      "prompt_ia": "A cheerful person looking calmly at a laptop showing growing wealth graphs in a cozy living room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "inversiones",
+    "ahorro",
+    "dollar cost averaging",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_157",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

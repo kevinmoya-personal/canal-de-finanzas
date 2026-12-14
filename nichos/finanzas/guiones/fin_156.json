@@ -1,0 +1,120 @@
+{
+  "titulo": "Tu tasa de inflación personal depende de la comida",
+  "titulos_alternativos": [
+    "Por qué la inflación te golpea más que a otros",
+    "El costo del mercado destruye tu presupuesto"
+  ],
+  "tema": "Inflación personal según el gasto en alimentos",
+  "texto_portada": "TU INFLACIÓN\nREAL",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "La inflación oficial no refleja tu gasto real. El gobierno anuncia una cifra general, pero tu bolsillo siente un impacto distinto cada semana en el supermercado.",
+      "keywords": [
+        "inflacion",
+        "compras"
+      ],
+      "prompt_ia": "A disappointed person looking at an expensive supermarket grocery receipt in a bright kitchen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Los alimentos suelen subir de precio más rápido que otros servicios. Si destinas la mitad de tu salario al mercado, las alzas reducen de inmediato tu capacidad de compra.",
+      "keywords": [
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "Fresh vegetables and fruits arranged on a wooden table with price tags",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si la inflación de los alimentos es del veinte por ciento y la de los demás gastos es del cuatro por ciento, una persona que destina el cincuenta por ciento de sus ingresos a comida sufre una inflación personal del doce por ciento. En cambio, quien solo destina el quince por ciento siente un impacto del seis coma cuatro por ciento.",
+      "keywords": [
+        "presupuesto",
+        "datos"
+      ],
+      "prompt_ia": "A balance scale comparing food shopping bags with a small stack of money",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Impacto de inflación personal",
+        "etiquetas": [
+          "Gasto 50% comida",
+          "Gasto 15% comida"
+        ],
+        "valores": [
+          12,
+          6.4
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Analizar tu presupuesto te ayuda a identificar el rubro que más afecta tus bolsillos. Organizar las compras semanales protege tus finanzas ante el aumento constante de precios.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A hand filling out a monthly budget planner notebook next to a coffee cup",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Calcula tu cifra real para tomar mejores decisiones financieras. Suscríbete a Plata con Datos para cuidar tu dinero.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "A confident person reviewing financial charts on a modern tablet in a cozy living room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "inflacion personal",
+    "finanzas personales",
+    "presupuesto familiar",
+    "ahorro de dinero",
+    "economia domestica",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "El texto calcula la inflación personal sin aclarar las tasas de inflación de los alimentos ni de los demás gastos, por lo que las cifras no son verificables. Al definir supuestos realistas (veinte por ciento en alimentos y cuatro por ciento en otros bienes), el cálculo corregido para la segunda persona es del seis coma cuatro por ciento."
+    }
+  ],
+  "id": "fin_156",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

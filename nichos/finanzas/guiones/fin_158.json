@@ -1,0 +1,116 @@
+{
+  "titulo": "Tu arrendador no puede cobrarte la pintura vieja",
+  "titulos_alternativos": [
+    "No regales tu dinero al entregar tu arriendo",
+    "El cobro injusto que no debes pagar al arrendar"
+  ],
+  "tema": "Derechos del arrendatario sobre el desgaste natural del inmueble",
+  "texto_portada": "PINTURA VIEJA\nNO LA PAGAS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Te exigen pintar el apartamento para entregarlo. El desgaste por el uso normal jamás debe salir de tu bolsillo.",
+      "keywords": [
+        "casa",
+        "dinero"
+      ],
+      "prompt_ia": "A close up shot of a tenant handing over keys to an apartment with slightly worn wall paint",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La ley es clara sobre este tema. El deterioro de la pintura por el sol o la humedad normal no es un daño tuyo. Si rompiste una ventana debes pagarla. Pero las marcas del tiempo son responsabilidad del dueño.",
+      "keywords": [
+        "presupuesto",
+        "tiempo"
+      ],
+      "prompt_ia": "A person examining natural sunlight damage and slight discoloration on a living room wall",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Pago por deterioro natural",
+        "etiquetas": [
+          "Arrendador",
+          "Inquilino"
+        ],
+        "valores": [
+          100,
+          0
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Muchos propietarios retienen el depósito de doscientos mil o quinientos mil pesos con excusas injustas. Firma siempre un acta de entrega detallada al iniciar tu contrato con fotos claras de cada pared.",
+      "keywords": [
+        "calculadora",
+        "celular"
+      ],
+      "prompt_ia": "A smartphone taking detailed photos of wall corners inside a bright apartment room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si te descuentan plata de forma arbitraria, responde por escrito citando la norma de arrendamientos. Proteger tu dinero requiere conocer tus derechos a tiempo.",
+      "keywords": [
+        "estres",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A hand typing a formal written letter on a laptop next to a lease agreement document",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Defiende tu presupuesto y exige un trato justo al entregar tu vivienda. Suscríbete a Plata con Datos para cuidar tu plata con información real.",
+      "keywords": [
+        "datos",
+        "ahorro"
+      ],
+      "prompt_ia": "A smiling young adult reviewing finance documents confidently in a cozy home office",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "arriendo",
+    "finanzas personales",
+    "derechos inquilino",
+    "ahorro",
+    "plata con datos",
+    "contrato de arrendamiento",
+    "colombia"
+  ],
+  "verificacion": [],
+  "id": "fin_158",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
