@@ -1,0 +1,241 @@
+{
+  "titulo": "Cómo aplicar el presupuesto de base cero en tu familia",
+  "titulos_alternativos": [
+    "Elimina las fugas de dinero con el presupuesto base cero",
+    "El método definitivo para organizar tu sueldo fijo"
+  ],
+  "tema": "Metodología del presupuesto de base cero para familias con ingresos fijos",
+  "texto_portada": "PRESUPUESTO\nBASE CERO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu sueldo fijo se evapora sin dejar rastro. Crees que ganas lo suficiente para cubrir el mes, pero tu cuenta bancaria termina en cero antes de recibir la próxima quincena. La culpa no siempre es de los precios altos o de los lujos desmedidos. El verdadero problema son los pequeños goteos invisibles que destruyen la economía de tu hogar. Cuando tienes un ingreso que no cambia cada mes, dejar dinero sin asignar es un peligro enorme. Hoy vas a aprender la estrategia exacta que usan las grandes empresas para controlar cada centavo. Se llama presupuesto de base cero y transformará por completo tus finanzas familiares. Olvídate de adivinar a dónde se fue tu salario al final del mes. Desde hoy sabrás exactamente a dónde irán tus ingresos antes de gastar un solo peso. Vas a tomar el control absoluto de tus finanzas.",
+      "keywords": [
+        "salario",
+        "presupuesto",
+        "estres"
+      ],
+      "prompt_ia": "A frustrated family sitting at a kitchen table looking at bills and receipts under soft warm lighting",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El presupuesto tradicional falla porque siempre miras hacia atrás. La mayoría de las familias anota lo que ya gastó para intentar entender en qué se fue el dinero. Ese método solo produce culpa y dolor de cabeza al revisar los extractos bancarios. El presupuesto de base cero funciona de una manera totalmente opuesta. La regla fundamental es muy sencilla: tus ingresos menos tus gastos e inversiones deben dar exactamente cero. Eso no significa que te quedes sin dinero en la billetera o en el banco. Significa que cada peso que entra a tu casa tiene una tarea asignada antes de que comience el mes. El dinero que no tiene un propósito claro termina gastándose en impulsos involuntarios. Si le das una misión a cada centavo, eliminas la tentación de gastar al azar. Dejas de reaccionar a las deudas y empiezas a dirigir tu capital.",
+      "keywords": [
+        "dinero",
+        "calculadora",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A clear structured financial planning table with neatly organized coins and notepad",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Las familias con ingresos fijos tienen una ventaja enorme que casi nunca aprovechan. Sabes con total precisión cuánto dinero entra a tu hogar cada treinta días. No hay sorpresas en la entrada, pero sí suele haber desorden en la salida. El error común es pagar primero los compromisos y esperar a ver qué sobra para guardar. Casi nunca sobra nada porque los gastos siempre se expanden hasta alcanzar el dinero disponible. Con la metodología de base cero, planificas con el dinero real que ya está en tu cuenta. No cuentas con bonos futuros ni con pagos inciertos que no han llegado. Si tu ingreso mensual familiar es de tres millones de pesos, vas a repartir exactamente tres millones de pesos en casillas específicas. Si te quedan diez mil pesos sin asignar, tu presupuesto todavía no está terminado.",
+      "keywords": [
+        "familia",
+        "banco",
+        "trabajo"
+      ],
+      "prompt_ia": "A middle class family discussing monthly planning around a dining table with computer screen visible",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "El primer paso práctico es calcular tu ingreso neto mensual definitivo. Toma los desprendibles de pago de todos los miembros del hogar que aportan al presupuesto. Resta de inmediato las deducciones obligatorias de salud y pensión para conocer la cifra real líquida. Imaginemos una familia donde el ingreso total neto suma tres millones quinientos mil pesos. Ese es tu techo máximo para repartir durante los próximos treinta días. Ni un peso más, ni un peso menos. Escribe esa cifra arriba en una hoja o en una hoja de cálculo. Cada categoría que agregues a partir de ahora va a restar saldo a ese total inicial. Cuando restes todos los compromisos del mes, el resultado final debe ser exactamente cero pesos. Tener la cifra exacta de entrada te da la claridad que necesitabas para no sobrepasar tus límites.",
+      "keywords": [
+        "salario",
+        "datos",
+        "calculadora"
+      ],
+      "prompt_ia": "Hands calculating numbers on a digital tablet next to bank statements and pen",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Distribución de ingresos familiares",
+        "etiquetas": [
+          "Ingreso bruto",
+          "Deducciones ley",
+          "Ingreso neto disponible"
+        ],
+        "valores": [
+          4200000,
+          700000,
+          3500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El segundo paso es anotar tus gastos fijos indispensables para sobrevivir. Aquí entran el arriendo o la cuota de la vivienda, los servicios públicos, el transporte y el mercado básico. Estos rubros son innegociables y deben cubrirse en primer lugar sin falta. Supongamos que esta familia gasta un millón doscientos mil pesos en arriendo. Los servicios públicos suman trescientos mil pesos. La alimentación básica exige ochocientos mil pesos y el transporte representa trescientos mil pesos. En este primer bloque ya has asignado dos millones seiscientos mil pesos de tu total. Te quedan novecientos mil pesos disponibles para el resto del presupuesto. Al separar lo vital al inicio del mes, proteges a tu familia de suspensiones de servicios o atrasos graves. Ya sabes que el techo y la comida están garantizados antes de pensar en cualquier otro consumo.",
+      "keywords": [
+        "casa",
+        "compras",
+        "presupuesto"
+      ],
+      "prompt_ia": "A cozy home interior with light shining through window symbolizing stability and safety",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gastos vitales mensuales",
+        "etiquetas": [
+          "Arriendo",
+          "Alimentación",
+          "Servicios",
+          "Transporte"
+        ],
+        "valores": [
+          1200000,
+          800000,
+          300000,
+          300000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "El tercer paso consiste en cazar y erradicar las fugas invisibles de capital. Las fugas son pequeños cobros que parecen insignificantes de manera aislada. Suscripciones de televisión que nadie mira, comisiones bancarias evitables y compras de café a diario. En el presupuesto tradicional, estos gastos se esconden dentro de los sobrantes. En el presupuesto de base cero, tienen que dar la cara y justificar su existencia. Si compras un café diario de cinco mil pesos, gastas ciento cincuenta mil pesos al mes. Si pagas tres plataformas de entretenimiento que casi no usas, se van otros noventa mil pesos, y en comisiones se pierden cuarenta mil pesos más. Suma esos valores y verás que son doscientos ochenta mil pesos al mes. Esa cifra representa casi el nueve por ciento de un sueldo promedio de tres millones de pesos. Eliminar o reducir estas casillas libera capital de inmediato para tus metas prioritarias.",
+      "keywords": [
+        "tarjeta",
+        "celular",
+        "monedas"
+      ],
+      "prompt_ia": "A magnifying glass looking at small charges on a smartphone banking application screen",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Fugas invisibles mensuales",
+        "etiquetas": [
+          "Cafés diarios",
+          "Suscripciones",
+          "Comisiones"
+        ],
+        "valores": [
+          150000,
+          90000,
+          40000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "El cuarto paso es la clave del éxito financiero: asignar el ahorro como un gasto obligatorio. No vas a ahorrar lo que te sobre al final de la quincena. Vas a poner una casilla de ahorro con un monto exacto antes de cerrar el presupuesto. Si de los novecientos mil pesos restantes decides destinar cuatrocientos mil pesos al fondo de emergencia, hazlo de inmediato. Trata esa transferencia a tu cuenta de ahorros como si fuera la factura de la energía. Si no te pagas a ti mismo primero, ese dinero desaparecerá en gastos secundarios sin importancia. Construir un fondo de emergencia para cubrir tres meses de gastos brinda una tranquilidad incalculable. Tu sueldo fijo deja de ser una fuente de ansiedad constante. Empieza a convertirse en una herramienta sólida para construir patrimonio a largo plazo para los tuyos.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A glass piggy bank filled with coins sitting next to a growing green plant on a desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "El quinto paso es cuadrar las categorías variables hasta alcanzar la meta de cero. Nos quedaban quinientos mil pesos tras asegurar el ahorro y los gastos fijos. Ahora asignas montos exactos para vestuario, entretenimiento familiar y un fondo para imprevistos menores. Puedes destinar doscientos mil pesos a salidas familiares, cien mil a mantenimiento del hogar y doscientos mil a saldar deudas viejas. En este preciso instante, el total de tus asignaciones es exactamente igual a tu ingreso neto. Tres millones quinientos mil pesos entraron y tres millones quinientos mil pesos tienen un destino escrito. Si surge un gasto extra a mitad de mes, no usas la tarjeta de crédito a ciegas. Tienes que quitarle dinero a una categoría variable para pasarlo a la otra. Esa regla mantiene intacto el equilibrio de tu hogar sin generar nuevos endeudamientos.",
+      "keywords": [
+        "deuda",
+        "meta",
+        "presupuesto"
+      ],
+      "prompt_ia": "A balanced scale with coins on one side and organized budget categories on the other side",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Balance final del presupuesto",
+        "etiquetas": [
+          "Diferencia entre ingreso y gasto"
+        ],
+        "valores": [
+          0
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_8",
+      "texto": "La disciplina de revisión semanal garantiza que el sistema no se caiga. Un presupuesto de base cero no es un documento estático que se guarda en un cajón. Requiere que cada domingo dediques diez minutos a comparar los gastos reales con tu hoja de planeación. Si gastaste más dinero en mercado del que tenías previsto, debes ajustar las casillas de entretenimiento para los días restantes. Usar efectivo en sobres marcados para las compras diarias ayuda muchísimo a no pasarse de la raya. Cuando el sobre del entretenimiento se queda vacío, se acabaron las salidas hasta el siguiente mes. Esta barrera física frena las compras emocionales que suelen arruinar la economía familiar. Con el paso de los meses, la precisión de tu presupuesto será casi perfecta. El estres financiero desaparecerá por completo de tu hogar.",
+      "keywords": [
+        "tiempo",
+        "familia",
+        "datos"
+      ],
+      "prompt_ia": "A calendar with weekly checkmarks and notepad showing clear financial progress",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Tomar el control de tu sueldo requiere método y constancia diaria. El presupuesto de base cero elimina la incertidumbre y pone a trabajar cada peso a favor de tu familia. Empieza hoy mismo a diseñar el plan del próximo mes con papel y lápiz. Suscríbete ahora a Plata con Datos para seguir aprendiendo a dominar tu dinero con información clara y números reales.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro",
+        "dinero"
+      ],
+      "prompt_ia": "A happy family walking together in a sunny park with peace of mind",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "presupuesto base cero",
+    "finanzas familiares",
+    "ahorro familiar",
+    "gastos hormiga",
+    "control de gastos",
+    "presupuesto mensual",
+    "ingresos fijos",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_5",
+      "motivo": "El porcentaje mencionado en el texto es incorrecto (doscientos cuarenta mil pesos es el ocho por ciento de tres millones de pesos, no el tres por ciento). Además, la gráfica incluía cuarenta mil pesos en comisiones que no estaban sumados en el texto. Se incluyó la comisión en el cálculo del texto para hacer coincidir la gráfica con la narración (total doscientos ochenta mil pesos, equivalente a casi el nueve por ciento de tres millones de pesos)."
+    }
+  ],
+  "id": "fin_163",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

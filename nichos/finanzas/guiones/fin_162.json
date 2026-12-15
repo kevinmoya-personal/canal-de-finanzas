@@ -1,0 +1,124 @@
+{
+  "titulo": "La trampa oculta de los alquileres por días",
+  "titulos_alternativos": [
+    "Cuanto cuesta un apartamento vacio por dias",
+    "El costo real de tener tu inmueble sin rentar"
+  ],
+  "tema": "El impacto de la vacancia en los alquileres de corta estancia",
+  "texto_portada": "CUIDADO CON\nLA VACANCIA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu apartamento vacío te cuesta más de lo que crees. Calculas tus ganancias pensando en una ocupación total. Sin embargo, solo diez días vacíos al mes destruyen tus cuentas.",
+      "keywords": [
+        "casa",
+        "dinero"
+      ],
+      "prompt_ia": "An empty modern apartment living room with sunlight coming through window, high quality render",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Un mes completo sin huéspedes reduce tu ingreso anual en un ocho coma tres por ciento. La administración, los servicios públicos y el internet se siguen pagando todos los meses sin falta.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "Hands calculating monthly expenses on a desk with financial bills",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Impacto de vacancia anual",
+        "etiquetas": [
+          "Ocupación total",
+          "Un mes vacío"
+        ],
+        "valores": [
+          100,
+          91.7
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si tu ocupación cae por debajo del sesenta por ciento, la rentabilidad se desploma. En ese punto, un alquiler tradicional a largo plazo suele dejar más plata limpia y constante.",
+      "keywords": [
+        "inversion",
+        "datos"
+      ],
+      "prompt_ia": "Financial chart showing a drop in rental income percentages",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ocupación mínima necesaria",
+        "etiquetas": [
+          "Límite de rentabilidad"
+        ],
+        "valores": [
+          60
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "No te dejes deslumbrar por la tarifa de una noche alta. Al sumar el tiempo de vacancia y el mantenimiento constante, ganas mucho menos de lo proyectado en tu papel.",
+      "keywords": [
+        "tiempo",
+        "monedas"
+      ],
+      "prompt_ia": "A calendar showing empty booking days alongside a stack of coins",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Analiza los datos reales antes de comprar o transformar tu inmueble. Suscríbete a Plata con Datos para cuidar tus inversiones con números claros.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A happy investor looking at clean real estate performance charts on a tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "bienes raices",
+    "inversiones",
+    "alquiler corta estancia",
+    "rentabilidad inmobiliaria",
+    "vacancia"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "Un mes completo equivale a uno dividido entre doce, lo que representa un ocho coma tres por ciento del ingreso anual bruto, no un ocho por ciento."
+    }
+  ],
+  "id": "fin_162",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

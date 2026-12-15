@@ -1,0 +1,130 @@
+{
+  "titulo": "El costo oculto de cambiar de trabajo por sueldo",
+  "titulos_alternativos": [
+    "Por qué un sueldo más alto puede dejarte pobre",
+    "El peligro de aceptar un aumento de sueldo engañoso"
+  ],
+  "tema": "El costo real de cambiar de trabajo por un aumento salarial nominal que no compensa las prestaciones perdidas",
+  "texto_portada": "SUELDO\nENGAÑOSO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu nuevo trabajo te está dejando más pobre. Aceptas un aumento aparente de casi el diecisiete por ciento sin calcular las prestaciones adicionales que perdiste al renunciar.",
+      "keywords": [
+        "salario",
+        "trabajo"
+      ],
+      "prompt_ia": "A sad office worker looking at a employment contract with stress",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Pasas de ganar tres millones a tres millones quinientos mil pesos mensuales. Sin embargo, al perder primas adicionales y medicina prepagada, tu ingreso anual real cae de cuarenta y nueve millones a cuarenta y dos millones.",
+      "keywords": [
+        "dinero",
+        "salario"
+      ],
+      "prompt_ia": "A person weighing two job offers on a financial scale",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Ingreso real anual",
+        "etiquetas": [
+          "Empleo anterior",
+          "Empleo nuevo"
+        ],
+        "valores": [
+          49000000,
+          42000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Además, reinicias tu antigüedad laboral desde cero. Al perder los años acumulados de servicio, reduces drásticamente el monto de tu indemnización futura si llega a ocurrir un despido sin justa causa en la empresa.",
+      "keywords": [
+        "calculadora",
+        "estres"
+      ],
+      "prompt_ia": "A close up of hands writing calculations on financial documents",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Por último, los nuevos costos de transporte consumen trescientos mil pesos al mes. El beneficio nominal se esfuma por completo al hacer las cuentas de tu presupuesto.",
+      "keywords": [
+        "presupuesto",
+        "datos"
+      ],
+      "prompt_ia": "A person riding public transportation with a concerned expression",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Gasto extra mensual",
+        "etiquetas": [
+          "Costos no previstos"
+        ],
+        "valores": [
+          300000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Compara el paquete total de compensación antes de firmar cualquier contrato. Suscríbete a Plata con Datos para proteger tu bolsillo con información real en cada paso profesional.",
+      "keywords": [
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A business professional smiling with confidence in an office setting",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "cambio de trabajo",
+    "salario nominal",
+    "prestaciones sociales",
+    "cesantías",
+    "presupuesto laboral",
+    "educacion financiera",
+    "empleo colombia"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "El porcentaje del diez por ciento contradice el incremento presentado en la siguiente sección, donde el salario pasa de tres millones a tres millones quinientos mil pesos, lo cual representa un aumento del dieciséis coma sesenta y siete por ciento (o casi el diecisiete por ciento)."
+    },
+    {
+      "seccion": "punto_2",
+      "motivo": "En el régimen laboral colombiano las cesantías y sus intereses no se pierden al renunciar; son un ahorro del trabajador consignado en un fondo o liquidado al terminar el contrato. Lo que realmente se reinicia al cambiar de empresa es la antigüedad para el cálculo de la indemnización por despido sin justa causa."
+    }
+  ],
+  "id": "fin_161",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
