@@ -1,0 +1,123 @@
+{
+  "titulo": "La trampa invisible que destruye el valor de tu carro",
+  "titulos_alternativos": [
+    "El gasto oculto de tu vehículo que arruina tu presupuesto",
+    "Por qué tu auto te hace perder millones en silencio"
+  ],
+  "tema": "La depreciación del automóvil como gasto fijo presupuestal",
+  "texto_portada": "EL GASTO\nOCULTO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu carro pierde plata aunque no lo uses. Crees que solo gastas en gasolina y seguro, pero la depreciación se come diez por ciento de su valor cada año en silencio.",
+      "keywords": [
+        "ciudad",
+        "dinero"
+      ],
+      "prompt_ia": "A sleek modern car parked on a city street, subtle digital erosion effect representing loss of value",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si tu vehículo vale cuarenta millones de pesos, perderás cuatro millones este año. Esa plata no sale de tu billetera hoy, pero la vas a extrañar cuando quieras cambiarlo.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "Person typing on a financial calculator next to car keys and financial documents",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Pérdida de valor en un año",
+        "etiquetas": [
+          "Valor inicial",
+          "Tras un año"
+        ],
+        "valores": [
+          40000000,
+          36000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Para evitar la sorpresa, divide esa pérdida entre doce meses. Guardar trescientos treinta y tres mil trescientos treinta y tres pesos mensuales en un fondo te permitirá reponer tu vehículo sin recurrir a créditos.",
+      "keywords": [
+        "ahorro",
+        "presupuesto"
+      ],
+      "prompt_ia": "Piggy bank beside modern laptop displaying monthly savings goal budget interface",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Reserva mensual sugerida",
+        "etiquetas": [
+          "Fondo de reposición"
+        ],
+        "valores": [
+          333333
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Ignorar este cálculo crea una falsa ilusión de riqueza. Crees que tu patrimonio está intacto, pero en realidad estás consumiendo tu capital día a día.",
+      "keywords": [
+        "deuda",
+        "estres"
+      ],
+      "prompt_ia": "Stressed person analyzing bank statements in front of a laptop late at night",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Analiza tus gastos con números reales antes de tomar decisiones. Suscríbete a Plata con Datos para cuidar el futuro de tu bolsillo.",
+      "keywords": [
+        "tranquilidad",
+        "tiempo"
+      ],
+      "prompt_ia": "Confident person looking at clean financial graphs on smartphone with peaceful background",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "presupuesto",
+    "depreciacion carro",
+    "ahorro",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "Dividir cuatro millones de pesos entre doce meses da aproximadamente trescientos treinta y tres mil trescientos treinta y tres pesos mensuales, no trescientos mil."
+    }
+  ],
+  "id": "fin_168",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

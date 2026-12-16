@@ -1,0 +1,119 @@
+{
+  "titulo": "El costo oculto de cobrar tus ganancias cada año",
+  "titulos_alternativos": [
+    "Por qué pagar impuestos cada año destruye tu inversión",
+    "El error fiscal que reduce tu interés compuesto"
+  ],
+  "tema": "Drag fiscal y la importancia de diferir impuestos reinvirtiendo ganancias en instrumentos de acumulación",
+  "texto_portada": "IMPUESTOS MATAN\nTU INVERSIÓN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Cobrar ganancias de tu inversión cada año destruye tu plata. Cada vez que retiras rendimientos y pagas impuestos al instante, le cortas las alas al interés compuesto.",
+      "keywords": [
+        "inversion",
+        "dinero"
+      ],
+      "prompt_ia": "A financial chart showing a red downwards trend line breaking apart golden coins",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Supón que inviertes diez millones de pesos al diez por ciento anual. Si el fisco te descuenta impuestos cada doce meses, el siguiente año calculas ganancias sobre un saldo recortado.",
+      "keywords": [
+        "banco",
+        "calculadora"
+      ],
+      "prompt_ia": "A person looking at a calculator with financial documents and bills on a desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Los fondos de acumulación reinvierten todas las ganancias automáticamente sin pagar impuestos hoy. Todo tu rendimiento se queda trabajando para generar más intereses mañana.",
+      "keywords": [
+        "interes",
+        "monedas"
+      ],
+      "prompt_ia": "Golden coins stacking up exponentially inside a transparent glass jar on a clean table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "En un plazo de veinte años, con un impuesto del quince por ciento sobre las ganancias, ese tributo anual reduce tu patrimonio final un trece por ciento. Es un dinero gigante que regalas por no diferir los impuestos.",
+      "keywords": [
+        "datos",
+        "jubilacion"
+      ],
+      "prompt_ia": "A side by side visual comparison of two growing money piles, one much larger than the other",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida por pago de impuesto anual",
+        "etiquetas": [
+          "Menos patrimonio final en 20 años"
+        ],
+        "valores": [
+          13
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Elegir el vehículo correcto protege tu dinero de fugas innecesarias. Suscríbete a Plata con Datos para dominar tus finanzas con cifras reales.",
+      "keywords": [
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A relaxed person reviewing their growing investment portfolio on a modern digital tablet screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "impuestos",
+    "interes compuesto",
+    "inversiones",
+    "educacion financiera",
+    "ahorro",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "La cifra original no era verificable porque no se especificaba la tarifa de impuesto a las ganancias. Asumiendo una tasa realista del quince por ciento sobre las ganancias (impuesto de renta o ganancias ocasionales), el patrimonio final al pagar impuestos anualmente es de aproximadamente cincuenta y un millones ciento veinte mil pesos, frente a cincuenta y ocho millones seiscientos ochenta y tres mil pesos si se difiere el impuesto al final de los veinte años, lo que representa una reducción de cerca del trece por ciento."
+    }
+  ],
+  "id": "fin_169",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

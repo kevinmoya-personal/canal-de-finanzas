@@ -1,0 +1,120 @@
+{
+  "titulo": "El peligro invisible de no reportar tus horas extras",
+  "titulos_alternativos": [
+    "Por qué no registrar horas extras afecta tu incapacidad",
+    "El costo oculto de recibir horas extras no declaradas"
+  ],
+  "tema": "Impacto de horas extras no registradas en la incapacidad temporal",
+  "texto_portada": "HORAS EXTRAS SIN REPORTAR",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un accidente reducirá tu sueldo si recibes extras en efectivo. Crees que ese dinero suma, pero ante una incapacidad la realidad golpea.",
+      "keywords": [
+        "salario",
+        "estres"
+      ],
+      "prompt_ia": "A stressed worker looking at medical documents and bills at a kitchen table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El subsidio médico no calcula tu esfuerzo real. La entidad pagadora usa únicamente la base reportada el mes anterior. Si ganaste trescientos mil pesos extras sin registrar, esa plata no cuenta.",
+      "keywords": [
+        "calculadora",
+        "dinero"
+      ],
+      "prompt_ia": "A close up of a hand holding a calculator and official payroll documents",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "La ley cubre el sesenta y seis por ciento de tu ingreso legal. Sobre un salario básico de un millón, recibirás seiscientos sesenta mil pesos, perdiendo todo el ingreso adicional.",
+      "keywords": [
+        "salario",
+        "datos"
+      ],
+      "prompt_ia": "An analytical chart displaying financial losses on a digital tablet screen",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Pago recibido en incapacidad",
+        "etiquetas": [
+          "Reportando extras",
+          "Sin reportar extras"
+        ],
+        "valores": [
+          858000,
+          660000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Exigir cada hora en tu desprendible protege tu bolsillo. Cotizar sobre tu ingreso real te asegura una mesada justa durante tu recuperación.",
+      "keywords": [
+        "trabajo",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A confident employee reviewing signed legal employment contracts in an office",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa tu nómina hoy mismo y cuida tu dinero. Suscríbete a Plata con Datos para defender tu economía con información real.",
+      "keywords": [
+        "presupuesto",
+        "meta"
+      ],
+      "prompt_ia": "A happy person managing personal finances successfully on a laptop",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "horas extras",
+    "incapacidad temporal",
+    "derechos laborales",
+    "salario",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "El valor de la gráfica para 'Reportando extras' (990.000) no coincide con la suma del ingreso básico de un millón de pesos más los trescientos mil pesos de extras explicados en la sección anterior. El sesenta y seis por ciento de un millón trescientos mil pesos equivale a ochocientos cincuenta y ocho mil pesos."
+    }
+  ],
+  "id": "fin_170",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
