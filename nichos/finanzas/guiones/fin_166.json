@@ -1,0 +1,126 @@
+{
+  "titulo": "Por qué malgastas tu devolución de impuestos",
+  "titulos_alternativos": [
+    "El truco mental tras tu saldo a favor",
+    "La trampa del dinero regalado al declarar"
+  ],
+  "tema": "El sesgo de la contabilidad mental al recibir devoluciones de impuestos o saldos a favor",
+  "texto_portada": "DINERO REGALADO\nES UN ERROR",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu devolución de impuestos no es dinero gratis. Te devuelven tu propio sueldo retenido durante el año. Sin embargo, tu mente lo califica como un premio. Por eso terminas malgastándolo.",
+      "keywords": [
+        "dinero",
+        "salario"
+      ],
+      "prompt_ia": "A person looking surprised at a bank notification on a mobile phone.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La psicología llama contabilidad mental a este sesgo. Si recibes un millón de pesos a favor, tu cerebro lo siente distinto a tu sueldo. Crees que no costó ganarlo y la prudencia desaparece.",
+      "keywords": [
+        "banco",
+        "presupuesto"
+      ],
+      "prompt_ia": "A split visual showing hard labor salary versus an apparent gift check.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Saldo devuelto",
+        "etiquetas": [
+          "Tu propio dinero"
+        ],
+        "valores": [
+          1000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "La mayoría de las personas gasta este saldo en compras innecesarias. Prefieren lujos a pagar deudas. Si abonaras ese dinero a tu tarjeta de crédito, ahorrarías bastantes intereses.",
+      "keywords": [
+        "compras",
+        "tarjeta"
+      ],
+      "prompt_ia": "Shopping bags and credit cards stacked on a table near unpaid bills.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Destino del saldo a favor",
+        "etiquetas": [
+          "Compras",
+          "Deudas"
+        ],
+        "valores": [
+          80,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Ese dinero salió de tu trabajo y mereces protegerlo. Trátalo con la misma disciplina que a tu salario mensual y envíalo directo a tu ahorro.",
+      "keywords": [
+        "trabajo",
+        "ahorro"
+      ],
+      "prompt_ia": "Hands putting coins carefully into a clear jar labeled emergency fund.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "No caigas en la trampa del saldo regalado. Asegura tus finanzas con datos reales y suscríbete para cuidar tu plata.",
+      "keywords": [
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A smiling individual managing financial charts calmly on a tablet.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "devolucion de impuestos",
+    "saldo a favor",
+    "contabilidad mental",
+    "ahorro",
+    "tarjeta de credito",
+    "impuestos colombia",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "La cifra del ochenta por ciento no es un dato de conocimiento general ampliamente aceptado ni sustentado en un estudio específico."
+    }
+  ],
+  "id": "fin_166",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

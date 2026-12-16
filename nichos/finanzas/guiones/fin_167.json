@@ -1,0 +1,242 @@
+{
+  "titulo": "El desfase del salario mínimo y la inflación acumulada",
+  "titulos_alternativos": [
+    "Por qué tu aumento salarial deja de rendir a mitad de año",
+    "El impacto del desfase entre sueldo e inflación en tu bolsillo"
+  ],
+  "tema": "El efecto del desfase temporal entre los incrementos de salario mínimo y la aceleración de la inflación acumulada",
+  "texto_portada": "TU AUMENTO SE EVAPORA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu aumento de sueldo muere en marzo. Celebras con gran entusiasmo el incremento de enero, pero los precios aumentan todos los meses sin descanso. Al principio sientes que tu plata rinde más y que por fin puedes respirar con tranquilidad. Sin embargo, ese ajuste salarial se calcula con datos del pasado y permanece congelado durante doce meses enteros. Mientras tanto, el costo de vida sigue subiendo día a día en los mercados y en los servicios públicos. El resultado inevitable es que pasas más de la mitad del año perdiendo capacidad real de compra frente a la inflación de la calle. Entender este desfase temporal es absolutamente indispensable para organizar tu presupuesto sin caer en ilusiones financieras.",
+      "keywords": [
+        "salario",
+        "inflacion",
+        "presupuesto"
+      ],
+      "prompt_ia": "A worried person looking at a monthly calendar and counting paper money at a clean wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La ilusión del incremento inicial ocurre cada primero de enero. Cuando el gobierno anuncia un aumento del diez por ciento en el salario mínimo, millones de trabajadores experimentan un alivio inmediato. Si ganabas un millón de pesos, ahora recibes un millón cien mil pesos. Es un salto muy visible en tu cuenta bancaria que te invita a gastar con una mayor libertad. Muchas familias aprovechan esas primeras semanas para asumir nuevos compromisos de crédito o pagar gustos que tenían aplazados. El problema profundo radica en que este reajuste no representa dinero nuevo ni un poder adquisitivo mayor. Simplemente es una compensación tardía por el aumento de precios del año que acaba de terminar. La emoción inicial nubla el hecho de que ese valor fijo deberá soportar toda la inflación del año que apenas comienza.",
+      "keywords": [
+        "banco",
+        "dinero",
+        "compras"
+      ],
+      "prompt_ia": "Close up of a bank mobile application showing money transaction on a smartphone screen",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Incremento salarial inicial",
+        "etiquetas": [
+          "Aumento nominal otorgado"
+        ],
+        "valores": [
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "La diferencia fundamental entre tu sueldo y el costo de vida es la velocidad de ajuste. Tu salario cambia una sola vez cada trescientos sesenta y cinco días. En cambio, los precios de los alimentos en el mercado y las tarifas del transporte cambian de forma continua. La inflación es un proceso dinámico que nunca descansa entre enero y diciembre. Cada mes, el índice de precios al consumidor suma pequeños incrementos que van destruyendo el valor real de tus billetes. Si la inflación mensual es del uno por ciento, al cabo de unos pocos meses esa suma continua habrá devorado todo el aumento que celebraste a principio de año. El comercio ajusta sus precios al ritmo rápido de la oferta y la demanda, pero tu ingreso permanece estático en la misma cifra.",
+      "keywords": [
+        "inflacion",
+        "tiempo",
+        "datos"
+      ],
+      "prompt_ia": "A sand hourglass measuring time standing next to stacked paper currency",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Analicemos el desfase temporal utilizando datos numéricos muy sencillos. Imaginemos que inicias el año con un aumento salarial del diez por ciento en tu ingreso mensual. Durante el primer mes, sientes un impacto positivo en tus finanzas porque la subida de precios apenas comienza a sentirse. Sin embargo, si la inflación acumulada avanza a un ritmo del uno por ciento mensual, para el mes de julio los precios ya habrán subido un seis por ciento. Para el mes de octubre, la inflación acumulada alcanzará más del diez por ciento. En ese punto preciso, la totalidad del aumento en tu sueldo habrá sido absorbida por el costo de la vida. Durante el último trimestre del año, tu capacidad de compra real estará por debajo de donde empezaste.",
+      "keywords": [
+        "calculadora",
+        "salario",
+        "inflacion"
+      ],
+      "prompt_ia": "A hand operating a digital financial calculator on top of financial report charts",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Inflación acumulada en el año",
+        "etiquetas": [
+          "Enero",
+          "Julio",
+          "Octubre"
+        ],
+        "valores": [
+          1,
+          6,
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Este desfase golpea con especial dureza los gastos obligatorios de cada mes. Considera lo que sucede con el precio del arriendo de tu vivienda. Por ley o por contrato, los alquileres suelen subir a principio de año según la inflación total del año anterior. Si la cuota de tu arriendo sube de inmediato un diez por ciento, una porción gigante de tu aumento salarial desaparece en una sola transferencia en enero. Lo mismo ocurre con las matrículas escolares, la salud y los servicios del hogar. Cuando tus gastos fijos absorben el incremento de tu sueldo desde el primer día, los consumos cotidianos como la comida y la gasolina comienzan a asfixiar tu presupuesto familiar mucho antes de llegar a la mitad del año.",
+      "keywords": [
+        "casa",
+        "familia",
+        "presupuesto"
+      ],
+      "prompt_ia": "A family sitting at a dining room table calculating monthly household bills together",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Existe un fenómeno económico clave denominado el efecto de segunda vuelta. Cuando el salario mínimo sube, las empresas deben pagar más por la mano de obra, así como mayores aportes a pensiones y prestaciones sociales. Para proteger sus negocios y mantener sus ganancias, los comerciantes y productores trasladan estos mayores costos directamente al consumidor subiendo los precios de venta. Este ajuste de precios no ocurre de inmediato el primero de enero, sino que se distribuye a lo largo del primer trimestre, con alzas acumuladas del uno por ciento en enero, dos por ciento en febrero y tres por ciento en marzo. Por esta razón, la misma subida del sueldo mínimo genera una aceleración posterior en la inflación acumulada. El intento de mejorar los ingresos termina provocando un aumento de costos que anula el beneficio inicial.",
+      "keywords": [
+        "trabajo",
+        "dinero",
+        "compras"
+      ],
+      "prompt_ia": "Retail store shelves filled with consumer goods and price tags being changed",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Aumento en precios de venta",
+        "etiquetas": [
+          "Enero",
+          "Febrero",
+          "Marzo"
+        ],
+        "valores": [
+          1,
+          2,
+          3
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "La pérdida acumulada se vuelve verdaderamente dramática durante los años de alta inflación. Cuando la subida de precios anual supera el diez por ciento, la capacidad de compra de la plata se degrada a un ritmo sumamente acelerado. Si graficamos el salario en términos de lo que realmente puedes comprar, descubres que un trabajador alcanza su máximo nivel de bienestar únicamente en el mes de enero. Desde febrero en adelante, la persona experimenta una caída constante en la que cada mes compra menos cantidad de bienes con la misma cantidad de billetes. Si sumamos esas pérdidas mensuales durante los doce meses, el resultado muestra que el trabajador operó la mayor parte del año con un saldo real insuficiente para cubrir sus necesidades básicas.",
+      "keywords": [
+        "monedas",
+        "estres",
+        "inflacion"
+      ],
+      "prompt_ia": "Coins stack shrinking in size on a wooden background representing purchasing power loss",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Poder de compra real",
+        "etiquetas": [
+          "Enero",
+          "Mayo",
+          "Diciembre"
+        ],
+        "valores": [
+          100,
+          95,
+          88
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Para proteger tu presupuesto de este desequilibrio continuo, debes transformar la administración de tu plata. El primer paso fundamental consiste en no ajustar tu nivel de vida al nuevo salario durante los tres primeros meses del año. Conserva tus gastos personales al nivel exacto del año anterior y coloca la diferencia en una opción de ahorro que te entregue intereses. De esta forma construyes un colchón de reserva pensado para absorber el encarecimiento inevitable de la segunda mitad del año. Cuando la inflación acumulada comience a apretar tu bolsillo en los meses de septiembre u octubre, podrás utilizar ese fondo sin necesidad de utilizar tarjetas de crédito ni recortar tus alimentos.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "tarjeta"
+      ],
+      "prompt_ia": "A piggy bank placed next to a smartphone showing high interest rate savings growth",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_8",
+      "texto": "El segundo paso estratégico exige revisar tus compromisos de deuda con mucha disciplina. Evita destinar el dinero de tu prima o tus cesantías a cuotas fijas basándote en el entusiasmo de los primeros meses. Si asumes deudas considerando únicamente el sueldo recién incrementado, sufrirás una fuerte presión financiera cuando la inflación acumulada reduzca tu liquidez al final del año. Planificar tus compras entendiendo que tu dinero perderá valor relativo mes a mes te permite tomar decisiones racionales y seguras. Contar con datos reales sobre cómo se comporta la inflación en el tiempo es la herramienta principal para defender la estabilidad de tu hogar y construir un futuro financiero sólido.",
+      "keywords": [
+        "deuda",
+        "meta",
+        "datos"
+      ],
+      "prompt_ia": "A person organizing documents and setting financial goal notes in a notebook",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "El desfase entre el incremento del sueldo y el avance de la inflación acumulada es una realidad que afecta tu plata todos los días. Entender cómo operan los datos te da la ventaja necesaria para administrar tu presupuesto con inteligencia y evitar sorpresas desagradables a final de año. Si quieres seguir aprendiendo a proteger tu dinero con análisis claros y números reales, suscríbete en este momento a Plata con Datos. Activa la campanita para no perderte ningún contenido nuevo y comparte este video con esa persona a quien le servirá cuidar su sueldo.",
+      "keywords": [
+        "dinero",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person smiling confidently while looking at a balanced budget sheet on a tablet screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "salario minimo",
+    "inflacion",
+    "finanzas personales",
+    "presupuesto",
+    "economia latinoamerica",
+    "ahorro",
+    "deudas",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "Con un incremento salarial del diez por ciento y una inflación del uno por ciento mensual, en octubre la inflación acumulada alcanza el diez coma cuarenta y seis por ciento (más del diez por ciento), no el nueve por ciento. Asimismo, una inflación del nueve por ciento no absorbería por completo un aumento del diez por ciento."
+    },
+    {
+      "seccion": "punto_5",
+      "motivo": "Los valores de la gráfica no estaban explicados en el texto y un aumento de precios del ocho por ciento en solo un trimestre es irreal para la economía colombiana. Se explicita el supuesto de un traspaso gradual y realista de costos del uno, dos y tres por ciento acumulado en el primer trimestre."
+    }
+  ],
+  "id": "fin_167",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,116 @@
+{
+  "titulo": "El peligro de tomar decisiones con el chisme del momento",
+  "titulos_alternativos": [
+    "Por qué no debes invertir como tus amigos",
+    "El error mental que destruye tus inversiones"
+  ],
+  "tema": "Sesgo de disponibilidad en evaluaciones financieras de riesgo",
+  "texto_portada": "NO COPIES\nA TUS AMIGOS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "El fracaso de tu amigo distorsiona tu realidad. Juzgar una inversión por una historia cercana te cuesta millones.",
+      "keywords": [
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "A stressed man looking at a smartphone screen while drinking coffee in a modern apartment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Tu cerebro le da un peso excesivo a la última anécdota que escuchaste. Si un familiar perdió plata en la bolsa, crees que el mercado entero es una estafa. La mente humana prioriza las emociones cercanas sobre los datos estadísticos reales.",
+      "keywords": [
+        "datos",
+        "bolsa",
+        "inversion"
+      ],
+      "prompt_ia": "A close up of a person looking thoughtful in front of a laptop showing financial charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Mira las cifras verdaderas. En diez años, un portafolio diversificado rinde un ocho por ciento anual. Dejarse llevar por el miedo de otros suele dejarte en cero.",
+      "keywords": [
+        "calculadora",
+        "interes"
+      ],
+      "prompt_ia": "A clean view of a modern desk with a financial planner calculating numbers on paper",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rendimiento promedio anual",
+        "etiquetas": [
+          "Mercado histórico",
+          "Por miedo"
+        ],
+        "valores": [
+          8,
+          0
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Antes de mover tu dinero, exige evidencia histórica. No tomes decisiones basadas en la mala suerte de tres conocidos. Un solo resultado no define el riesgo real.",
+      "keywords": [
+        "ahorro",
+        "presupuesto"
+      ],
+      "prompt_ia": "Hands holding a notepad planning a monthly budget with a calculator nearby",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Aprende a analizar con cifras y no con rumores. Suscríbete a Plata con Datos para cuidar tu bolsillo con cabeza fría.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A smiling person relaxing comfortably on a sofa holding a cup of tea",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "sesgo de disponibilidad",
+    "psicología del dinero",
+    "inversiones",
+    "educación financiera",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_164",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

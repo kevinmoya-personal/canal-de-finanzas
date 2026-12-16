@@ -1,0 +1,121 @@
+{
+  "titulo": "El seguro del banco te saca millones sin avisar",
+  "titulos_alternativos": [
+    "Cómo pagar menos en el seguro de tu crédito",
+    "El costo oculto del seguro de vida deudores"
+  ],
+  "tema": "Seguro de vida deudores y endoso de póliza externa",
+  "texto_portada": "SEGURO COSTOSO\nAHORRA MÁS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Pagas el doble por el seguro de tu crédito por ignorar esta opción. Al pedir una hipoteca, aceptas la póliza de vida del banco sin cuestionarla. Ese descuido te cuesta millones.",
+      "keywords": [
+        "deuda",
+        "banco"
+      ],
+      "prompt_ia": "A stressed person looking at a bank loan agreement document on a wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La ley te permite presentar tu propia póliza de vida en cualquier momento. El banco te cobra una tarifa inflada por comodidad. Una aseguradora independiente te ofrece la misma protección por un precio mucho menor.",
+      "keywords": [
+        "dinero",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person reviewing insurance policy papers at a neat desk next to a pen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Mira los números reales. En una deuda de cien millones de pesos, el seguro bancario te cuesta unos cincuenta mil pesos al mes. Con un endoso privado pagas cerca de veinte mil pesos mensuales.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A digital calculator sitting on top of financial documents showing budget calculations",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo mensual del seguro",
+        "etiquetas": [
+          "Banco",
+          "Aseguradora"
+        ],
+        "valores": [
+          50000,
+          20000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Treinta mil pesos de ahorro mensual parecen poco. Pero a quince años suman más de cinco millones de pesos tirados a la basura. Es plata que regalaste al banco sin necesidad alguna.",
+      "keywords": [
+        "ahorro",
+        "tiempo"
+      ],
+      "prompt_ia": "A glass jar slowly filling up with coins representing long term savings growth",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Compara opciones antes de aceptar la póliza automática del banco. Suscríbete a Plata con Datos para defender tu presupuesto.",
+      "keywords": [
+        "datos",
+        "salario"
+      ],
+      "prompt_ia": "A person looking confidently at a financial budget report on a tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "seguro de vida deudores",
+    "credito hipotecario",
+    "ahorro de dinero",
+    "plata con datos",
+    "endoso de seguro",
+    "bancos colombia"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "Afirmar que se paga el doble en el crédito total por el seguro es una exageración falsa. Lo que se paga al doble es el costo de la póliza de vida del banco en comparación con un endoso privado."
+    }
+  ],
+  "id": "fin_165",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
