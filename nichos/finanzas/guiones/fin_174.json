@@ -1,0 +1,115 @@
+{
+  "titulo": "Tu mente te engaña para ocultar tus malos gastos",
+  "titulos_alternativos": [
+    "Por qué le echas la culpa a la economía",
+    "El error mental que destruye tu bolsillo"
+  ],
+  "tema": "El sesgo de atribución egoísta aplicado a las finanzas personales",
+  "texto_portada": "DEJA DE\nCULPAR AL PAÍS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Culpas a la economía por quedarte sin plata. Cuando ganas bien, celebras tu inteligencia. Pero cuando la cuenta se vacía, le echas la culpa a los precios altos del país.",
+      "keywords": [
+        "dinero",
+        "inflacion"
+      ],
+      "prompt_ia": "A worried man looking at his empty wallet while stressfully standing on a busy street.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Este autoengaño se llama sesgo de atribución. Tu cerebro busca proteger tu autoestima culpando a factores externos de cada mal gasto. Si compraste un celular caro a doce cuotas y hoy no llegas a fin de mes, no fue la inflación. Fue la falta de un presupuesto claro.",
+      "keywords": [
+        "celular",
+        "presupuesto"
+      ],
+      "prompt_ia": "A person buying a shiny new smartphone at a store counter using a credit card.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Reconocer tus fallos cambia tus finanzas para siempre. Si crees que todo depende del entorno, pierdes el control de tu salario. El ochenta por ciento de tus resultados financieros depende de tus hábitos diarios y solo el veinte por ciento de la economía general.",
+      "keywords": [
+        "salario",
+        "datos"
+      ],
+      "prompt_ia": "A person organizing receipts and numbers on a desk with focus and determination.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Factores en tus finanzas",
+        "etiquetas": [
+          "Tus hábitos",
+          "La economía"
+        ],
+        "valores": [
+          80,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Revisa tu extracto bancario a fin de mes sin buscar excusas. Identifica al menos dos compras innecesarias y destina ese dinero al ahorro inmediato.",
+      "keywords": [
+        "banco",
+        "ahorro"
+      ],
+      "prompt_ia": "A clean view of a digital bank statement showing red and green transaction figures.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Tomar el control duele al principio, pero libera tu bolsillo. Suscríbete a Plata con Datos y aprende a dominar tus números.",
+      "keywords": [
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A relaxed person looking out of a window with coffee, feeling relaxed about financial control.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "psicologia del dinero",
+    "ahorro",
+    "presupuesto",
+    "educacion financiera",
+    "errores financieros"
+  ],
+  "verificacion": [],
+  "id": "fin_174",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

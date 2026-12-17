@@ -1,0 +1,122 @@
+{
+  "titulo": "El peligro de pagar la cuota inicial con un crédito de consumo",
+  "titulos_alternativos": [
+    "No uses un préstamo libre inversión para la cuota inicial",
+    "Por qué jamás debes financiar la cuota inicial de tu casa"
+  ],
+  "tema": "Financiamiento de cuota inicial con crédito de consumo",
+  "texto_portada": "ERROR AL COMPRAR CASA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu crédito personal para la cuota inicial te arruinará. Aceptas esa deuda para comprar tu casa rápido. Sin embargo, juntar dos créditos bancarios destruye tus finanzas.",
+      "keywords": [
+        "casa",
+        "deuda"
+      ],
+      "prompt_ia": "A stressed person holding house keys while looking at double bank debt invoices on a desk.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Un crédito de consumo cobra una tasa de interés muy alta. Mientras una hipoteca maneja cerca del catorce por ciento anual, un préstamo libre inversión supera el veinticinco por ciento. Pagarás el doble por la misma plata.",
+      "keywords": [
+        "banco",
+        "interes"
+      ],
+      "prompt_ia": "A close up of official banking papers highlighting interest rate percentage figures.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Tasa de interés anual",
+        "etiquetas": [
+          "Hipotecario",
+          "Consumo"
+        ],
+        "valores": [
+          14,
+          25
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Tu presupuesto mensual no aguantará dos cuotas simultáneas. Destinarás más del cincuenta por ciento de tu sueldo solo al pago de deudas. Ante cualquier emergencia terminarás en mora con el banco.",
+      "keywords": [
+        "presupuesto",
+        "salario",
+        "estres"
+      ],
+      "prompt_ia": "A person sitting stressed in front of a computer trying to balance monthly expenses.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ingresos destinados a deuda",
+        "etiquetas": [
+          "Porcentaje del sueldo"
+        ],
+        "valores": [
+          50
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "La solución real requiere tiempo y disciplina de ahorro. Retrasar la compra un par de años te ahorra millones en intereses y te asegura tranquilidad.",
+      "keywords": [
+        "ahorro",
+        "tiempo",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A modern new residential building exterior on a bright clear day.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Planifica tu cuota inicial antes de firmar cualquier contrato. Suscríbete a Plata con Datos para tomar decisiones financieras inteligentes.",
+      "keywords": [
+        "datos",
+        "meta"
+      ],
+      "prompt_ia": "A clean smartphone displaying clean growing financial charts and data analytics.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "cuota inicial",
+    "credito hipotecario",
+    "credito de consumo",
+    "comprar casa",
+    "ahorro",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_172",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

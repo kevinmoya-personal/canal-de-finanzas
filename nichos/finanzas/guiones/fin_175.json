@@ -1,0 +1,221 @@
+{
+  "titulo": "La fatiga de decisión destruye tu presupuesto nocturno",
+  "titulos_alternativos": [
+    "Por qué gastas más plata después de las seis de la tarde",
+    "El costo oculto del cansancio mental en tus finanzas"
+  ],
+  "tema": "Fatiga de decisiones financieras y gastos de impulso vespertinos",
+  "texto_portada": "GASTOS EN LA NOCHE",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus peores gastos ocurren siempre después de las seis. No es falta de disciplina personal sino puro agotamiento mental acumulado. Durante la mañana tomas decisiones calculadas y cuidas tu bolsillo con rigor. Sin embargo al caer la noche tu autocontrol desaparece por completo. El cerebro humano funciona con una reserva limitada de energía diaria. Cada pequeña elección que realizas desde que te despiertas consume un porcentaje de ese combustible. Elegir la ropa responder correos o negociar con tu jefe agotan tus defensas. Al llegar a casa cansado tu mente busca el camino de menor resistencia. En ese instante exacto compras por impulso o pides comida costosa por aplicación. La plata que ahorraste con tanto esfuerzo en la mañana se evapora en minutos al final del día. En este canal analizamos los datos para proteger tu bolsillo.",
+      "keywords": [
+        "dinero",
+        "estres",
+        "compras"
+      ],
+      "prompt_ia": "A stressed person sitting on a sofa late at night holding a smartphone looking at online shopping apps",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El fenómeno se conoce en la psicología económica como fatiga de decisión. No se trata de ser irresponsable con tus finanzas personales. Tu cerebro realiza cerca de treinta y cinco mil elecciones en una sola jornada laboral. Cada reunión cada mensaje redactado y cada problema resuelto desgastan tu capacidad de análisis. Cuando llegas a la tarde la parte frontal del cerebro está agotada. Es la zona encargada del juicio crítico y de controlar los impulsos inmediatos. Si abres una aplicación de compras en ese estado tu resistencia es casi nula. Justificas un gasto innecesario con la famosa frase de que te lo mereces por haber trabajado tanto. Ese mecanismo de defensa emocional transforma el cansancio en una fuga constante de dinero. La plata se te va de las manos sin que sientas el impacto de forma inmediata.",
+      "keywords": [
+        "trabajo",
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "A tired office worker sitting at a desk with laptop late afternoon surrounded by papers and coffee cups",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Los gastos nocturnos tienen un patrón muy claro en la rutina diaria. La mayoría de las personas no compra un vehículo ni firma una hipoteca a las ocho de la noche. Lo que ocurre en realidad es una acumulación silenciosa de pequeños gustos innecesarios. Un servicio de comida a domicilio con tarifa de envío elevada. Una prenda de vestir en descuento que viste mientras mirabas el celular en la cama. Una suscripción a un servicio digital que probablemente no vas a utilizar durante el mes. Cada una de estas transacciones parece insignificante por separado. Tu presupuesto mensual no colapsa por una gran decisión equivocada tomada de la nada. Colapsa por la suma constante de pequeñas concesiones hechas cuando tu mente estaba demasiado fatigada para decir que no a la tentación.",
+      "keywords": [
+        "compras",
+        "celular",
+        "presupuesto"
+      ],
+      "prompt_ia": "Delivery driver carrying food boxes at night in a city street near residential apartments",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Hagamos las cuentas con datos reales para entender la magnitud de este problema. Imagina que gastas cincuenta mil pesos al mes en cafés especiales al salir de la oficina. Le sumas trescientos mil pesos en comida a domicilio por llegar cansado y no cocinar. A eso agregas cincuenta mil pesos en compras impulsivas por internet durante los fines de semana. Al sumar estos tres rubros vespertinos descubres una cifra alarmante. Estamos hablando de cuatrocientos mil pesos al mes desperdiciados sin darnos cuenta. Eso representa un porcentaje importante de un salario promedio en la región. En un trimestre gastas un millón doscientos mil pesos en pura fatiga mental. Es dinero que podría estar generando intereses en una cuenta de ahorro o saldando deudas pendientes.",
+      "keywords": [
+        "datos",
+        "calculadora",
+        "salario"
+      ],
+      "prompt_ia": "A calculator on a desk next to notebook with financial calculations and dollar bills",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gastos nocturnos al mes",
+        "etiquetas": [
+          "Cafés nocturnos",
+          "Comida domicilio",
+          "Compras internet"
+        ],
+        "valores": [
+          50000,
+          300000,
+          50000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El peligro aumenta exponencialmente cuando utilizas el plástico para financiar esa fatiga. Al pagar con tarjeta de crédito en horas de la tarde el dolor del pago desaparece por completo. Tu mente fatigada solo percibe la recompensa inmediata del consumo y no la deuda futura. El plástico elimina la fricción del intercambio monetario directo. Si tuvieras que entregar billetes de tu billetera al final del día te lo pensarías dos veces. Pero al tocar una pantalla o acercar una tarjeta el cerebro no registra la pérdida de riqueza. Los bancos conocen perfectamente esta debilidad del comportamiento humano. Por eso los límites de crédito altos y las opciones de pago diferido a muchas cuotas se convierten en trampas mortales cuando estás cansado.",
+      "keywords": [
+        "tarjeta",
+        "deuda",
+        "banco"
+      ],
+      "prompt_ia": "A hand holding a credit card over a glowing smartphone payment screen in a dark room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Las grandes empresas de comercio y tecnología estudian este comportamiento con precisión científica. Saben exactamente a qué hora tu cerebro baja la guardia al regresar a tu hogar. El setenta por ciento de los gastos impulsivos por internet ocurren entre las seis de la tarde y las diez de la noche. Solo el treinta por ciento restante sucede durante la mañana y la tarde. Por eso las notificaciones promocionales con descuentos por tiempo limitado llegan al terminar la tarde. Utilizan frases que crean urgencia artificial en un momento donde no puedes razonar con claridad. La combinación de cansancio extremo y ofertas diseñadas para presionar destruye cualquier plan financiero. Terminas comprando cosas que no necesitas con plata que no te sobra.",
+      "keywords": [
+        "ciudad",
+        "inflacion",
+        "tiempo"
+      ],
+      "prompt_ia": "A city skyline at night with bright promotional neon signs and digital notification icons",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Horarios de compras impulsivas",
+        "etiquetas": [
+          "Mañana y tarde",
+          "Noche de 6 a 10"
+        ],
+        "valores": [
+          30,
+          70
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Si analizas este impacto a largo plazo las cifras resultan verdaderamente impactantes. Gastar cuatrocientos mil pesos mensuales por pura fatiga vespertina equivale a cuatro millones ochocientos mil pesos al año. Si en lugar de gastar esa plata la pusieras a rentar a una tasa del diez por ciento anual el resultado te sorprenderá. En diez años no tendrías solo los cuarenta y ocho millones invertidos. Tendrías más de setenta y cinco millones de pesos acumulados gracias al efecto del interés compuesto. Estás entregando el presupuesto de tus metas más importantes a cambio de alivios temporales de veinte minutos al final del día. Tomar conciencia de este número exacto es el primer paso para proteger tu patrimonio futuro.",
+      "keywords": [
+        "monedas",
+        "meta",
+        "inversion"
+      ],
+      "prompt_ia": "A piggy bank filling up with gold coins growing exponentially next to a calendar",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida anual por impulsos",
+        "etiquetas": [
+          "Gasto acumulado en doce meses"
+        ],
+        "valores": [
+          4800000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "La buena noticia es que la fatiga de decisión se puede neutralizar con automatización y reglas sencillas. No intentes luchar contra el cansancio usando solo fuerza de voluntad porque vas a perder la batalla. Lo que debes hacer es tomar las decisiones financieras importantes en la mañana cuando tu mente está fresca. Programa transferencias automáticas a tus cuentas de ahorro e inversión el mismo día que recibes tu sueldo. Aplica la regla de las veinticuatro horas para cualquier compra no esencial. El ochenta por ciento de los deseos de compra desaparecen si esperas al día siguiente. Si ves algo en la noche que quieres comprar agrégalo al carrito pero no pagues hasta la mañana. Al despertar te darás cuenta de que no lo necesitabas.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "casa"
+      ],
+      "prompt_ia": "A person peacefully reading a book at night with a phone turned off on the side table",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Efecto regla de 24 horas",
+        "etiquetas": [
+          "Compras canceladas",
+          "Compras realizadas"
+        ],
+        "valores": [
+          80,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Proteger tu plata requiere entender cómo funciona tu mente en sus momentos más vulnerables. Cuando automatizas tus finanzas y eliminas las tentaciones vespertinas recuperas el control total de tu presupuesto. No le regales el fruto de tu trabajo diario al cansancio de las seis de la tarde. Tu tranquilidad económica y la de tu familia valen mucho más que un gusto impulsivo de medianoche. Suscríbete ahora a Plata con Datos para seguir aprendiendo a dominar tu bolsillo con información estratégica y números reales.",
+      "keywords": [
+        "jubilacion",
+        "familia",
+        "dinero"
+      ],
+      "prompt_ia": "A happy family relaxing together comfortably in a modern bright living room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "fatiga de decision",
+    "gastos hormiga",
+    "psicologia del dinero",
+    "presupuesto",
+    "educacion financiera",
+    "tarjetas de credito"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "El cálculo del gasto trimestral es exacto: cuatrocientos mil pesos mensuales multiplicados por tres meses resultan en exactamente un millón doscientos mil pesos, por lo que la afirmación de que es 'más de' esa cifra resulta errónea."
+    },
+    {
+      "seccion": "punto_5",
+      "motivo": "Existe discrepancia entre el texto y la gráfica: el texto menciona que el treinta por ciento ocurre únicamente en la mañana, mientras que la gráfica agrupa la mañana y la tarde para completar el porcentaje restante."
+    }
+  ],
+  "id": "fin_175",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

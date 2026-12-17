@@ -1,0 +1,119 @@
+{
+  "titulo": "El costo oculto de pagar la suscripción anual",
+  "titulos_alternativos": [
+    "Por qué el descuento anual te hace perder plata",
+    "La trampa de las suscripciones anuales explicada"
+  ],
+  "tema": "El costo implícito de contratar suscripciones anuales con descuento frente al pago mensual basado en el uso real del servicio.",
+  "texto_portada": "TRAMPA ANUAL\nPERDIENDO PLATA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Pagar la membresía anual puede salirte muy caro. Crees que ahorras al pagar doce meses por adelantado. Sin embargo, si dejas de usar el servicio al tercer mes, regalaste tu plata.",
+      "keywords": [
+        "compras",
+        "dinero"
+      ],
+      "prompt_ia": "A worried person looking at a credit card statement with subscriptions listed",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Tu mente asume que usarás ese servicio todo el año. Al pagar cien mil pesos anuales por un descuento, buscas ahorrar dos meses. Si solo lo usas cuatro meses, pagando mes a mes hubieras gastado solo cuarenta mil pesos.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A person calculating finances on a desk with notebooks and a calculator",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto real según uso",
+        "etiquetas": [
+          "Pago mensual cuatro meses",
+          "Pago anual completo"
+        ],
+        "valores": [
+          40000,
+          100000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Entregar todo ese capital por adelantado reduce tu liquidez. Tu dinero guardado en la cuenta te da tranquilidad para afrontar imprevistos. Además, casi ninguna suscripción te devuelve la plata si decides cancelar antes.",
+      "keywords": [
+        "banco",
+        "tranquilidad"
+      ],
+      "prompt_ia": "Piggy bank on a clean wooden table representing liquid savings",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Prueba el servicio pagando mes a mes la primera vez. Si mantienes el uso constante durante noventa días, cambia al plan anual con un descuento verificado. Evaluar antes protege tu saldo.",
+      "keywords": [
+        "tiempo",
+        "tarjeta"
+      ],
+      "prompt_ia": "Calendar with ninety days marked and a smartphone showing app usage",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Días de uso constante",
+        "etiquetas": [
+          "Prueba previa al pago anual"
+        ],
+        "valores": [
+          90
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa tus suscripciones activas hoy mismo y frena los cobros automáticos que no usas. Suscríbete a Plata con Datos para tomar el control de tu bolsillo.",
+      "keywords": [
+        "datos",
+        "ahorro"
+      ],
+      "prompt_ia": "Smartphone screen showing active digital subscriptions management",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "suscripciones",
+    "ahorro de dinero",
+    "presupuesto",
+    "gastos hormiga",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_173",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
