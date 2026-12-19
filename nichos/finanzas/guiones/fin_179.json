@@ -1,0 +1,219 @@
+{
+  "titulo": "El costo oculto de pagar impuestos a cuotas",
+  "titulos_alternativos": [
+    "La trampa de diferir tus servicios públicos",
+    "Cuánto dinero pierdes al pagar impuestos con tarjeta"
+  ],
+  "tema": "Finanzas personales y cálculo del interés implícito en pagos corrientes diferidos",
+  "texto_portada": "IMPUESTOS\nA CUOTAS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "¿Difieres el pago de tus impuestos a doce cuotas? Crees que alivias tu bolsillo repartiendo ese golpe financiero. Sin embargo, estás pagando un sobrecosto silencioso que destruye tus finanzas. Cuando pagas el impuesto predial o los servicios de tu casa a plazos, le regalas al banco una suma enorme en intereses. Lo que parecía un alivio mensual se convierte en un impuesto extra sobre el impuesto original. Muchos latinoamericanos caen en esta trampa sin hacer la matemática básica. Hoy vamos a calcular exactamente cuánto dinero pierdes por diferir tus deudas fijas.",
+      "keywords": [
+        "tarjeta",
+        "deuda",
+        "dinero"
+      ],
+      "prompt_ia": "A frustrated person sitting at a desk looking at a credit card statement and utility bills, holding a pen, modern apartment interior",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El cerebro humano busca evitar el dolor financiero inmediato. Ver una factura de dos millones de pesos causa angustia. En cambio, ver doce cuotas de doscientos mil pesos se siente manejable. Los bancos conocen muy bien esta debilidad. Por eso facilitan que pagues la luz, el agua o la renta a plazos desde la aplicación móvil. El problema es que los servicios básicos y los impuestos son gastos corrientes, no inversiones. Al financiar un gasto que vas a volver a tener el próximo mes o el próximo año, acumulas deuda sobre deuda. Si difieres los servicios de hoy, el mes que viene tendrás los servicios nuevos más la cuota anterior. Es un remolino financiero del que cuesta mucho salir.",
+      "keywords": [
+        "banco",
+        "estres",
+        "presupuesto"
+      ],
+      "prompt_ia": "Close up of hands holding a smartphone displaying a banking app with installment options, soft indoor lighting",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El interés no es el único cobro que se esconde detrás de esta operación. Muchas plataformas estatales o portales de pago de servicios cobran una comisión por procesamiento cuando usas tarjeta de crédito. Esta tarifa suele rondar el dos por ciento del valor total. Si tu factura era de un millón de pesos, la pasarela le suma inmediatamente veinte mil pesos solo por dejarte usar el plástico. Sobre esa cifra inflada es que la franquicia y tu banco empiezan a calcular los intereses de cada mes. Estás pagando intereses sobre una comisión que te cobraron por pagar tus propios impuestos. Este pequeño detalle desorganiza la liquidez de cualquier hogar que busque optimizar su presupuesto.",
+      "keywords": [
+        "calculadora",
+        "datos",
+        "tarjeta"
+      ],
+      "prompt_ia": "A calculator next to an invoice paper with a pen pointing to fee percentages, clean office background",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Hagamos los números exactos para entender la dimensión del problema. Imagina un impuesto predial de dos millones de pesos. Si decides diferirlo a doce cuotas con una tasa de interés efectiva anual del veintiocho por ciento, el resultado te va a sorprender. Cada mes pagarás una cuota de cerca de ciento noventa mil pesos. Al cabo del año habrás entregado al banco más de dos millones doscientos ochenta mil pesos. Es decir, pagaste doscientos ochenta mil pesos adicionales únicamente por diferir el dinero. Ese monto representa un catorce por ciento de recargo directo sobre la tarifa inicial del gobierno. Es plata que salió de tu bolsillo sin generar ningún beneficio real para tu vida.",
+      "keywords": [
+        "monedas",
+        "interes",
+        "deuda"
+      ],
+      "prompt_ia": "Stacks of coins growing next to an official tax document, cinematic lighting, corporate setting",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo real del impuesto diferido",
+        "etiquetas": [
+          "Pago de contado",
+          "Pago a doce cuotas"
+        ],
+        "valores": [
+          2000000,
+          2280000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Pagar la factura de energía o gas a cuotas es un síntoma de alarma grave. Los servicios públicos se consumen en el presente y su valor se agota de inmediato. Si difieres el recibo de la luz de cien mil pesos a seis meses, terminarás pagando esa electricidad mucho después de haber encendido las bombillas. A una tasa media de mercado, pagarás cerca de diez mil pesos extra por esa factura corta. Multiplica ese error por los seis recibos del año. Estás convirtiendo un gasto fijo mensual en un crédito de consumo de largo plazo. Cuando sumas los intereses de la luz, el agua y el gas, pierdes varios días de tu salario pagando costos financieros innecesarios.",
+      "keywords": [
+        "casa",
+        "salario",
+        "tiempo"
+      ],
+      "prompt_ia": "A cozy home living room with lights on and a paper utility bill lying on a wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Algunos justifican el uso de la tarjeta argumentando que acumulan millas o puntos. Esa es una de las ilusiones más costosas de las finanzas personales. La mayoría de programas de recompensas te devuelven el uno por ciento del valor de tu compra en puntos. Si pagas un impuesto de un millón de pesos, recibes diez mil pesos de beneficio teórico en la plataforma del banco. Sin embargo, si difieres esa transacción a doce meses, el interés acumulado superará fácilmente los ciento cincuenta mil pesos. Cambiar ciento cincuenta mil pesos de interés por diez mil pesos en puntos es un pésimo negocio. Las tarjetas de crédito son herramientas útiles solo si liquidas la totalidad del saldo a una sola cuota antes de la fecha límite.",
+      "keywords": [
+        "compras",
+        "banco",
+        "inversion"
+      ],
+      "prompt_ia": "A plastic reward card lying next to a large pile of losing interest balance receipts",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Puntos versus intereses pagados",
+        "etiquetas": [
+          "Valor de los puntos",
+          "Intereses pagados"
+        ],
+        "valores": [
+          10000,
+          150000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Vamos a comparar el impacto según el número de cuotas que elijas al momento de hacer la transacción. Pagar tus impuestos a una sola cuota no genera intereses y te permite ganar un mes de liquidez en tu presupuesto. Si difieres el mismo monto a tres cuotas, la penalización financiera ronda el cuatro por ciento total. Si subes a seis cuotas, el recargo se eleva al ocho por ciento. Pero si extiendes el plazo a doce meses, el castigo supera el quince por ciento de interés neto sobre tu dinero. Cada cuota adicional que agregas es un porcentaje de tu salario que se transfiere directamente a las ganancias netas de la entidad financiera.",
+      "keywords": [
+        "datos",
+        "interes",
+        "tarjeta"
+      ],
+      "prompt_ia": "A financial chart showing ascending step bars indicating increasing interest penalties",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Sobrecostos por número de cuotas",
+        "etiquetas": [
+          "Una cuota",
+          "Tres cuotas",
+          "Seis cuotas",
+          "Doce cuotas"
+        ],
+        "valores": [
+          0,
+          4,
+          8,
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "La solución no es dejar de pagar los impuestos sino cambiar la estrategia de financiamiento personal. El impuesto predial y el seguro del vehículo se pagan en fechas predecibles cada doce meses. Si divides el monto total de tu impuesto entre doce y lo ahorras cada mes en una cuenta que te genere un rendimiento pequeño, inviertes la ecuación. En lugar de pagarle intereses al banco por diferir, recibes rendimientos por tu dinero guardado mientras llega la fecha de pago. Si tu impuesto es de un millón doscientos mil pesos, solo debes provisionar cien mil pesos al mes. Cuando llega la factura, la liquidas de contado a una sola cuota y no le regalas un solo peso en intereses a nadie.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A piggy bank next to a organized calendar with savings dates marked in green",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Provisión mensual recomendada",
+        "etiquetas": [
+          "Ahorro mensual por cada millón"
+        ],
+        "valores": [
+          100000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Pagar servicios públicos e impuestos a cuotas es una fuga silenciosa que empobrece a miles de personas cada año. Los datos demuestran que el sobrecosto puede superar el quince por ciento del valor original de tus facturas. Antes de pasar tu tarjeta por el datáfono o seleccionar las doce cuotas en el portal de pagos, haz la matemática básica. Mantener el control de tu dinero empieza por eliminar los intereses innecesarios de tu presupuesto mensual. Si quieres aprender a tomar decisiones financieras fundamentadas en cifras reales y sin rodeos, suscríbete a Plata con Datos. Comparte este guion con alguien que siga pagando sus recibos a cuotas para ayudarle a cuidar su liquidez.",
+      "keywords": [
+        "dinero",
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A person holding a notepad smiling confidently with financial stability, bright clean office background",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "impuestos",
+    "tarjeta de credito",
+    "finanzas personales",
+    "intereses",
+    "educacion financiera",
+    "ahorro",
+    "presupuesto",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "Los cálculos del texto no corresponden a una tasa del veintiocho por ciento efectiva anual (EA). Con una tasa del veintiocho por ciento EA, la tasa mensual es de aproximadamente dos coma cero ocho por ciento, lo que da una cuota mensual de cerca de ciento noventa mil pesos, un total pagado de dos millones doscientos ochenta mil pesos y un sobrecosto del catorce por ciento (doscientos ochenta mil pesos), no del quince por ciento ni trescientos quince mil pesos."
+    }
+  ],
+  "id": "fin_179",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

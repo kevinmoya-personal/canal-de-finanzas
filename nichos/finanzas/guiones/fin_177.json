@@ -1,0 +1,120 @@
+{
+  "titulo": "El costo oculto de firmar por prestación de servicios",
+  "titulos_alternativos": [
+    "¿Cuánto pierde tu sueldo por prestación de servicios?",
+    "La verdad sobre el contrato por prestación de servicios"
+  ],
+  "tema": "Diferencia de prestaciones entre contrato laboral y prestación de servicios",
+  "texto_portada": "TU SUELDO REAL",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu contrato por prestación de servicios te cuesta una fortuna. Crees que ganas lo mismo porque el cobro nominal se ve alto. Sin embargo, careces de cesantías, prima y vacaciones pagadas.",
+      "keywords": [
+        "trabajo",
+        "dinero"
+      ],
+      "prompt_ia": "A young worker looking at two different employment contracts on a wooden desk, thoughtful expression",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "En un contrato laboral, tus prestaciones sociales representan casi un treinta por ciento adicional a tu sueldo básico. Si ganas dos millones de pesos, la empresa invierte casi seiscientos mil pesos más en tus beneficios.",
+      "keywords": [
+        "salario",
+        "presupuesto"
+      ],
+      "prompt_ia": "A piggy bank filling up with bonus coins alongside a salary breakdown chart",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo total para el empleador",
+        "etiquetas": [
+          "Sueldo base",
+          "Con prestaciones"
+        ],
+        "valores": [
+          2000000,
+          2600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Por prestación de servicios, tú pagas tu propia salud y pensión completas. De tu dinero salen las aportaciones mensuales sin ayuda patronal. Al sumar ese gasto y la falta de primas, el sueldo aparente se reduce dramáticamente.",
+      "keywords": [
+        "deuda",
+        "estres"
+      ],
+      "prompt_ia": "A person calculating monthly health and pension bill expenses at home desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para igualar el ingreso real de un empleo formal, debes cobrar al menos un treinta y cinco por ciento más por honorarios. Si no haces esa cuenta antes de firmar, terminarás trabajando más horas por menos plata.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "Financial balance scale comparing freelancer invoice with employee salary",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Recargo mínimo en honorarios",
+        "etiquetas": [
+          "Porcentaje para compensar"
+        ],
+        "valores": [
+          35
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Calcula tus ingresos reales antes de aceptar cualquier contrato. Suscríbete a Plata con Datos para defender tu bolsillo.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "Happy worker relaxing at home with stable personal finances on modern tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "prestación de servicios",
+    "contrato laboral",
+    "finanzas personales",
+    "salario",
+    "prestaciones sociales",
+    "cesantías",
+    "seguridad social"
+  ],
+  "verificacion": [],
+  "id": "fin_177",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

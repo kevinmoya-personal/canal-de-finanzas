@@ -1,0 +1,118 @@
+{
+  "titulo": "El costo de ignorar los arreglos pequeños de casa",
+  "titulos_alternativos": [
+    "Por qué diferir mantenimientos destruye tu dinero",
+    "El peligro de posponer las reparaciones en el hogar"
+  ],
+  "tema": "Costo de oportunidad de diferir mantenimientos preventivos",
+  "texto_portada": "ARREGLOS QUE TE QUEBRAN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Una gotera pequeña destruye tus ahorros rápidamente. Guardar esos pesos hoy te costará millones mañana cuando el problema explote.",
+      "keywords": [
+        "casa",
+        "estres"
+      ],
+      "prompt_ia": "A close up of a small ceiling water leak dripping onto a hardwood floor",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Imagina un sello de grifo o una filtración menor. Arreglarlo a tiempo cuesta apenas cincuenta mil pesos. Si dejas pasar un año, el daño en la pared te costará un millón de pesos.",
+      "keywords": [
+        "calculadora",
+        "dinero"
+      ],
+      "prompt_ia": "A person calculating home repair bills on a wooden desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Preventivo vs Reparación",
+        "etiquetas": [
+          "Mantenimiento",
+          "Reparación"
+        ],
+        "valores": [
+          50000,
+          1000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Pasa lo mismo con los electrodomésticos y el techo. Un mantenimiento preventivo regular requiere poco tiempo y presupuesto. Pero reemplazar un equipo dañado liquida tu fondo de emergencia por completo.",
+      "keywords": [
+        "tiempo",
+        "presupuesto"
+      ],
+      "prompt_ia": "A technician inspecting home appliances carefully",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Ese dinero extra gastado en emergencias es plata que podrías estar invirtiendo. Cada peso gastado en reparar descuidos frena tus metas financieras del año y multiplica tu gasto por veinte.",
+      "keywords": [
+        "inversion",
+        "meta"
+      ],
+      "prompt_ia": "A hand putting coins into a growing plant represent investment growth",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Costo de postergar",
+        "etiquetas": [
+          "Aumento de costo"
+        ],
+        "valores": [
+          20
+        ],
+        "prefijo": "",
+        "sufijo": "x"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa tu hogar hoy y programa esos arreglos pequeños. Cuida tu bolsillo y suscríbete a Plata con Datos para proteger tus finanzas.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A modern neat house interior symbolizing peace and financial security",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "mantenimiento del hogar",
+    "presupuesto",
+    "costo de oportunidad"
+  ],
+  "verificacion": [],
+  "id": "fin_178",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

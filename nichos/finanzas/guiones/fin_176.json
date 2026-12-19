@@ -1,0 +1,124 @@
+{
+  "titulo": "El peligro oculto de aumentar el cupo de tu tarjeta",
+  "titulos_alternativos": [
+    "Por qué no debes aceptar más cupo en tu tarjeta",
+    "El costo secreto de los aumentos de cupo bancarios"
+  ],
+  "tema": "Aumento automático de cupo en tarjetas de crédito y capacidad de pago",
+  "texto_portada": "MÁS CUPO\nMÁS DEUDA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Subir el cupo de tu tarjeta destruye tu bolsillo. El banco te manda un mensaje anunciando varios millones extra sin pedirte ingresos comprobables. Sientes que te regalaron plata, pero realmente te abrieron una puerta directa a la deuda.",
+      "keywords": [
+        "tarjeta",
+        "celular",
+        "banco"
+      ],
+      "prompt_ia": "A smartphone displaying a notification from a banking application showing credit limit approval",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Más cupo nunca significa más salario en tu cuenta. Tu cerebro percibe ese límite alto como dinero propio y terminas haciendo compras fuera de tu presupuesto mensual sin notar el impacto inmediato.",
+      "keywords": [
+        "presupuesto",
+        "compras",
+        "dinero"
+      ],
+      "prompt_ia": "A person holding a credit card inside a retail store hesitating to buy expensive goods",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Con un cupo usado de cinco millones a doce meses y una tasa del dos coma cinco por ciento mensual, pagas ochocientos cincuenta mil pesos en intereses. Si usas diez millones, esos intereses escalan a un millón setecientos mil pesos. Tu liquidez mensual desaparece por completo.",
+      "keywords": [
+        "interes",
+        "deuda",
+        "calculadora"
+      ],
+      "prompt_ia": "Close up of hands using a scientific financial calculator near bank statements",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Intereses anuales al diferir compras",
+        "etiquetas": [
+          "Cinco millones",
+          "Diez millones"
+        ],
+        "valores": [
+          850000,
+          1700000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Los bancos evalúan todo tu cupo aprobado antes de prestarte para una casa. Tener un cupo inflado que no usas reduce tu margen de crédito y frena tus metas financieras importantes.",
+      "keywords": [
+        "casa",
+        "meta",
+        "salario"
+      ],
+      "prompt_ia": "A young couple looking at modern apartment architectural designs with blueprints on a desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Llama al banco y rechaza los aumentos automáticos que no necesitas. Suscríbete a Plata con Datos para tomar el control de tu bolsillo con decisiones inteligentes.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A satisfied person closing a laptop screen with a relaxed expression",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "tarjeta de credito",
+    "deudas",
+    "finanzas personales",
+    "educacion financiera",
+    "cupo de credito",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "El texto original no especifica la tasa de interés ni el plazo de diferimiento, haciendo que las cifras no sean verificables. Aplicando un supuesto realista para Colombia del dos coma cinco por ciento mensual a doce meses, sobre un uso de cinco millones de pesos se pagan ochocientos cincuenta mil pesos en intereses, y sobre diez millones de pesos se pagan un millón setecientos mil pesos."
+    }
+  ],
+  "id": "fin_176",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
