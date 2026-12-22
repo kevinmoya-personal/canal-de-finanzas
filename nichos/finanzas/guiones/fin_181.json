@@ -1,0 +1,122 @@
+{
+  "titulo": "El costo oculto del seguro de arrendamiento en tu rentabilidad",
+  "titulos_alternativos": [
+    "Cuánto te quita el seguro de arrendamiento cada mes",
+    "Por qué el seguro de arriendo reduce tus ganancias"
+  ],
+  "tema": "Impacto del seguro de arrendamiento en la rentabilidad del propietario",
+  "texto_portada": "PÓLIZA DE ARRIENDO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "El seguro de arrendamiento devora el rendimiento de tu apartamento. Crees que aseguras tu ingreso mensual, pero pagas una comisión constante que reduce tus ganancias reales sin importar si el inquilino cumple.",
+      "keywords": [
+        "casa",
+        "dinero"
+      ],
+      "prompt_ia": "A worried property owner looking at bills and keys on a wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Esa póliza cobra el cinco por ciento de tu arriendo mensual. En un alquiler de dos millones de pesos, entregas cien mil pesos cada mes solo por tranquilidad.",
+      "keywords": [
+        "calculadora",
+        "banco"
+      ],
+      "prompt_ia": "A hands-on shot of someone calculating expenses on a notebook near money",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo mensual de la póliza",
+        "etiquetas": [
+          "Canon mensual",
+          "Seguro mensual"
+        ],
+        "valores": [
+          2000000,
+          100000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Sumado a la administración y al predial, tu rentabilidad neta cae del seis por ciento al tres por ciento anual. El riesgo disminuye, pero tu capital rinde la mitad.",
+      "keywords": [
+        "datos",
+        "inversion"
+      ],
+      "prompt_ia": "Financial analytics graphics displaying dropping profit margins",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rentabilidad anual del inmueble",
+        "etiquetas": [
+          "Bruta",
+          "Neta"
+        ],
+        "valores": [
+          6,
+          3
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Estudiar al candidato por tu cuenta o usar un estudio digital tiene un costo único muy bajo. Pagar una prima mensual fija durante años destruye tu flujo de caja.",
+      "keywords": [
+        "presupuesto",
+        "tiempo"
+      ],
+      "prompt_ia": "A person evaluating a tenant application document attentively",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Protege tu patrimonio evaluando números reales y no solo temores. Suscríbete a Plata con Datos para tomar mejores decisiones financieras.",
+      "keywords": [
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A confident real estate investor looking at a modern city skyline",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "arriendo",
+    "bienes raices",
+    "seguro de arrendamiento",
+    "inversion inmobiliaria",
+    "rentabilidad",
+    "colombia"
+  ],
+  "verificacion": [],
+  "id": "fin_181",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,125 @@
+{
+  "titulo": "El peligro de aceptar aumentos de sueldo con bonos",
+  "titulos_alternativos": [
+    "Por qué los bonos reducen tu liquidación final",
+    "El costo oculto de recibir un bono sin prestaciones"
+  ],
+  "tema": "El impacto negativo de los bonos no constitutivos de salario en la liquidación laboral y prestaciones",
+  "texto_portada": "AUMENTO TRAMPA EN TU SUELDO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu bono mensual destruye tu liquidación final. Festejas ese dinero extra cada mes, pero tus prestaciones sociales se quedan congeladas en el sueldo anterior.",
+      "keywords": [
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "A disappointed worker sitting at an office desk looking at a paycheck statement",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Los bonos no constitutivos de salario ahorran impuestos a la empresa. El problema es que ni tu prima ni tus cesantías reciben un solo peso de ese valor abonado.",
+      "keywords": [
+        "trabajo",
+        "calculadora"
+      ],
+      "prompt_ia": "Close up of corporate tax documents and a financial calculator on a wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Imagina un sueldo base de dos millones de pesos con un bono de un millón. Al renunciar, el cálculo de tu liquidación ignora por completo ese millón de bono.",
+      "keywords": [
+        "salario",
+        "presupuesto"
+      ],
+      "prompt_ia": "A stack of paper money divided into two unequal piles representing salary and bonuses",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Base para liquidación laboral",
+        "etiquetas": [
+          "Sueldo real",
+          "Base calculada"
+        ],
+        "valores": [
+          3000000,
+          2000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "En tres años pierdes más de seis millones de pesos en liquidación e intereses de cesantías. Lo que parecía un alivio mensual termina recortando tu patrimonio futuro.",
+      "keywords": [
+        "datos",
+        "ahorro"
+      ],
+      "prompt_ia": "An hourglass sitting beside a shrinking pile of gold coins on a clean background",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Plata perdida en tres años",
+        "etiquetas": [
+          "Pérdida en prestaciones"
+        ],
+        "valores": [
+          6000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Negocia siempre aumentos directo al salario básico para proteger tus prestaciones. Suscríbete a Plata con Datos y defiende cada peso de tu trabajo.",
+      "keywords": [
+        "tranquilidad",
+        "trabajo"
+      ],
+      "prompt_ia": "A confident professional shaking hands in a modern bright office room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "liquidación laboral",
+    "salario",
+    "cesantías",
+    "bonos salariales",
+    "derecho laboral",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "Para un bono mensual no constitutivo de un millón de pesos, en tres años se dejan de recibir tres millones en prima, tres millones en cesantías y trescientos sesenta mil pesos en intereses de cesantías, sumando seis millones trescientos sesenta mil pesos en total. Decir cuatro millones subestima la pérdida real."
+    }
+  ],
+  "id": "fin_180",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

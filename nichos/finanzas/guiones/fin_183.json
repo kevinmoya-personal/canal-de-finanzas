@@ -1,0 +1,243 @@
+{
+  "titulo": "Cómo reducir la retención en la fuente con pensión voluntaria",
+  "titulos_alternativos": [
+    "Ahorra impuestos con aportes voluntarios a pensión",
+    "El truco legal para pagar menos retención en la fuente"
+  ],
+  "tema": "Optimización de la retención en la fuente mediante aportes voluntarios a pensión",
+  "texto_portada": "PAGA MENOS\nIMPUESTOS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Regalas una parte de tu sueldo al gobierno cada mes. Crees que el descuento por retención en la fuente es obligatorio e intocable, pero existe un mecanismo legal para reducirlo drásticamente. Cada quincena ves una tajada considerable que desaparece de tu desprendible de pago. La mayoría de personas asume que ese dinero se perdió para siempre y acepta la deducción sin cuestionar nada. Sin embargo, el sistema tributario colombiano tiene un beneficio diseñado para premiar a quienes ahorran. Al mover una parte de tus ingresos hacia un fondo de pensiones voluntarias, logras dos cosas al mismo tiempo: pagas menos impuestos hoy y acumulas un patrimonio para tu futuro. No se trata de evasión ni de trucos contables extraños. Es simplemente aplicar la ley a favor de tu bolsillo. Si ganas más de seis millones y medio de pesos, ignorar esta herramienta significa regalar millones de pesos al año por puro desconocimiento.",
+      "keywords": [
+        "salario",
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A worried office employee looking at a pay stub with salary deductions highlighted.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Para entender la solución primero debemos mirar el problema real de la retención en la fuente. Este mecanismo es un cobro anticipado del impuesto sobre la renta que tu empresa aplica en cada pago. La ley exige al empleador restar un porcentaje del sueldo según una tabla de rangos que aumenta drásticamente a medida que ganas más. Si tu salario mensual supera ciertos umbrales, el golpe tributario se siente con fuerza en tu cuenta bancaria. Muchas personas intentan compensar este descuento buscando deducciones tradicionales como intereses de vivienda o dependientes a cargo. Aunque esas opciones ayudan, tienen techos bajos que se agotan rápidamente. Por esa razón la retención sigue devorando el esfuerzo de tu trabajo cada mes. La clave no es sufrir el descuento, sino cambiar la base sobre la cual el gobierno calcula ese cobro.",
+      "keywords": [
+        "trabajo",
+        "banco",
+        "calculadora"
+      ],
+      "prompt_ia": "An analytical view of tax calculations and official documents on a modern desk.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Aquí es donde entran los aportes voluntarios a pensión como una estrategia de optimización fiscal. La regulación permite que el dinero depositado en estos fondos se considere una renta exenta. Esto significa que cada peso aportado voluntariamente se resta de tu ingreso bruto antes de calcular la retención en la fuente. Al reducir esa base gravable, el porcentaje que te aplica la tabla de impuestos disminuye automáticamente. En términos sencillos, le dices al sistema que ganaste menos dinero imponible durante ese mes. La diferencia principal con otros gastos es que ese dinero no sale de tu patrimonio. En lugar de entregarlo en una estampilla fiscal, lo transfieres a una cuenta individual donde sigue siendo tuyo. Es un intercambio donde ganas liquidez futura mientras reduces tus cobros presentes de forma inmediata.",
+      "keywords": [
+        "dinero",
+        "ahorro",
+        "jubilacion"
+      ],
+      "prompt_ia": "A clean conceptual visual showing money being redirected into a secure growth fund.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Analicemos un caso numérico concreto para ver el impacto en tu bolsillo. Imagina un salario mensual de diez millones de pesos colombianos. Sin hacer ningún movimiento voluntario, la retención en la fuente puede descontarte aproximadamente cuatrocientos cincuenta mil pesos cada mes. Ahora supongamos que decides destinar un millón de pesos mensuales a un fondo de pensión voluntaria. Tu base imponible se reduce inmediatamente y el cobro de la retención en la fuente cae a trescientos cinco mil pesos. La retención bajó ciento cuarenta y tres mil pesos en un solo mes. En la práctica, ese millón de pesos que ahorraste solo redujo tu dinero disponible en ochocientos cincuenta y siete mil pesos. El estado terminó financiando los otros ciento cuarenta y tres mil pesos al dejar de cobrártelos en impuestos.",
+      "keywords": [
+        "datos",
+        "salario",
+        "monedas"
+      ],
+      "prompt_ia": "A financial comparison board with stacks of coins showing salary versus tax withholding.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Retención mensual según aporte",
+        "etiquetas": [
+          "Sin aporte voluntario",
+          "Con aporte de un millón"
+        ],
+        "valores": [
+          450000,
+          305000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El verdadero atractivo financiero radica en la transformación de un cobro en inversión. Si no haces el aporte voluntario, los ciento cuarenta y tres mil pesos de retención adicional se van directo al presupuesto nacional sin retorno para ti. Al realizar el aporte, estás destinando un millón de pesos a tu propio capital futuro. Es como si el gobierno te otorgara un descuento del catorce por ciento sobre tu propio ahorro. Pocas alternativas financieras ofrecen una rentabilidad garantizada tan alta en el momento exacto de la aportación. No necesitas adivinar el movimiento de las acciones ni asumir riesgos desmedidos. El beneficio tributario crea un colchón de ganancia desde el primer día. Tu dinero empieza a generar rendimientos en el fondo partiendo de una base mayor.",
+      "keywords": [
+        "inversion",
+        "interes",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A golden percentage sign standing next to a growing sapling made of coins.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Descuento indirecto sobre ahorro",
+        "etiquetas": [
+          "Ahorro generado por menor retención"
+        ],
+        "valores": [
+          14
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Existen reglas y límites legales que debes conocer para no cometer errores en la liquidación. La normativa establece que los aportes voluntarios exentos no pueden superar el treinta por ciento de tu ingreso laboral anual. Tampoco pueden exceder un tope fijado en unidades de valor tributario que equivale a varios millones de pesos al año. Si superas esos techos, el excedente ya no tendrá el beneficio de reducir la retención en la fuente. Por esa razón es vital calcular el monto exacto con la ayuda del área de gestión humana de tu empresa. Ajustar tu aporte al límite permitido optimiza cada peso sin dejar beneficios sobre la mesa ni generar saldos no exentos. La disciplina en el cálculo transforma una simple deducción en una planificación patrimonial perfecta.",
+      "keywords": [
+        "presupuesto",
+        "calculadora",
+        "meta"
+      ],
+      "prompt_ia": "A legal contract with a magnifying glass pointing to compliance thresholds.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Límite máximo de exención",
+        "etiquetas": [
+          "Tope sobre el ingreso laboral"
+        ],
+        "valores": [
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Para mantener esta exención fiscal debes cumplir con las condiciones de permanencia que exige la ley. El dinero depositado debe permanecer en el fondo de pensión voluntaria durante al menos diez años. Si retiras los recursos antes de ese plazo sin cumplir las excepciones legales, el banco te cobrará las retenciones que no pagaste en su momento. Sin embargo, existe una gran excepción que beneficia a la mayoría de las familias: puedes retirar el dinero antes de diez años si lo utilizas para la compra de vivienda. Adquirir tu casa propia con estos fondos te permite usar la exención tributaria sin esperar la década completa. Esto convierte al fondo de pensión voluntaria en el vehículo ideal para juntar la cuota inicial de un inmueble.",
+      "keywords": [
+        "casa",
+        "tiempo",
+        "familia"
+      ],
+      "prompt_ia": "A modern family receiving the keys to a newly constructed house.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Veamos el impacto acumulado de esta estrategia en un horizonte de diez años. Supongamos que ahorras un millón de pesos al mes gracias a la menor retención en la fuente. Al cabo de diez años habrás depositado ciento veinte millones de pesos de tu capital. Pero debido al beneficio tributario, habrás dejado de pagar más de diecisiete millones de pesos en impuestos acumulados. Sumado a una rentabilidad moderada del mercado, tu fondo acumulado podría alcanzar fácilmente los ciento ochenta millones de pesos. Si hubieras dejado que la retención cobrara su tarifa plena, ese capital extra jamás habría existido en tu cuenta. La constancia mensual multiplicada por el alivio fiscal crea una diferencia astronómica en tu patrimonio final.",
+      "keywords": [
+        "bolsa",
+        "monedas",
+        "ahorro"
+      ],
+      "prompt_ia": "A ten year growth chart illustrating long term compound wealth building.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Proyección de capital a diez años",
+        "etiquetas": [
+          "Ahorro total depositado",
+          "Fondo estimado con rendimientos"
+        ],
+        "valores": [
+          120000000,
+          180000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_8",
+      "texto": "Para aprovechar este beneficio sin tropezar debes evitar tres fallos muy frecuentes. El primer error es no notificar formalmente al departamento de nómina sobre tu aportación voluntaria. Si la empresa no programa el descuento directo, la retención en la fuente se seguirá aplicando de forma completa. El segundo error es utilizar dinero de tu fondo para gastos cotidianos de emergencia. Retirar antes del tiempo legal sin destinarlo a vivienda activa el cobro retroactivo de impuestos y arruina la estrategia. El tercer fallo es aportar más allá del límite legal sin contar con liquidez suficiente para tus gastos mensuales. El equilibrio es fundamental: aporta solo el monto que optimice tu tasa impositiva sin ahogar tu presupuesto cotidiano.",
+      "keywords": [
+        "estres",
+        "deuda",
+        "celular"
+      ],
+      "prompt_ia": "A professional analyzing financial alerts on a tablet in a modern office.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Optimizar tus impuestos no es un privilegio de pocos sino un derecho de todo trabajador informado. Cada peso que dejas de pagar legalmente en retención es un peso que entra directamente a construir tu futuro económico. Revisa hoy mismo tu desprendible de pago y calcula cuánto dinero estás entregando por no usar las herramientas de la ley. Si te apasiona tomar el control de tus finanzas con números claros y datos reales, suscríbete ahora a Plata con Datos. Activa las notificaciones y compártelo con ese compañero de trabajo que sigue pagando impuestos de más. Nos vemos en el próximo análisis.",
+      "keywords": [
+        "ciudad",
+        "emprender",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A confident person looking at a thriving city skyline with financial peace of mind.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "retencion en la fuente",
+    "pensiones voluntarias",
+    "impuestos colombia",
+    "ahorro fiscal",
+    "finanzas personales",
+    "plata con datos",
+    "renta exenta",
+    "descuento tributario"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "En Colombia, la retención en la fuente para rentas de trabajo no empieza a aplicar a partir de cuatro millones de pesos, sino desde un ingreso bruto aproximado de seis millones y medio de pesos mensuales tras restar deducciones y la renta exenta legal."
+    },
+    {
+      "seccion": "punto_3",
+      "motivo": "Para un salario de diez millones de pesos en Colombia, la retención en la fuente inicial es de aproximadamente cuatrocientos cincuenta mil pesos (en el rango de tarifa del diecinueve por ciento). Un aporte voluntario de un millón de pesos reduce la retención a unos trescientos cinco mil pesos, lo que representa un ahorro de ciento cuarenta y tres mil pesos y no de trescientos cincuenta mil."
+    },
+    {
+      "seccion": "punto_4",
+      "motivo": "El ahorro fiscal derivado de aportar un millón de pesos en el tramo de tributación de un salario de diez millones equivale a un catorce por ciento (ciento cuarenta y tres mil pesos) y no a un treinta y cinco por ciento."
+    },
+    {
+      "seccion": "punto_7",
+      "motivo": "Ahorrando ciento cuarenta y tres mil pesos mensuales en impuestos durante diez años, el beneficio acumulado asciende a más de diecisiete millones de pesos, no más de cuarenta millones."
+    }
+  ],
+  "id": "fin_183",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

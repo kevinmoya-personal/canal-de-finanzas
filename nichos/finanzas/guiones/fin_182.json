@@ -1,0 +1,119 @@
+{
+  "titulo": "El costo oculto de sacar avances en efectivo",
+  "titulos_alternativos": [
+    "Por qué no debes hacer avances en cajero",
+    "La trampa oculta de retirar efectivo con tarjeta"
+  ],
+  "tema": "Costo real de los avances en efectivo con tarjeta de crédito",
+  "texto_portada": "EVITA LOS\nAVANCES",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Sacar dinero del cajero con tu tarjeta destruye tu bolsillo. A diferencia de una compra normal, el banco te cobra intereses desde el minuto uno. No existe período de gracia.",
+      "keywords": [
+        "banco",
+        "tarjeta"
+      ],
+      "prompt_ia": "man looking shocked at an automated teller machine screen holding a credit card",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Supón que retiras un millón de pesos en efectivo. El banco te cobra de inmediato una comisión de treinta mil pesos por el trámite. Además, los intereses corren desde el primer día.",
+      "keywords": [
+        "dinero",
+        "monedas"
+      ],
+      "prompt_ia": "hand withdrawing paper money from a glowing bank cash machine",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Días libres de interés",
+        "etiquetas": [
+          "Compra normal",
+          "Avance efectivo"
+        ],
+        "valores": [
+          30,
+          0
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Una compra a una cuota no genera intereses. Pero el avance rompe esa regla. Aunque devuelvas la plata al día siguiente, el cobro bancario y los intereses diarios ya se aplicaron.",
+      "keywords": [
+        "deuda",
+        "presupuesto"
+      ],
+      "prompt_ia": "a credit card on top of financial spreadsheets and calendar pages",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si tardas un mes en devolver ese millón, la tarifa fija y los intereses sumarán cincuenta mil pesos extra. Es la liquidez más costosa del mercado.",
+      "keywords": [
+        "calculadora",
+        "estres"
+      ],
+      "prompt_ia": "calculator sitting next to a stack of banknotes with unpaid bills",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Sobrecosto en un mes",
+        "etiquetas": [
+          "Costo extra por un millón"
+        ],
+        "valores": [
+          50000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Evita usar la tarjeta como si fuera un cajero personal. Suscríbete para cuidar tu plata con datos reales.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "person smiling while looking at a mobile phone screen displaying savings app",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "tarjeta de credito",
+    "avances en efectivo",
+    "ahorro",
+    "deudas",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_182",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
