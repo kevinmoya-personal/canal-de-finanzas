@@ -1,0 +1,209 @@
+{
+  "titulo": "La trampa de cobrar tus intereses al final del título",
+  "titulos_alternativos": [
+    "Por qué reinvertir tus intereses cada mes te hace más rico",
+    "Interés simple versus compuesto al invertir en certificados"
+  ],
+  "tema": "Diferencia en rentabilidad entre reinvertir intereses mensualmente frente a recibir rendimientos al vencimiento del título",
+  "texto_portada": "REINVERTIR\nO COBRAR",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Cobrar tus rendimientos al final reduce tus ganancias. Crees que elegir el pago al vencimiento o mensual da exactamente lo mismo si la tasa es igual. Sin embargo, este pequeño detalle en la letra chica le regala millones de pesos al banco. Cuando dejas tu dinero guardado en un certificado a término fijo o en un título de deuda, la frecuencia con la que los intereses se suman a tu capital cambia las reglas del juego. La mayoría de personas escoge recibir todo al final por pereza o por no entender el cálculo. Al hacer eso están renunciando al motor financiero más potente de la historia. En este análisis vas a ver con cifras reales en la mano cómo la velocidad de capitalización destruye o multiplica tus ahorros a largo plazo.",
+      "keywords": [
+        "dinero",
+        "banco",
+        "inversion"
+      ],
+      "prompt_ia": "A worried person looking at a bank document showing dynamic financial charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Para entender esta diferencia debemos empezar por el funcionamiento básico de los títulos a plazo fijo. Cuando entregas diez millones de pesos a una entidad financiera, estás firmando un contrato donde prestas tu dinero a cambio de una tasa de interés acordada. El banco te ofrece dos caminos principales para cobrar las ganancias. El primero es esperar hasta el último día del contrato para recibir tu capital inicial junto con todos los intereses acumulados. El segundo camino es recibir pagos periódicos, por ejemplo cada treinta días, directamente en tu cuenta de ahorros. A primera vista ambas opciones parecen equivalentes si la tasa nominal del contrato es idéntica. Si te ofrecen una tasa del doce por ciento anual, tu mente calcula que al cabo de doce meses tendrás la misma cantidad de plata sin importar la modalidad. Esta intuición es completamente errónea porque ignora el valor del dinero en el tiempo.",
+      "keywords": [
+        "banco",
+        "salario",
+        "tiempo"
+      ],
+      "prompt_ia": "A bank officer explaining a certificate of deposit agreement to a focused client",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Analicemos lo que ocurre cuando seleccionas la opción de cobrar todo al vencimiento. Imaginemos que inviertes un capital de cien millones de pesos a un plazo de cinco años con una tasa del diez por ciento anual. Bajo la modalidad de pago al vencimiento sin reinversión intermedia, el banco calcula tus rendimientos sobre los mismos cien millones de pesos iniciales cada uno de los años. Al terminar el primer año tu dinero generó diez millones de pesos. Al terminar el segundo año vuelve a generar diez millones de pesos. Así continúa la cuenta hasta completar el periodo acordado. Al cabo de los cinco años habrás acumulado exactamente cincuenta millones de pesos en rendimientos totales. Tu dinero inicial de cien millones no creció durante el proceso porque los intereses generados se quedaron congelados o no ingresaron de nuevo al motor de generación. Esto es lo que técnicamente se conoce como un esquema de rendimiento lineal o interés simple.",
+      "keywords": [
+        "dinero",
+        "calculadora",
+        "tiempo"
+      ],
+      "prompt_ia": "Hands using a sleek digital calculator next to neat stacks of cash",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ganancia total al vencimiento",
+        "etiquetas": [
+          "Rendimiento a cinco años"
+        ],
+        "valores": [
+          50000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Ahora observemos el escenario opuesto donde decides recibir los intereses de forma mensual para reinvertirlos inmediatamente. Con los mismos cien millones de pesos y la misma tasa del diez por ciento anual, el primer mes recibes aproximadamente ochocientos treinta y tres mil pesos. En lugar de gastar esa plata en el supermercado o dejarla quieta en una cuenta corriente, la agregas de inmediato al capital principal de tu título. Durante el segundo mes el banco ya no te calcula rendimientos sobre cien millones de pesos sino sobre cien millones ochocientos treinta y tres mil pesos. Al final del segundo mes el cheque de intereses es ligeramente mayor. Para el tercer mes tu capital base vuelve a crecer y el proceso se repite sucesivamente durante sesenta meses. Al finalizar el plazo de cinco años, tu suma total acumulada asciende a ciento sesenta y cuatro millones quinientos treinta mil pesos.",
+      "keywords": [
+        "interes",
+        "inversion",
+        "presupuesto"
+      ],
+      "prompt_ia": "Visual representation of exponential growth showing glowing green bars ascending",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Comparativa de acumulado final",
+        "etiquetas": [
+          "Al vencimiento",
+          "Reinversión mensual"
+        ],
+        "valores": [
+          150000000,
+          164530000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "La diferencia entre ambos métodos no es un asunto marginal de unos pocos centavos. En el ejemplo anterior de los cien millones de pesos, el inversionista que eligió cobrar al vencimiento terminó con una ganancia de cincuenta millones de pesos. Por su parte, la persona que activó la reinversión de los intereses cada mes logró una ganancia de catorce millones quinientos treinta mil pesos adicionales sobre el mismo capital y durante el mismo tiempo. Estamos hablando de más de catorce millones de pesos extra sin aportar un solo peso de tu bolsillo y sin asumir un riesgo mayor. Esa cantidad de dinero representa más del catorce por ciento del capital inicial que habrías dejado sobre la mesa por el simple hecho de elegir la modalidad de cobro equivocada al momento de aperturar tu título en la plataforma del banco.",
+      "keywords": [
+        "datos",
+        "monedas",
+        "banco"
+      ],
+      "prompt_ia": "A stack of golden coins multiplying rapidly on top of financial growth charts",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Diferencia extra ganada",
+        "etiquetas": [
+          "Ganancia adicional"
+        ],
+        "valores": [
+          14530000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Entre más alta sea la frecuencia con la que los rendimientos entran a formar parte del capital, más acelerado se vuelve el crecimiento de tu patrimonio. Si realizas el ejercicio de comparar una reinversión anual frente a una trimestral o mensual, notarás que los números siguen aumentando. Con una reinversión anual tus cien millones generan sesenta y un millones cincuenta y un mil pesos de ganancia en cinco años. Si la reinversión ocurre cada tres meses, esa cifra sube a sesenta y tres millones ochocientos sesenta y un mil pesos. Y al pasar a una frecuencia mensual alcanzamos los sesenta y cuatro millones quinientos treinta mil pesos de rendimiento. Cada día que tus intereses pasan sin integrarse al capital es un día donde ese dinero no está trabajando para ti. La magia matemática requiere frecuencia y automatización para demostrar todo su potencial.",
+      "keywords": [
+        "calculadora",
+        "tiempo",
+        "ahorro"
+      ],
+      "prompt_ia": "A calendar showing glowing notification dots on monthly investment dates",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Rendimiento según frecuencia",
+        "etiquetas": [
+          "Anual",
+          "Trimestral",
+          "Mensual"
+        ],
+        "valores": [
+          61051000,
+          63861000,
+          64530000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Existe un obstáculo psicológico grave que destruye el beneficio de los pagos mensuales en la práctica diaria. Muchos ahorradores eligen recibir la renta mensual en su cuenta bancaria con la intención inicial de reinvertirla. Sin embargo, cuando ven llegar esos cientos de miles de pesos cada treinta días a su cuenta corriente, caen en la tentación de gastarlos. Compran ropa, pagan cenas fuera de casa o simplemente absorben esos fondos dentro de sus gastos cotidianos sin darse cuenta. Al hacer esto transforman su inversión en un flujo de caja pasivo pero anulan por completo el interés compuesto. Para que esta estrategia funcione de verdad necesitas una disciplina de hierro o configurar herramientas de reinversión automática que vuelvan a empaquetar el dinero antes de que tus emociones tomen el control.",
+      "keywords": [
+        "estres",
+        "compras",
+        "tarjeta"
+      ],
+      "prompt_ia": "A person looking at smartphone banking notifications while shopping in a mall",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Una técnica muy efectiva para aprovechar la reinversión mensual sin comprometer tu liquidez es construir una escalera de certificados a término fijo. En lugar de colocar todos tus recursos en un solo título a cinco años, divides tu capital total en doce partes iguales. Cada mes abres un nuevo contrato con fecha de vencimiento a un año. De esta forma, cada treinta días vencerá uno de tus títulos recibiendo el capital más los rendimientos del periodo. En ese momento tomas el dinero completo y vuelves a contratar un título a un año a la tasa vigente del mercado. Con este método garantizas un flujo constante de vencimientos, mantienes liquidez ante cualquier emergencia familiar y obligas a tu portafolio a capitalizar los intereses de manera continua y sistemática.",
+      "keywords": [
+        "meta",
+        "tranquilidad",
+        "jubilacion"
+      ],
+      "prompt_ia": "Conceptual visualization of a ladder built with financial investment bricks",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Elegir el formato en el que recibes tus rendimientos marca la frontera entre un patrimonio estancado y una fortuna en crecimiento. No regales tu esfuerzo financiero al banco por no revisar los botones al momento de invertir. Revisa hoy mismo las condiciones de tus certificados, activa la reinversión de intereses y asegúrate de que cada peso producido vuelva al trabajo inmediatamente. Suscríbete a Plata con Datos para dominar las matemáticas de tu bolsillo y tomar decisiones financieras respaldadas por números reales.",
+      "keywords": [
+        "inversion",
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A confident person reviewing growing financial portfolios on a modern tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "interes compuesto",
+    "inversiones",
+    "cdt colombia",
+    "ahorro inteligente",
+    "rentabilidad",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_187",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

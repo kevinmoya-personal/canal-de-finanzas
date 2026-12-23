@@ -1,0 +1,119 @@
+{
+  "titulo": "El seguro de tu hipoteca te quita millones",
+  "titulos_alternativos": [
+    "Por qué el seguro del banco te sale tan caro",
+    "Cómo ahorrar millones en tu crédito de vivienda"
+  ],
+  "tema": "Costo de oportunidad de no comparar el seguro de vida deudor en créditos hipotecarios",
+  "texto_portada": "AHORRA EN\nTU HIPOTECA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Regalas millones al banco sin saberlo cada mes. Al firmar tu crédito de vivienda aceptas la primera opción de seguro por puro afán.",
+      "keywords": [
+        "banco",
+        "casa"
+      ],
+      "prompt_ia": "A worried young adult holding a mortgage document inside a modern living room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La ley te permite contratar tu seguro de vida deudor con cualquier aseguradora externa. El banco suele vender una póliza colectiva muy costosa para cubrir sus propios riesgos sin buscar tu ahorro.",
+      "keywords": [
+        "deuda",
+        "dinero"
+      ],
+      "prompt_ia": "Hands signing official insurance financial documents on a sleek modern table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si pasas de pagar cien mil pesos al mes con el banco a cuarenta mil con una póliza individual te ahorras sesenta mil pesos mensuales. En quince años eso suma casi once millones de pesos.",
+      "keywords": [
+        "calculadora",
+        "ahorro"
+      ],
+      "prompt_ia": "A close up of a person using a scientific calculator next to stacked coins",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo mensual del seguro",
+        "etiquetas": [
+          "Banco",
+          "Externa"
+        ],
+        "valores": [
+          100000,
+          40000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Ese dinero acumulado ganaría intereses si lo inviertes mes a mes en un fondo de inversión. Dejarlo ir por no hacer un trámite sencillo es perder una verdadera fortuna.",
+      "keywords": [
+        "inversion",
+        "interes"
+      ],
+      "prompt_ia": "A small plant growing inside a glass jar full of golden coins representing investment growth",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ahorro total en quince años",
+        "etiquetas": [
+          "Pesos ahorrados al cambiar de póliza"
+        ],
+        "valores": [
+          10800000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa los extractos de tu crédito hipotecario hoy mismo. Síguenos para proteger tu bolsillo con datos reales.",
+      "keywords": [
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A happy person looking at financial charts on a smartphone screen with confidence",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "credito hipotecario",
+    "seguro de vida",
+    "ahorro",
+    "banca",
+    "hipoteca"
+  ],
+  "verificacion": [],
+  "id": "fin_186",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,115 @@
+{
+  "titulo": "El falso ahorro de las ofertas que arruina tu bolsillo",
+  "titulos_alternativos": [
+    "Por qué las rebajas te hacen gastar más plata",
+    "La trampa de los descuentos en tu presupuesto"
+  ],
+  "tema": "La ilusión de ahorro al comprar productos en descuento no planeados",
+  "texto_portada": "EL FALSO\nAHORRO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Gastaste plata que no tenías planeada por ver una rebaja. Crees que ahorraste cincuenta mil pesos, pero en realidad tu cuenta bancaria tiene cien mil pesos menos hoy.",
+      "keywords": [
+        "compras",
+        "dinero"
+      ],
+      "prompt_ia": "A person looking at a red sale tag inside a store with a confused expression",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si un producto cuesta un millón de pesos y lo compras a setecientos mil, no ahorraste trescientos mil. Gastaste setecientos mil pesos fuera de tu plan.",
+      "keywords": [
+        "presupuesto",
+        "datos"
+      ],
+      "prompt_ia": "A price tag displaying a heavy discount in a modern store window",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto real frente a ahorro percibido",
+        "etiquetas": [
+          "Gasto real",
+          "Ahorro percibido"
+        ],
+        "valores": [
+          700000,
+          300000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Las ofertas activan un sesgo mental de urgencia. Tu cerebro percibe la rebaja como una oportunidad única y olvida la meta mensual. Así terminas acumulando deudas sin sentido.",
+      "keywords": [
+        "estres",
+        "tarjeta"
+      ],
+      "prompt_ia": "A person looking at smartphone shopping notifications with anxious look",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Haz esta prueba antes de pagar. Si el objeto no estaba en tu lista del mes, el descuento representa un gasto del cien por ciento. No compraste con descuento, gastaste por impulso.",
+      "keywords": [
+        "calculadora",
+        "ahorro"
+      ],
+      "prompt_ia": "A hand holding a pencil writing on a monthly finance budget sheet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Proteger tu plata requiere orden ante las tentaciones del comercio. Cuida tu bolsillo y suscríbete a Plata con Datos para tomar el control de tu dinero.",
+      "keywords": [
+        "tranquilidad",
+        "salario"
+      ],
+      "prompt_ia": "A calm person organizing monthly bills at a neat wooden office desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "presupuesto",
+    "descuentos",
+    "educacion financiera",
+    "gastos hormiga"
+  ],
+  "verificacion": [],
+  "id": "fin_184",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

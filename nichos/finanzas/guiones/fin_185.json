@@ -1,0 +1,115 @@
+{
+  "titulo": "El peligro de pagar en efectivo tus gastos deducibles",
+  "titulos_alternativos": [
+    "Por qué el efectivo aumenta tus impuestos de renta",
+    "El error con tus compras en efectivo que te cuesta millones"
+  ],
+  "tema": "Bancarización de gastos deducibles en la declaración de renta",
+  "texto_portada": "EFECTIVO SUBE\nTUS IMPUESTOS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus pagos en efectivo aumentan tu impuesto de renta. Crees que guardar los recibos de papel es suficiente para descontar gastos. Sin embargo, la entidad tributaria rechaza las compras hechas con dinero físico.",
+      "keywords": [
+        "dinero",
+        "banco"
+      ],
+      "prompt_ia": "Close up of hands holding paper receipts and cash bills on a dark wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si compras insumos o pagas servicios en efectivo, pierdes el beneficio fiscal. La norma exige transferencias electrónicas, tarjetas de débito o cheques para validar esas deducciones.",
+      "keywords": [
+        "tarjeta",
+        "presupuesto"
+      ],
+      "prompt_ia": "A mobile phone displaying a successful bank transfer payment screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Imagina gastar diez millones de pesos en efectivo durante el año. Al no poder deducirlos, terminarás pagando hasta tres millones adicionales de impuesto por esa omisión.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "A financial calculator sitting on top of official tax return documents",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Impuesto extra por no bancarizar",
+        "etiquetas": [
+          "Bancarizado",
+          "En efectivo"
+        ],
+        "valores": [
+          0,
+          3000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Revisa tus hábitos de pago hoy mismo. Solicita siempre factura electrónica y realiza tus giros desde tu cuenta bancaria para mantener tus deducciones totalmente seguras.",
+      "keywords": [
+        "salario",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person organizing electronic invoices on a laptop cleanly",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Usar los canales digitales protege tus bolsillos frente al cobro innecesario de tributos. Suscríbete a Plata con Datos para optimizar tus finanzas con información real.",
+      "keywords": [
+        "inversion",
+        "deuda"
+      ],
+      "prompt_ia": "A person happily looking at a growing financial summary on a screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "impuestos",
+    "declaracion de renta",
+    "bancarizacion",
+    "gastos deducibles",
+    "finanzas personales",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_185",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
