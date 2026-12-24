@@ -1,0 +1,123 @@
+{
+  "titulo": "El peligro de gastar los intereses de tu CDT",
+  "titulos_alternativos": [
+    "Por qué no debes retirar la ganancia de tu CDT",
+    "El error común que destruye la plata de tu CDT"
+  ],
+  "tema": "Riesgo de reinvertir solo el capital inicial en un CDT frente a la inflación",
+  "texto_portada": "ERROR EN\nTU CDT",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Gastar los rendimientos de tu CDT destruye tu patrimonio. Crees que mantienes tu plata intacta al reinvertir solo el capital inicial. Sin embargo la inflación devora el valor real de tus ahorros año tras año.",
+      "keywords": [
+        "inversion",
+        "dinero"
+      ],
+      "prompt_ia": "A close up shot of hands opening an official bank financial document on a wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Imagina que guardas diez millones de pesos en un CDT. Al cabo de doce meses cobras un millón en intereses y decides gastarlo en compras personales. Mantienes el mismo capital inicial para la siguiente renovación.",
+      "keywords": [
+        "banco",
+        "compras"
+      ],
+      "prompt_ia": "A person standing in front of a bank teller counter holding paper documents",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El problema ocurre cuando la inflación del siete por ciento anual reduce la capacidad de compra de tus mismos diez millones. En cinco años tu capital inicial vale realmente siete millones cien mil pesos en poder adquisitivo.",
+      "keywords": [
+        "inflacion",
+        "calculadora",
+        "monedas"
+      ],
+      "prompt_ia": "A clear jar on a table filling up with paper bills and gold coins next to a calculator",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Poder real del capital",
+        "etiquetas": [
+          "Año uno",
+          "Año cinco"
+        ],
+        "valores": [
+          10000000,
+          7100000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para proteger tu plata debes reinvertir al menos una parte de tus intereses junto con el capital original. Si no compensas el costo de vida cada año cobras menos en términos reales.",
+      "keywords": [
+        "interes",
+        "presupuesto",
+        "tiempo"
+      ],
+      "prompt_ia": "A person reviewing budget charts and financial numbers on a laptop at night",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Tu tranquilidad financiera requiere entender cómo crecen los números reales. Suscríbete a Plata con Datos para defender tus ahorros con análisis certeros.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A relaxed professional sitting on a sofa looking content with financial stability",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "CDT",
+    "finanzas personales",
+    "inversiones",
+    "inflacion",
+    "interes compuesto",
+    "ahorro",
+    "colombia"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "Al descontar una inflación del siete por ciento anual durante cinco años (diez millones divididos entre uno coma cero siete elevado a cinco), el valor real resultante es de aproximadamente siete millones cien mil pesos (siete millones ciento veintinueve mil ochocientos sesenta y dos pesos), no siete millones exactos."
+    }
+  ],
+  "id": "fin_189",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

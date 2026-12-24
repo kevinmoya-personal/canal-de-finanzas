@@ -1,0 +1,121 @@
+{
+  "titulo": "El costo oculto de pagar tu mercado a cuotas",
+  "titulos_alternativos": [
+    "Por qué nunca debes diferir tus compras de supermercado",
+    "El peligro de financiar la comida con tarjeta de crédito"
+  ],
+  "tema": "Financiación de gastos corrientes con tarjeta de crédito",
+  "texto_portada": "MERCADO EN CUOTAS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus compras de mercado a cuotas te están empobreciendo. Te comes los alimentos en pocos días, pero sigues pagándolos durante todo un año con intereses altísimos.",
+      "keywords": [
+        "compras",
+        "tarjeta"
+      ],
+      "prompt_ia": "a shopper looking worried at a grocery store checkout counter while holding a credit card",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si diferir el mercado se vuelve un hábito, las deudas se acumulan rápidamente. En seis meses estarás pagando seis compras distintas al mismo tiempo. El pago mínimo devorará tu sueldo casi sin darte cuenta.",
+      "keywords": [
+        "deuda",
+        "estres"
+      ],
+      "prompt_ia": "a stressed person looking at multiple credit card bills and receipts on a table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Los intereses convierten una compra cotidiana en un castigo financiero. Si difieres un mercado de quinientos mil pesos a doce meses con una tasa del dos coma cinco por ciento mensual, terminas pagando casi seiscientos mil pesos. Regalaste ochenta y cinco mil pesos al banco en intereses por la misma comida.",
+      "keywords": [
+        "banco",
+        "interes",
+        "dinero"
+      ],
+      "prompt_ia": "a stack of paper money currency next to a growing interest rate icon",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo total del mercado",
+        "etiquetas": [
+          "Una cuota",
+          "Doce cuotas"
+        ],
+        "valores": [
+          500000,
+          600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "La regla de plata para los gastos diarios es muy sencilla. Todo lo que consumes en el mes debe pagarse a una sola cuota. Usar el crédito para comer crea una falsa sensación de liquidez que destruye tu estabilidad.",
+      "keywords": [
+        "presupuesto",
+        "tranquilidad"
+      ],
+      "prompt_ia": "a relaxed person organizing a monthly budget sheet neatly with a pen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Tu tarjeta de crédito debe ser una aliada de pago, no un sueldo extra. Suscríbete a Plata con Datos para aprender a manejar tu dinero con cifras reales.",
+      "keywords": [
+        "salario",
+        "datos"
+      ],
+      "prompt_ia": "a clean dashboard on a mobile screen showing positive personal finance charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "tarjeta de credito",
+    "ahorro",
+    "presupuesto",
+    "deudas",
+    "colombia"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "El cálculo presentado carecía de un supuesto explícito sobre la tasa de interés y usaba cifras irreales que superan la tasa de usura en Colombia. Con una tasa máxima realista del dos coma cinco por ciento mensual, una compra de quinientos mil pesos a doce meses suma un total de quinientos ochenta y cinco mil pesos (casi seiscientos mil pesos), generando ochenta y cinco mil pesos en intereses."
+    }
+  ],
+  "id": "fin_188",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

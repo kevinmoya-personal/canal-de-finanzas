@@ -1,0 +1,221 @@
+{
+  "titulo": "El peligro oculto de perder el subsidio de tu vivienda",
+  "titulos_alternativos": [
+    "Lo que nadie te dice del subsidio a la tasa hipotecaria",
+    "El golpe financiero al vencer el subsidio de tu casa"
+  ],
+  "tema": "El cálculo del subsidio a la tasa de interés hipotecaria y el impacto real al vencer dicho beneficio",
+  "texto_portada": "GOLPE HIPOTECARIO\nAL VENCER",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "El subsidio de tu vivienda vence y destruirá tu presupuesto. Firmas la compra de tu apartamento sintiendo que lograste una gran victoria financiera gracias a la ayuda del estado. Durante los primeros siete años el pago mensual parece bastante cómodo y manejable. Sin embargo, ese beneficio no dura para siempre. Pocos compradores leen las letras pequeñas sobre el vencimiento del auxilio de tasa. Cuando la cobertura termina, la cuota mensual sufre un incremento repentino que toma a miles de familias completamente desprevenidas. Ese salto en el pago destruye presupuestos enteros de la noche a la mañana. Entender cómo se calcula esta cobertura desde hoy es la única forma de evitar un colapso financiero en el futuro.",
+      "keywords": [
+        "casa",
+        "banco",
+        "deuda"
+      ],
+      "prompt_ia": "A worried young couple looking at modern housing contract documents at a wooden desk with keys nearby",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El subsidio a la tasa de interés funciona como un descuento directo en el costo del crédito. Al solicitar un préstamo hipotecario, la entidad financiera fija una tasa anual determinada por las condiciones del mercado. El gobierno asume un porcentaje de esa tasa durante ochenta y cuatro cuotas mensuales, lo que equivale exactamente a siete años. Si la tasa pactada con la entidad bancaria es del catorce por ciento anual y el auxilio del estado cubre cuatro puntos porcentuales, la tasa efectiva que termina pagando el comprador es del diez por ciento durante ese periodo inicial. Es una ayuda sustancial que alivia la carga del bolsillo en la etapa en que la familia suele estar equipando su nuevo hogar. El problema radica en que la mayoría de los propietarios asume esa cuota rebajada como su realidad permanente.",
+      "keywords": [
+        "interes",
+        "calculadora",
+        "banco"
+      ],
+      "prompt_ia": "A financial chart overlaid with house keys and balance sheet paperwork on a brightly lit table",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Tasa de interés aplicable",
+        "etiquetas": [
+          "Tasa bancaria",
+          "Aporte del estado",
+          "Tasa que pagas"
+        ],
+        "valores": [
+          14,
+          4,
+          10
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Analicemos el cálculo numérico para entender el impacto directo en el dinero del hogar. Supongamos un crédito de vivienda por valor de cien millones de pesos concedido a un plazo total de veinte años. Con una tasa llena del catorce por ciento anual, la cuota mensual normal sin ningún tipo de ayuda bordearía un millón doscientos mil pesos. Al restar los cuatro puntos del subsidio gubernamental, la mensualidad disminuye a novecientos mil pesos. La familia celebra un ahorro aparente de trescientos mil pesos cada mes. Durante ochenta y cuatro meses continuos, el propietario disfruta de este beneficio acumulando un alivio sustancial. Sin embargo, el contrato financiero establece claramente que al llegar al mes ochenta y cinco el subsidio desaparece de forma automática sin necesidad de ninguna notificación previa.",
+      "keywords": [
+        "dinero",
+        "datos",
+        "presupuesto"
+      ],
+      "prompt_ia": "Close up shot of a calculator displaying financial numbers with house blueprints in the background",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Cuota mensual del crédito",
+        "etiquetas": [
+          "Cuota con subsidio",
+          "Cuota plena sin subsidio"
+        ],
+        "valores": [
+          900000,
+          1200000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Aquí es donde aparece la trampa psicológica de la capacidad de pago distorsionada. Durante siete años la familia acostumbra su estilo de vida a una cuota fija de novecientos mil pesos. Los ingresos adicionales que reciben con el paso del tiempo se destinan a comprar vehículo, viajar o adquirir nuevos compromisos a través de tarjeta de crédito. El cerebro humano se adapta con rapidez al nivel de gasto actual y asume que el margen disponible en el salario es permanente. Se olvida por completo la fecha exacta del vencimiento del subsidio. Al no simular el escenario futuro desde el principio, el hogar crea una falsa sensación de estabilidad financiera apoyada sobre un beneficio temporal que tiene fecha de caducidad fijada desde el primer día.",
+      "keywords": [
+        "estres",
+        "tarjeta",
+        "salario"
+      ],
+      "prompt_ia": "A person sitting at a kitchen table looking stressed while reviewing monthly credit card bills and receipts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El golpe del mes ochenta y cinco llega con precisión matemática y sin aviso. La mensualidad pasa de novecientos mil pesos a un millón doscientos mil pesos de forma inmediata. Esto representa un incremento del treinta y tres por ciento en la obligación fija del hogar. Si el salario del propietario no ha crecido a la misma velocidad durante ese periodo, el presupuesto se rompe al instante. De repente, la familia debe recortar trescientos mil pesos de otros rubros vitales como mercado, transporte o educación. Muchas familias se ven obligadas a recurrir al endeudamiento con tarjetas o préstamos personales para tapar el hueco mensual, generando una espiral peligrosa de deudas que amenaza la tranquilidad de la casa.",
+      "keywords": [
+        "deuda",
+        "inflacion",
+        "presupuesto"
+      ],
+      "prompt_ia": "An alarm clock placed next to stack of unpaid home invoice letters on a rustic table",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Aumento porcentual de la cuota",
+        "etiquetas": [
+          "Salto en la cuota mensual"
+        ],
+        "valores": [
+          33.3
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Existe otro factor crítico que pocos compradores evalúan sobre la amortización real. Durante los primeros años de un crédito hipotecario, la mayor parte de cada cuota abonada se destina a cubrir intereses y solo una pequeña parte reduce la deuda de capital. El subsidio estatal cubría únicamente una porción de esos intereses generados, pero no aceleraba el pago del saldo deudor principal. Esto significa que al llegar al año ocho, a pesar de haber pagado puntualmente durante ochenta y cuatro meses, el saldo total de la deuda sigue siendo astronómico. El propietario descubre con sorpresa que le quedan todavía trece años por delante pagando una cuota significativamente mayor sobre un capital que ha bajado muy poco.",
+      "keywords": [
+        "tiempo",
+        "monedas",
+        "banco"
+      ],
+      "prompt_ia": "An hourglass standing on stacked coins showing time running out for investment growth",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Para contrarrestar este efecto devastador se deben aplicar estrategias financieras antes del vencimiento. La primera opción eficiente es realizar abonos extraordinarios a capital durante los años de vigencia del subsidio. Cada peso invertido directamente en reducir el capital disminuye la base sobre la cual el banco calcula los intereses futuros. Si durante los primeros siete años logras reducir la deuda principal en un veinte por ciento adicional, la cuota quedará en novecientos cincuenta mil pesos frente al millón doscientos mil pesos sin abonos, haciendo que el salto sea prácticamente imperceptible. La segunda alternativa consiste en buscar una compra de cartera con otra entidad bancaria en el año seis, negociando una tasa de mercado más favorable antes de perder el beneficio estatal.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "meta"
+      ],
+      "prompt_ia": "Piggy bank beside a small growing plant representing steady accumulation of capital",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Efecto de abonos a capital",
+        "etiquetas": [
+          "Cuota sin abonos",
+          "Cuota con abonos previos"
+        ],
+        "valores": [
+          1200000,
+          950000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "El mejor plan de contingencia consiste en simular el pago pleno desde el primer día. Si la cuota rebajada por el subsidio es de novecientos mil pesos, pero la cuota real sin beneficio es de un millón doscientos mil pesos, comprométete a transferir los trescientos mil pesos de diferencia a una cuenta de ahorro de alta rentabilidad cada mes. Al hacer esto logras dos objetivos fundamentales para tu salud financiera. Primero, acostumbras a tu presupuesto a vivir sin ese dinero, eliminado el choque emocional y económico del futuro. Segundo, al cabo de los siete años habrás acumulado más de veinticinco millones de pesos en un fondo de reserva listo para abonar al saldo total del crédito.",
+      "keywords": [
+        "tranquilidad",
+        "familia",
+        "ahorro"
+      ],
+      "prompt_ia": "A smiling family relaxed in a modern living room symbolizing financial security and peace",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Fondo acumulado en 7 años",
+        "etiquetas": [
+          "Ahorro de la diferencia"
+        ],
+        "valores": [
+          25200000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Comprar vivienda con ayuda del estado es un paso inteligente solo si entiendes las reglas del juego completo. No permitas que el vencimiento de una ayuda temporal destruya el patrimonio que construiste con tanto esfuerzo. Revisa hoy mismo los documentos de tu crédito hipotecario, identifica la fecha exacta del mes ochenta y cinco y empieza a ejecutar tu plan de protección desde este instante. La información técnica y los cálculos precisos son las mejores herramientas para cuidar tu patrimonio sin sorpresas amargas. Suscríbete al canal Plata con Datos para dominar los números reales que transforman tus finanzas personales día a día.",
+      "keywords": [
+        "ciudad",
+        "jubilacion",
+        "trabajo"
+      ],
+      "prompt_ia": "Aerial perspective of modern city residential apartments under a clear blue sky",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "subsidio de vivienda",
+    "credito hipotecario",
+    "tasa de interes",
+    "comprar casa",
+    "finanzas personales",
+    "plata con datos",
+    "ahorro hipoteca",
+    "amortizacion"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_6",
+      "motivo": "Los valores presentes en la gráfica (un millón doscientos mil pesos y novecientos cincuenta mil pesos) no estaban declarados explícitamente en el texto."
+    }
+  ],
+  "id": "fin_191",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

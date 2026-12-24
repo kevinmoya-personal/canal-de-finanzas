@@ -1,0 +1,127 @@
+{
+  "titulo": "El truco del precio inflado que te hace gastar de más",
+  "titulos_alternativos": [
+    "La trampa psicológica detrás de las ofertas falsas",
+    "Por qué caes en los falsos descuentos de las tiendas"
+  ],
+  "tema": "Sesgo de anclaje en descuentos engañosos y compras emocionales",
+  "texto_portada": "FALSOS DESCUENTOS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un precio inflado engaña a tu cerebro. Ves un producto a trescientos mil pesos tachado y pagas doscientos mil feliz. Tu mente se ancla al número alto y olvidas verificar el valor real.",
+      "keywords": [
+        "compras",
+        "dinero"
+      ],
+      "prompt_ia": "A close up of a shopping tag with a high crossed out price tag creating visual impact",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Las tiendas suben precios antes del evento. Un televisor de un millón de pesos sube a un millón cuatrocientos mil pesos. Luego anuncian un descuento de cuatrocientos mil pesos y vuelve al costo original.",
+      "keywords": [
+        "datos",
+        "calculadora"
+      ],
+      "prompt_ia": "A price tag changing dynamically on a store shelf showing price inflation before sale",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Evolución de precio del producto",
+        "etiquetas": [
+          "Precio base",
+          "Precio anclado",
+          "Oferta ficticia"
+        ],
+        "valores": [
+          1000000,
+          1400000,
+          1000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Celebras un ahorro ficticio de cuatrocientos mil pesos. En realidad terminas gastando un millón de pesos que tu presupuesto no necesitaba perder. La cifra inflada distorsiona la realidad.",
+      "keywords": [
+        "presupuesto",
+        "tarjeta"
+      ],
+      "prompt_ia": "A person looking confused at a credit card receipt next to a wallet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Monitorea el historial de costos semanas antes de comprar. Si no necesitabas el producto antes de ver la etiqueta roja, estás gastando el cien por ciento de tu dinero.",
+      "keywords": [
+        "celular",
+        "deuda"
+      ],
+      "prompt_ia": "A smartphone screen showing price history chart on an e-commerce website",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Gasto real en compra no planeada",
+        "etiquetas": [
+          "Gasto total de tu dinero"
+        ],
+        "valores": [
+          100
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "El verdadero ahorro ocurre cuando tu plata se queda en el banco. Cuida tu bolsillo y suscríbete a Plata con Datos para tomar decisiones con información real.",
+      "keywords": [
+        "ahorro",
+        "banco",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A piggy bank sitting safely on a desk next to financial growth charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "sesgo de anclaje",
+    "finanzas personales",
+    "ahorro",
+    "descuentos engañosos",
+    "compras inteligentes",
+    "educacion financiera"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "El treinta por ciento de un millón cuatrocientos mil pesos equivale a cuatrocientos veinte mil pesos, lo que dejaría el producto en novecientos ochenta mil pesos y no en el precio original de un millón de pesos. Se ajusta el texto a un descuento de cuatrocientos mil pesos para mantener la exactitud matemática y la coherencia con la gráfica y la sección posterior."
+    }
+  ],
+  "id": "fin_190",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
