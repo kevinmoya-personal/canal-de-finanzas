@@ -1,0 +1,134 @@
+{
+  "titulo": "La trampa financiera de financiar un carro nuevo",
+  "titulos_alternativos": [
+    "Por qué no debes comprar un carro nuevo a crédito",
+    "El verdadero costo de financiar un carro cero kilómetros"
+  ],
+  "tema": "Depreciación de vehículos y crédito automotriz",
+  "texto_portada": "CARRO NUEVO TRAMPA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Comprar un carro nuevo te empobrece por dos lados. Mientras el vehículo pierde su valor en la calle, el banco te cobra intereses sobre el monto del crédito.",
+      "keywords": [
+        "ciudad",
+        "dinero"
+      ],
+      "prompt_ia": "A brand new shiny red car driving out of a car dealership showroom into a city street",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "En el primer año, un carro pierde el veinte por ciento de su valor. Si cuesta ochenta millones de pesos, al año solo vale sesenta y cuatro millones.",
+      "keywords": [
+        "compras",
+        "datos"
+      ],
+      "prompt_ia": "A person looking at a financial chart showing a falling line graph next to a car",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Valor del vehículo",
+        "etiquetas": [
+          "Inicial",
+          "Año uno"
+        ],
+        "valores": [
+          80000000,
+          64000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "La trampa empeora al pedir crédito. El banco calcula los intereses sobre el saldo pendiente de la deuda. Pagas una deuda costosa por un activo que vale mucho menos.",
+      "keywords": [
+        "deuda",
+        "banco",
+        "interes"
+      ],
+      "prompt_ia": "A bank credit contract paper next to shiny car keys on a wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Con una tasa del uno coma cinco por ciento mensual, al cabo de cinco años habrás pagado más de ciento veinte millones por un vehículo que en el mercado apenas vendes por cuarenta millones. Es un hueco enorme en tu presupuesto.",
+      "keywords": [
+        "presupuesto",
+        "calculadora"
+      ],
+      "prompt_ia": "A person holding a calculator comparing paper bills next to a parked car",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo total a cinco años",
+        "etiquetas": [
+          "Total pagado",
+          "Valor reventa"
+        ],
+        "valores": [
+          120000000,
+          40000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "No permitas que el olor a nuevo destruya tu presupuesto. Suscríbete a Plata con Datos para tomar decisiones de dinero inteligentes y cuidar tu patrimonio.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A person looking at a smartphone screen with financial growth graphs in a clean room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "credito automotriz",
+    "depreciacion de carros",
+    "ahorro de dinero",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "El banco no cobra intereses sobre el precio original del vehículo, sino sobre el saldo pendiente del crédito."
+    },
+    {
+      "seccion": "punto_2",
+      "motivo": "Los bancos en Colombia amortizan a saldo insoluto, por lo que los intereses se calculan sobre el saldo pendiente de la deuda y no sobre el monto inicial durante toda la vida del crédito."
+    },
+    {
+      "seccion": "punto_3",
+      "motivo": "El texto no declara la tasa de interés del crédito a cinco años. Asumiendo una tasa realista para crédito de vehículo en Colombia del uno coma cinco por ciento mensual, el total pagado supera los ciento veinte millones de pesos, por lo que la gráfica también debe reflejar este valor."
+    }
+  ],
+  "id": "fin_193",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

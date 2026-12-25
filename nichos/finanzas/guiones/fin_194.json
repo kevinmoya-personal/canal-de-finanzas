@@ -1,0 +1,122 @@
+{
+  "titulo": "El costo oculto de pedir una licencia no remunerada",
+  "titulos_alternativos": [
+    "Cómo afecta una licencia sin sueldo a tu prima",
+    "Lo que pierdes en vacaciones por solicitar un permiso"
+  ],
+  "tema": "Impacto de la licencia no remunerada en prima de servicios y vacaciones",
+  "texto_portada": "LICENCIA SIN SUELDO\nMENOS PRIMA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu licencia sin sueldo recortó tu prima este mes. Crees que solo dejaste de cobrar esas semanas. Sin embargo, la empresa descuenta ese tiempo del cálculo de tu prima y tus vacaciones.",
+      "keywords": [
+        "trabajo",
+        "dinero",
+        "estres"
+      ],
+      "prompt_ia": "A stressed employee looking at a payroll document with missing amounts on a office desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La prima de servicios se calcula sobre los días trabajados. Si tu salario es de dos millones y te ausentas un mes, tu prima cae de un millón a ochocientos treinta y tres mil trescientos treinta y tres pesos.",
+      "keywords": [
+        "calculadora",
+        "salario"
+      ],
+      "prompt_ia": "A calculator next to banknotes and official employment contract documents",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Prima según días trabajados",
+        "etiquetas": [
+          "Semestre completo",
+          "Un mes de licencia"
+        ],
+        "valores": [
+          1000000,
+          833333
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Tus vacaciones también sufren un freno. Durante ese permiso sin sueldo no acumulas tiempo de descanso. Necesitarás trabajar esos mismos días al regresar para completar tu periodo vacacional.",
+      "keywords": [
+        "tiempo",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A wall calendar on an office desk with marked delayed vacation days",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "El golpe financiero resulta doble. Dejas de recibir tu sueldo mensual y además recortas el valor de tus cesantías y prestaciones finales. El descanso no pagado sale más caro de lo pensado.",
+      "keywords": [
+        "presupuesto",
+        "datos"
+      ],
+      "prompt_ia": "A hand holding a pen reviewing a financial budget planner with charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Analizar los números antes de pedir un permiso protege tu bolsillo. Suscríbete a Plata con Datos para dominar tus finanzas laborales.",
+      "keywords": [
+        "ahorro",
+        "meta"
+      ],
+      "prompt_ia": "A person smiling in a modern office using a laptop for finance management",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "licencia no remunerada",
+    "prima de servicios",
+    "vacaciones laborales",
+    "liquidacion laboral",
+    "derecho laboral colombia",
+    "finanzas personales",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "El cálculo exacto de la prima para un salario de dos millones de pesos tras ausentarse un mes (ciento cincuenta días trabajados en el semestre) es de ochocientos treinta y tres mil trescientos treinta y tres pesos. Al texto le faltaba especificar las centenas."
+    }
+  ],
+  "id": "fin_194",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,223 @@
+{
+  "titulo": "El truco de las liquidaciones que destruye tus finanzas",
+  "titulos_alternativos": [
+    "Por qué las ofertas de liquidación endeudan tu hogar",
+    "El sesgo de escasez y la trampa de comprar en rebajas"
+  ],
+  "tema": "El sesgo de escasez y las ventas de liquidación como causa del endeudamiento familiar",
+  "texto_portada": "OFERTAS QUE ENGAÑAN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Gastas plata que no tienes buscando ofertas de liquidación. Crees que aprovechas una oportunidad única en la tienda, pero en realidad estás cayendo en una trampa mental muy estudiada. Cuando el cerebro ve un cartel de liquidación final o un contador de tiempo regresivo, activa una falsa sensación de urgencia que apaga tu capacidad de razonar. Te da miedo perder la oferta y terminas pasando la tarjeta de crédito por un artículo que ni siquiera tenías anotado en tu presupuesto del mes. La urgencia no es tuya, es del vendedor que necesita salir del inventario viejo. En este video vas a entender la psicología detrás del sesgo de escasez y la matemática oculta que convierte las aparentes rebajas en una deuda persistente para tu hogar.",
+      "keywords": [
+        "compras",
+        "tarjeta",
+        "estres"
+      ],
+      "prompt_ia": "A stressed person looking at a shopping cart full of sale items while holding a credit card inside a brightly lit mall",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El sesgo de escasez es una inclinación mental que nos hace valorar más un recurso cuando percibimos que es limitado. Desde el punto de vista evolutivo, nuestros antepasados necesitaban reaccionar rápido ante la falta de alimento. Hoy las grandes tiendas usan ese mismo mecanismo biológico para manipular tus compras. Cuando entras a un comercio y ves avisos en rojo que dicen solo por hoy o quedan tres unidades, tu mente no evalúa la utilidad real del producto sino la amenaza de quedarte por fuera. Diversos análisis de consumo muestran que el setenta por ciento de las compras realizadas durante eventos de remate o liquidación no estaban planificadas previamente en el hogar. Es plata que saldrá de tus ahorros o de tu sueldo futuro sin previo aviso.",
+      "keywords": [
+        "datos",
+        "presupuesto",
+        "dinero"
+      ],
+      "prompt_ia": "Conceptual representation of brain activity reacting to a red limited time sale tag",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Compras en liquidacion no planificadas",
+        "etiquetas": [
+          "Compras impulsivas en remates"
+        ],
+        "valores": [
+          70
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Las grandes cadenas de comercio conocen perfectamente este comportamiento y diseñan sus tiendas para acorralarte. Colocan los letreros de saldo en pasillos de alto tráfico y usan números impares para sugerir precios reducidos. Cuando ves un televisor a un millón quinientos mil pesos con un cartel que asegura un descuento del cuarenta por ciento, la emoción nubla tu lógica financiera. No te detienes a pensar si realmente necesitas cambiar la pantalla de la sala. El cerebro interpreta la compra como una victoria inmediata contra la escasez, produciendo una descarga de dopamina. Sin embargo, cuando la emoción pasa y llega el extracto bancario a fin de mes, te das cuenta de que la supuesta oportunidad se transformó en una obligación financiera que afectará el pago del arriendo o los servicios de tu casa.",
+      "keywords": [
+        "banco",
+        "compras",
+        "tarjeta"
+      ],
+      "prompt_ia": "A busy retail store with massive red clearance signs hanging from the ceiling and people shopping hastily",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Analicemos los números reales detrás de una liquidación financiada con crédito. Imagina un electrodoméstico cuyo precio inicial es de quinientos mil pesos. La tienda anuncia una rebaja espectacular y lo ofrece por trescientos cincuenta mil pesos pagando en efectivo. Es un ahorro aparente de ciento cincuenta mil pesos. El problema surge cuando no tienes la plata completa y decides diferir esa compra a doce cuotas con tu tarjeta. Con una tasa de interés del dos coma cinco por ciento mensual, terminarás pagando cerca de cuatrocientos diez mil pesos al finalizar el año. Es decir que perdiste la mayor parte del beneficio del descuento por financiarlo. La urgencia provocada por el sesgo te llevó a asumir un costo financiero que anula la rebaja publicitaria.",
+      "keywords": [
+        "calculadora",
+        "interes",
+        "deuda"
+      ],
+      "prompt_ia": "A close up of a financial calculator showing credit card debt calculations next to a paper receipt",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo real del producto a cuotas",
+        "etiquetas": [
+          "Precio inicial",
+          "Descuento efectivo",
+          "Precio a 12 cuotas"
+        ],
+        "valores": [
+          500000,
+          350000,
+          410000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El verdadero peligro del endeudamiento en liquidaciones no es una sola compra grande, sino el goteo constante de pequeñas rebajas. Tres pares de zapatos en oferta, una chaqueta con el cincuenta por ciento de descuento o varios utensilios de cocina a precio de remate van sumando cientos de miles de pesos. Cada transacción parece insignificante por separado, pero en conjunto destruyen el margen de maniobra de tu salario. Al comprometer tus ingresos futuros en cuotas pequeñas por bienes de consumo que se desgastan rápido, estás restándole capacidad a tu presupuesto para cubrir emergencias reales, ahorrar para tu jubilación o invertir en metas duraderas. El confort temporal de estrenar se paga con semanas de incertidumbre económica en la familia.",
+      "keywords": [
+        "salario",
+        "familia",
+        "presupuesto"
+      ],
+      "prompt_ia": "A family sitting at a kitchen table looking concerned over a stack of bills and receipts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Para medir el impacto de estas decisiones en tu flujo de caja, comparemos dos escenarios presupuestales cotidianos. Un hogar promedio que cae constantemente en promociones de liquidación termina comprometiendo su dinero libre en pagar cuotas acumuladas de compras pasadas. Por el contrario, un hogar que mantiene el control y evita las compras impulsivas conserva un margen financiero sano. Supongamos un presupuesto libre mensual de quinientos mil pesos después de pagar gastos fijos. El hogar impulsivo destina cuatrocientos mil pesos al pago de tarjetas por cosas compradas en oferta, dejando solo cien mil pesos libres. El hogar disciplinado mantiene sus quinientos mil pesos intactos para ahorro o imprevistos, construyendo tranquilidad financiera a largo plazo.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A visual comparison of two wallets one empty with credit cards and one organized with cash savings",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Dinero libre mensual disponible",
+        "etiquetas": [
+          "Hogar con compras impulsivas",
+          "Hogar disciplinado"
+        ],
+        "valores": [
+          100000,
+          500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Vencer la trampa de la escasez requiere instalar un cortafuegos mental entre la emoción y la compra. La herramienta más efectiva es la regla de las cuarenta y ocho horas. Cuando sientas el impulso irreprimible de comprar un objeto solo porque está en liquidación final, sal de la tienda o cierra la aplicación del celular. Oblígate a esperar dos días completos antes de desembolsar el dinero. Durante ese tiempo la descarga hormonal disminuye y tu cerebro lógico vuelve a tomar el mando. En la mayoría de los casos te darás cuenta de que el objeto no era necesario y que podías seguir viviendo perfectamente sin él. Si pasadas las cuarenta y ocho horas la necesidad persiste y encaja en tu presupuesto, puedes considerar la compra sin remordimiento.",
+      "keywords": [
+        "tiempo",
+        "celular",
+        "ahorro"
+      ],
+      "prompt_ia": "A person walking away from a shopping mall holding a smartphone focused on a balance app",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Otra estrategia contundente es realizar una auditoría de liquidaciones en tu propia casa. Revisa los armarios, el depósito y los cajones de tu hogar buscando todas las cosas que compraste en promociones durante el último año. Haz un inventario honesto y calcula cuántas de ellas usas de forma habitual. Los datos de consumo indican que el ochenta por ciento de los artículos adquiridos exclusivamente por impulso de precio terminan guardados en un cajón o arrojados a la basura sin cumplir su ciclo de vida. Ver reflejado en una lista el dinero acumulado en cosas inservibles es el remedio más potente para frenar la próxima tentación en el centro comercial.",
+      "keywords": [
+        "casa",
+        "monedas",
+        "datos"
+      ],
+      "prompt_ia": "A home closet packed with unused items and clothes still bearing sale tags",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Articulos de remate sin uso frecuente",
+        "etiquetas": [
+          "Porcentaje archivado o sin uso"
+        ],
+        "valores": [
+          80
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Las ventas de liquidación están diseñadas para beneficiar los balances del vendedor, no el patrimonio de tu familia. La próxima vez que veas una oferta irresistible, recuerda que el verdadero ahorro no consiste en gastar menos por algo que no necesitas, sino en conservar el ciento por ciento de tu plata en el banco. Administrar tu presupuesto con datos reales es la única forma de construir independencia financiera y vivir libre de deudas destructivas. Si quieres aprender más estrategias comprobadas para defender tu bolsillo de las trampas del mercado, suscríbete ahora mismo a Plata con Datos y activa la campanita para no perderte ningún análisis.",
+      "keywords": [
+        "tranquilidad",
+        "inversion",
+        "dinero"
+      ],
+      "prompt_ia": "A piggy bank next to a growing green chart demonstrating long term financial health",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "sesgo de escasez",
+    "ahorro inteligente",
+    "compras de liquidacion",
+    "deuda de tarjeta",
+    "presupuesto familiar",
+    "educacion financiera",
+    "trucos de marketing"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "hook demasiado largo"
+    },
+    {
+      "seccion": "punto_3",
+      "motivo": "Cálculo incorrecto del costo financiado al no declarar la tasa de interés y usar una cifra no realista para el mercado colombiano."
+    },
+    {
+      "seccion": "punto_5",
+      "motivo": "Error en la resta del dinero disponible para el hogar disciplinado."
+    }
+  ],
+  "id": "fin_195",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

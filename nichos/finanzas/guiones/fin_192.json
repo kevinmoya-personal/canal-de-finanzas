@@ -1,0 +1,119 @@
+{
+  "titulo": "La trampa que te hace perder el subsidio de tu casa",
+  "titulos_alternativos": [
+    "Por este error tu cuota de vivienda subirá de golpe",
+    "No pierdas el subsidio de tasa de tu crédito hipotecario"
+  ],
+  "tema": "Pérdida del subsidio de tasa de interés hipotecario por mora",
+  "texto_portada": "¡CUIDADO CON\nTU SUBSIDIO!",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Retrasar la cuota de tu casa destruye tu subsidio estatal. Perder este beneficio del gobierno dispara el valor de tus pagos cada mes.",
+      "keywords": [
+        "casa",
+        "estres"
+      ],
+      "prompt_ia": "A worried person looking at a house key and a bill with notification warning",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El subsidio de cobertura de tasa asume una parte importante de tus intereses durante los primeros siete años. Es un alivio directo a tu bolsillo que reduce la cuota.",
+      "keywords": [
+        "interes",
+        "banco"
+      ],
+      "prompt_ia": "A modern apartment building with a graphic icon showing interest rate percentage reduction",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Sin embargo, incurrir en una mora de tres cuotas consecutivas activa la pérdida definitiva de este beneficio. El banco notifica la falta y el estado retira la ayuda.",
+      "keywords": [
+        "deuda",
+        "tiempo"
+      ],
+      "prompt_ia": "A smartphone displaying a calendar with a missed payment notification mark",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Tu cuota mensual de ochocientos mil pesos sube a un millón doscientos mil al perder la cobertura. Eso representa un sobrecosto gigantesco en todo el crédito.",
+      "keywords": [
+        "calculadora",
+        "dinero"
+      ],
+      "prompt_ia": "A person analyzing financial documents with a calculator on a desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Cuota mensual del crédito",
+        "etiquetas": [
+          "Con subsidio",
+          "Sin subsidio"
+        ],
+        "valores": [
+          800000,
+          1200000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Evita este desastre programando un débito automático antes del vencimiento. Oprime el botón de seguir para proteger tu bolsillo con datos reales.",
+      "keywords": [
+        "presupuesto",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A smiling person making a mobile payment on smartphone comfortably at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "subsidio de vivienda",
+    "credito hipotecario",
+    "finanzas personales",
+    "plata con datos",
+    "ahorro"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "En Colombia, el subsidio de cobertura de tasa de interés (FRECH) no se pierde por un mes de mora, sino al acumular tres cuotas consecutivas sin pagar."
+    }
+  ],
+  "id": "fin_192",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
