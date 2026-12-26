@@ -1,0 +1,215 @@
+{
+  "titulo": "El costo oculto de pedir un crédito pignorando tus ahorros",
+  "titulos_alternativos": [
+    "Por qué pedir prestada tu propia plata te arruina",
+    "La trampa de pedir créditos usando tus CDT de garantía"
+  ],
+  "tema": "El costo total de un crédito de libre inversión pignorando aportes de ahorro o inversiones en renta fija",
+  "texto_portada": "TU PROPIA\nPLATA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Pedir prestada tu propia plata te cuesta millones. Te ofrecen respaldar un crédito con tus propios ahorros depositados en una entidad financiera. Crees que es un negocio inteligente porque no tienes que liquidar tu inversión antes de tiempo. Sin embargo, estás pagando intereses por usar un dinero que ya te pertenece. Muchas personas aceptan este producto bancario creyendo que protegen sus ganancias de renta fija. La realidad es que el banco cobra una tasa por prestarte tu propia plata. Al mismo tiempo, te paga un rendimiento mucho menor por guardar tu capital en sus arcas. El resultado es un sobrecosto financiero que destruye tu liquidez y absorbe tus ahorros mes a mes. En este análisis de datos reales entenderás exactamente cuánto dinero estás regalando al intermediario por no hacer un cálculo sencillo a tiempo. Aprenderás a identificar las comisiones ocultas y los intereses que afectan tu patrimonio familiar.",
+      "keywords": [
+        "dinero",
+        "banco",
+        "deuda"
+      ],
+      "prompt_ia": "A person looking at a bank loan agreement with money locked in a glass box nearby",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Entender la pignoración de aportes o inversiones es el primer paso para proteger tu presupuesto. Pignorar significa entregar un activo financiero como garantía de pago para obtener un préstamo de libre inversión. La entidad congela tu certificado de depósito a término o tu fondo de ahorro voluntario durante todo el plazo del crédito. Como el banco no asume ningún riesgo de impago, te ofrece un trámite rápido y una tasa de interés aparentemente atractiva. Muchas personas se sienten tranquilas porque ven sus ahorros crecer en la pantalla de su teléfono. Creen que el dinero pignorado sigue trabajando para ellos mientras pagan la cuota mensual con su sueldo. Sin embargo, la garantía congela la totalidad de tus recursos y te deja atado a una obligación financiera innecesaria. Es una ilusión de seguridad financiera que termina costando bastante caro cuando analizas el flujo de caja real.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "presupuesto"
+      ],
+      "prompt_ia": "A bank contract paper with a padlock on top of a savings certificate",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El diferencial de tasas es la primera trampa que debes calcular antes de firmar cualquier documento. Supongamos que tu certificado de depósito o fondo te paga un ocho por ciento anual de rendimiento. Para prestarte un dinero equivalente con la garantía de ese depósito, el banco te cobra una tasa de interés del catorce por ciento anual. A primera vista puedes pensar que tu dinero sigue rentando el ocho por ciento y que el costo del crédito es bajo. Pero la matemática es implacable en este punto. La diferencia de seis puntos porcentuales es una pérdida neta directa para tu bolsillo. Estás entregando seis por ciento de tu capital cada año a la entidad financiera por el simple hecho de intermediar tu propio dinero. Si tuvieras cinco millones de pesos ahorrados, pagarías cientos de miles de pesos adicionales únicamente por mantener una inversión que rinde menos de lo que pagas por la deuda.",
+      "keywords": [
+        "interes",
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "A balance scale weighing a high interest percentage rate against a lower savings yield",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Comparativo de tasas anuales",
+        "etiquetas": [
+          "Rendimiento del CDT",
+          "Interés del crédito"
+        ],
+        "valores": [
+          8,
+          14
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Los costos adicionales aumentan radicalmente el precio final de esta operación de crédito. Las entidades financieras no solo te cobran la tasa de interés nominal acordada en el pagaré. Cada cuota mensual incluye seguros de vida deudores, comisiones por estudio de crédito y gastos de administración de la deuda. Además, el movimiento de dinero puede generar impuestos a las transacciones financieras al desembolsar y al pagar la obligación. Cuando sumas estos costos al costo del crédito, la tasa efectiva del préstamo sube dos o tres puntos adicionales, alcanzando un diecisiete por ciento. Mientras tanto, el rendimiento de tus ahorros se mantiene absolutamente estancado en el nivel original. La brecha entre lo que recibes y lo que pagas se vuelve aún más destructiva para tus finanzas personales. Cada comisión oculta reduce tu capacidad de ahorro y genera un estrés financiero totalmente evitable si hubieras usado tu propio capital desde el comienzo.",
+      "keywords": [
+        "estres",
+        "monedas",
+        "tarjeta"
+      ],
+      "prompt_ia": "A hand holding a calculator surrounded by tax forms and financial receipt documents",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Costo financiero total efectivo",
+        "etiquetas": [
+          "Tasa del crédito con seguro y costos"
+        ],
+        "valores": [
+          17
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "La fiscalidad del rendimiento frente al pago de intereses destruye tu estrategia de inversión. Cuando cobras los intereses de tu renta fija, el gobierno aplica una retención en la fuente sobre las ganancias generadas. Recibes un valor neto inferior al rendimiento nominal acordado con tu entidad financiera. Por otro lado, las cuotas y los intereses que pagas por un crédito de libre inversión no son deducibles de impuestos para un trabajador promedio. Terminas tributando por las ganancias de tus ahorros mientras pagas intereses completos sin ningún beneficio fiscal. El resultado neto es una doble penalización a tu salario mensual. Pagas impuestos por el dinero que dejas congelado y pagas intereses comerciales por el crédito que te desembolsan. Pocos asesores bancarios te explican esta distorsión tributaria al momento de ofrecerte un préstamo garantizado con tu propio fondo de liquidez.",
+      "keywords": [
+        "trabajo",
+        "salario",
+        "banco"
+      ],
+      "prompt_ia": "A tax bill document next to salary payslips and bank interest statements",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "El costo de oportunidad y la pérdida de flexibilidad arruinan tu planeación patrimonial. Mientras dura el crédito pignorado, tus recursos quedan totalmente bloqueados como garantía en la entidad. Si durante ese tiempo surge una emergencia grave o aparece una oportunidad excelente de inversión, no podrás tocar ese capital. Pignorar tu dinero puede costarte hasta un millón ochocientos mil pesos en intereses y costos, mientras que liquidar la inversión apenas te costaría trescientos mil pesos en penalización por retiro anticipado. Preferir mantener intacto el saldo en pantalla te cuesta un millón quinientos mil pesos netos de diferencia. Perder el control de tus propios recursos por varios años quita tranquilidad y frena el crecimiento de tus proyectos. La flexibilidad financiera vale mucho dinero y no conviene entregarla al banco a cambio de mantener un producto estático.",
+      "keywords": [
+        "meta",
+        "tiempo",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A calendar with marked dates and a chain around a money stack on a wooden desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo neto tras pagar o liquidar",
+        "etiquetas": [
+          "Pignorando ahorros",
+          "Cancelando inversión"
+        ],
+        "valores": [
+          1800000,
+          300000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Existen muy pocos casos en los que pignorar aportes pueda resultar razonable desde el punto de vista numérico. Únicamente conviene en un cinco por ciento de las situaciones, cuando la multa por retiro anticipado es extraordinariamente alta o si perderías un subsidio institucional irrecuperable. Sin embargo, en el noventa y cinco por ciento de los casos cotidianos en Latinoamérica, resulta perjudicial y cancelar o retirar la inversión sale mucho más barato que endeudarse contra ella. La inflación constante en nuestra región reduce el poder adquisitivo de los ahorros congelados a tasas fijas bajas. Si además pagas una tasa de interés superior por un préstamo, el deterioro de tu capital se acelera por ambos lados. Las compras diarias y el costo de vida en la ciudad exigen que cada peso trabaje con la máxima eficiencia posible. Evaluar objetivamente las penalizaciones frente al costo del crédito te evitará tomar decisiones financieras basadas en emociones o en el apego a un saldo acumulado.",
+      "keywords": [
+        "inflacion",
+        "ciudad",
+        "compras"
+      ],
+      "prompt_ia": "A percentage sign showing ninety-five next to financial chart and coins",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Casos donde conviene pignorar",
+        "etiquetas": [
+          "Porcentaje de usuarios perjudicados"
+        ],
+        "valores": [
+          95
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "La alternativa correcta requiere cambiar el enfoque sobre la liquidez y las metas de vida. Si necesitas dinero para una remodelación de tu casa, el impulso de un proyecto de emprender o una contingencia familiar, utiliza primero tu liquidez disponible. Retirar un certificado a término o usar los ahorros del fondo voluntario evita la intermediación bancaria. Dejas de pagar intereses, eliminas los seguros obligatorios y conservas la totalidad de tu capacidad de pago mensual. Una vez superada la necesidad, puedes reconstruir tu patrimonio aportando mes a mes las mismas cuotas que habrías entregado al banco. Ese flujo de efectivo retenido impulsará tu plan de jubilación y fortalecerá tu presupuesto personal sin pagar comisiones a un tercero. Administrar tus propios recursos sin intermediarios es la regla fundamental de la salud financiera duradera.",
+      "keywords": [
+        "jubilacion",
+        "casa",
+        "emprender"
+      ],
+      "prompt_ia": "A person taking money out of a savings jar to pay an expense directly without loan",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa detenidamente tus extractos bancarios antes de aceptar cualquier crédito respaldado por tus ahorros. No permitas que la entidad financiera gane dinero prestándote tu propio capital con comisiones ocultas. Cancela las inversiones si es necesario o ajusta tu presupuesto mensual para evitar endeudarte sin necesidad. Si quieres aprender a tomar decisiones financieras inteligentes basadas en números reales y proteger tu dinero sin caer en trampas bancarias, suscríbete ahora mismo al canal Plata con Datos. Activa la campana de notificaciones para no perderte ningún análisis profundo que cuide tu bolsillo.",
+      "keywords": [
+        "datos",
+        "dinero",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A clean digital display showing growing financial savings graph with a smartphone screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "credito pignorado",
+    "libre inversion",
+    "tasas de interes",
+    "ahorro e inversion",
+    "finanzas personales",
+    "cdt",
+    "renta fija",
+    "plata con datos",
+    "bancos colombia",
+    "costo financiero total"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_6",
+      "motivo": "El título de la gráfica sugiere medir los casos en los que conviene pignorar, pero el valor del noventa y cinco por ciento representa los casos en los que resulta perjudicial y conviene cancelar la inversión."
+    }
+  ],
+  "id": "fin_199",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

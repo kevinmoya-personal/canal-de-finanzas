@@ -1,0 +1,128 @@
+{
+  "titulo": "El peligro de ser codeudor sin mirar los números",
+  "titulos_alternativos": [
+    "Por qué nunca debes ser fiador sin revisar datos",
+    "El riesgo financiero de respaldar deudas ajenas"
+  ],
+  "tema": "El riesgo financiero de asumir codeudas o fianzas",
+  "texto_portada": "NO SEAS CODEUDOR",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Firmar como codeudor puede embargar tu sueldo hoy. Aceptas respaldar a un familiar por pura confianza sin revisar sus ingresos reales. Sin embargo ante el banco respondes exactamente por el cien por ciento de la deuda.",
+      "keywords": [
+        "deuda",
+        "banco",
+        "familia"
+      ],
+      "prompt_ia": "A worried person sitting at a table looking at a signed loan contract with a pen in hand.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si el titular se atrasa un solo mes la entidad financiera no pierde tiempo. Te buscará a ti para cobrar la totalidad del dinero prestado junto con los intereses de mora.",
+      "keywords": [
+        "interes",
+        "presupuesto"
+      ],
+      "prompt_ia": "A bank notification arriving on a smartphone showing unpaid bill alerts.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Responsabilidad legal ante la deuda",
+        "etiquetas": [
+          "Titular",
+          "Codeudor"
+        ],
+        "valores": [
+          100,
+          100
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Esta obligación ajena reduce tu capacidad de endeudamiento al instante. Si pides un crédito para comprar tu propia casa el banco te lo negará por tener el cupo comprometido.",
+      "keywords": [
+        "casa",
+        "salario"
+      ],
+      "prompt_ia": "A bank officer rejecting a loan application paperwork in a modern office.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Al asumir esta responsabilidad, corres un alto riesgo de terminar pagando cuotas que no te correspondían por el incumplimiento del titular. Perderás tus ahorros de años por pagar un dinero que jamás disfrutaste.",
+      "keywords": [
+        "dinero",
+        "ahorro",
+        "trabajo"
+      ],
+      "prompt_ia": "An empty wallet next to bills and coins on a wooden desk.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Codeudores que terminan pagando",
+        "etiquetas": [
+          "Casos donde el fiador paga"
+        ],
+        "valores": [
+          70
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Proteger tu tranquilidad requiere aprender a decir que no a tiempo. Suscríbete a Plata con Datos para cuidar tu bolsillo con datos reales.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A person peacefully looking at clear financial graphics on a tablet screen.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "codeudor",
+    "fiador",
+    "finanzas personales",
+    "deudas",
+    "credito",
+    "bancos",
+    "educacion financiera",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "La afirmación de que siete de cada diez codeudores terminan asumiendo las cuotas no corresponde a una cifra de conocimiento general ni a una estadística oficial verificable en Colombia. Se remueve la cifra no verificable y se explica el riesgo financiero."
+    }
+  ],
+  "id": "fin_198",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

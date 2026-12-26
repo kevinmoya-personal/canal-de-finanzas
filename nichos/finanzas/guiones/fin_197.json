@@ -1,0 +1,124 @@
+{
+  "titulo": "El costo oculto de pedir transporte por aplicación",
+  "titulos_alternativos": [
+    "Tu dinero se esfuma en viajes de aplicación",
+    "El peligro de pedir transporte digital todos los días"
+  ],
+  "tema": "Impacto del transporte en plataformas digitales en las finanzas personales",
+  "texto_portada": "TRANSPORTE DIGITAL\nDEVORA TU PLATA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus viajes diarios en aplicación devoran tu salario. Crees que un trayecto de quince mil pesos no afecta tu bolsillo, pero la frecuencia destruye tus finanzas.",
+      "keywords": [
+        "celular",
+        "ciudad"
+      ],
+      "prompt_ia": "A person checking a rideshare application on their smartphone while standing on a busy city street corner at twilight",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Un trayecto sencillo de quince mil pesos parece inofensivo. Sin embargo, al usar el servicio de ida y vuelta durante veinte días laborables, el gasto suma seiscientos mil pesos al mes.",
+      "keywords": [
+        "presupuesto",
+        "calculadora"
+      ],
+      "prompt_ia": "A close up of a calculator next to bank notes and a budget planner on a wooden desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto mensual en transporte digital",
+        "etiquetas": [
+          "Un viaje",
+          "Mes completo"
+        ],
+        "valores": [
+          15000,
+          600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Las tarifas dinámicas y el cobro automático a tu tarjeta eliminan la sensación de dolor al gastar. Entregas tu plata sin darte cuenta hasta que revisas el extracto bancario.",
+      "keywords": [
+        "tarjeta",
+        "banco"
+      ],
+      "prompt_ia": "A credit card resting on top of a digital smartphone showing a transaction confirmation notification",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Seiscientos mil pesos equivalen a casi el cuarenta y seis por ciento de un salario mínimo. Es dinero real que pierdes cada mes por no planificar tus recorridos con anticipación.",
+      "keywords": [
+        "salario",
+        "dinero"
+      ],
+      "prompt_ia": "A professional sitting at a desk looking attentively at monthly expenses on a computer screen",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Impacto sobre el salario mínimo",
+        "etiquetas": [
+          "Porcentaje del salario"
+        ],
+        "valores": [
+          46
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Organiza tu tiempo para proteger tu presupuesto mensual. Síguenos en Plata con Datos para tomar el control de tus finanzas personales.",
+      "keywords": [
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A person looking out a high rise window at a city view feeling relaxed and in control of their day",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "transporte",
+    "presupuesto",
+    "gastos hormiga",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "Seiscientos mil pesos sobre un salario mínimo mensual en Colombia (un millón trescientos mil pesos en 2024) corresponde al cuarenta y seis coma quince por ciento, por lo que no equivale a casi el cuarenta por ciento sino a casi el cuarenta y seis por ciento."
+    }
+  ],
+  "id": "fin_197",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

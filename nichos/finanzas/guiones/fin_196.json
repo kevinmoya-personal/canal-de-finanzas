@@ -1,0 +1,121 @@
+{
+  "titulo": "Tu fondo de emergencia pierde valor en la cuenta corriente",
+  "titulos_alternativos": [
+    "El peligro invisible de guardar tu dinero en la cuenta corriente",
+    "Por qué no debes guardar el fondo de emergencia en el banco"
+  ],
+  "tema": "Deterioro del capital al mantener fondos de emergencia en cuentas corrientes sin rendimiento",
+  "texto_portada": "TU FONDO PIERDE VALOR",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu fondo de emergencia pierde poder de compra cada mes. Crees que tener la plata guardada en una cuenta corriente es seguro, pero la inflación devora su valor sin hacer ruido.",
+      "keywords": [
+        "dinero",
+        "banco",
+        "inflacion"
+      ],
+      "prompt_ia": "A piggy bank sitting inside a cold glass safe, symbolizing trapped money",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si dejas cinco millones de pesos congelados durante un año, el saldo en la pantalla sigue siendo el mismo. Sin embargo, con una inflación del diez por ciento, tu dinero ahora solo compra lo equivalente a cuatro millones quinientos mil pesos.",
+      "keywords": [
+        "presupuesto",
+        "monedas"
+      ],
+      "prompt_ia": "Paper currency gradually dissolving into fine dust on a wooden table",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Poder de compra en un año",
+        "etiquetas": [
+          "Enero",
+          "Diciembre"
+        ],
+        "valores": [
+          5000000,
+          4500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Para una emergencia necesitas liquidez inmediata, pero eso no significa dejar tu dinero con cero rendimiento. Existen opciones de bajo riesgo con disponibilidad rápida que detienen esta pérdida silenciosa de patrimonio.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A smartphone displaying a growing financial chart next to coffee",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Con una inflación promedio del cinco por ciento anual, en tres años ese mismo capital habrá perdido cerca de setecientos mil pesos en capacidad real de pago. Guardar sin rentabilidad no es ahorrar, es perder lentamente.",
+      "keywords": [
+        "calculadora",
+        "datos"
+      ],
+      "prompt_ia": "A clean desk with an active calculator and financial documents showing losses",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa hoy mismo dónde tienes guardado tu colchón financiero y ponlo a trabajar. Síguenos en Plata con Datos para defender el valor de tus ahorros.",
+      "keywords": [
+        "meta",
+        "inversion"
+      ],
+      "prompt_ia": "A glowing digital shield protecting gold coins from melting away",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "fondo de emergencia",
+    "inflacion",
+    "cuenta corriente",
+    "educacion financiera"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "La cifra depende de la tasa de inflación durante esos tres años y esta no se declara en el texto. Con una inflación de largo plazo realista para Colombia, cercana al cinco por ciento anual, la pérdida de poder adquisitivo acumulada en tres años es de aproximadamente setecientos mil pesos y no de un millón."
+    }
+  ],
+  "id": "fin_196",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
