@@ -1,0 +1,126 @@
+{
+  "titulo": "El costo oculto de mudarte de casa con frecuencia",
+  "titulos_alternativos": [
+    "Cuánto dinero pierdes al cambiar de arriendo seguido",
+    "El gasto invisible que destruye tu presupuesto al mudarte"
+  ],
+  "tema": "El costo financiero oculto de las mudanzas frecuentes",
+  "texto_portada": "MUDARTE TE EMPOBRECE",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Mudarte cada año destruye tus ahorros silenciosamente. Crees que cambiar de arriendo solo implica ajustar la cuota mensual. Sin embargo, los gastos de trasteo desajustan tu presupuesto de inmediato.",
+      "keywords": [
+        "casa",
+        "presupuesto"
+      ],
+      "prompt_ia": "A stressed person looking at cardboard moving boxes inside an apartment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Pagar el flete del trasteo consume cerca de cuatrocientos mil pesos. Suma a eso las cortinas nuevas, la pintura y las instalaciones. Esos detalles suman un millón de pesos extra.",
+      "keywords": [
+        "compras",
+        "ciudad"
+      ],
+      "prompt_ia": "A moving truck parked outside an apartment building with workers loading furniture",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gastos iniciales de trasteo",
+        "etiquetas": [
+          "Flete de camión",
+          "Adecuaciones y pintura"
+        ],
+        "valores": [
+          400000,
+          1000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Los trámites y pólizas de arrendamiento consumen tus recursos sin retorno. Pagas estudios de documentos y fianzas que no recuperas al finalizar el contrato. Es un dinero gastado que podrías estar invirtiendo.",
+      "keywords": [
+        "dinero",
+        "banco"
+      ],
+      "prompt_ia": "A hand holding a stack of paper currency near a contract document",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Sumar fletes, arreglos y trámites deja una fuga de tres millones de pesos por mudanza. Cambiar de casa tres veces te cuesta nueve millones de pesos perdidos.",
+      "keywords": [
+        "calculadora",
+        "monedas"
+      ],
+      "prompt_ia": "A financial calculator next to coins and paper notes showing budget loss",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Costo de tres mudanzas",
+        "etiquetas": [
+          "Fuga acumulada de capital"
+        ],
+        "valores": [
+          9000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Planifica tus contratos para quedarte más tiempo en un mismo hogar. Protege tu patrimonio y suscríbete a Plata con Datos para cuidar tu dinero.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A relaxed person enjoying a cozy living room with house keys on a wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "mudanza",
+    "arriendo",
+    "ahorro",
+    "presupuesto",
+    "colombia",
+    "gastos ocultos",
+    "trasteo"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "En Colombia, el artículo 16 de la Ley 820 de 2003 prohíbe explícitamente exigir depósitos en dinero para contratos de arrendamiento de vivienda urbana. En su lugar, los arrendatarios asumen costos de estudio de documentos o pólizas de fianza."
+    }
+  ],
+  "id": "fin_202",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

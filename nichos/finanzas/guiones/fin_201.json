@@ -1,0 +1,120 @@
+{
+  "titulo": "El costo oculto de los festivos para independientes",
+  "titulos_alternativos": [
+    "Por qué los festivos reducen tu dinero mensual",
+    "El peligro de los días festivos en tus ingresos"
+  ],
+  "tema": "Impacto de los días festivos en los ingresos de trabajadores independientes",
+  "texto_portada": "FESTIVOS TE\nQUITAN PLATA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Los días festivos recortan tu ingreso sin avisarte. Mientras un empleado recibe su sueldo completo, si trabajas por tu cuenta pierdes cada jornada no laborada.",
+      "keywords": [
+        "trabajo",
+        "salario"
+      ],
+      "prompt_ia": "A worried freelancer looking at a calendar with marked holiday dates and a light wallet on a wooden desk.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Un mes ordinario tiene veintidós días hábiles para producir y cobrar. Sin embargo, en meses con tres puentes, tus días de trabajo efectivo caen a diecinueve.",
+      "keywords": [
+        "tiempo",
+        "calculadora"
+      ],
+      "prompt_ia": "Close up of a calculator and a desk calendar showing fewer working days highlighted.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Días hábiles al mes",
+        "etiquetas": [
+          "Mes normal",
+          "Mes festivo"
+        ],
+        "valores": [
+          22,
+          19
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Esta reducción representa una caída del catorce por ciento en tus ingresos de ese mes. Mientras tus entradas bajan, tu arriendo y mercado cuestan exactamente lo mismo.",
+      "keywords": [
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A person checking household bills and receipts with a concerned expression at home.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida en mes festivo",
+        "etiquetas": [
+          "Caída de ingresos"
+        ],
+        "valores": [
+          14
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para corregir este desbalance, calcula tu tarifa diaria dividiendo tu meta anual entre doscientos treinta días y no entre doscientos sesenta. Así cubres todos los descansos.",
+      "keywords": [
+        "emprender",
+        "meta"
+      ],
+      "prompt_ia": "A freelancer happily writing financial goals and numbers on a notepad in a bright office.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Recupera el valor de tu tiempo antes del próximo lunes festivo. Sigue a Plata con Datos para tomar decisiones financieras con números reales.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A happy independent worker relaxing with a laptop in a modern coffee shop.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "independientes",
+    "freelance",
+    "dias festivos",
+    "presupuesto",
+    "ahorro",
+    "ingresos"
+  ],
+  "verificacion": [],
+  "id": "fin_201",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

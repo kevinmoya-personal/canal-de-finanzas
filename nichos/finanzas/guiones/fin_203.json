@@ -1,0 +1,219 @@
+{
+  "titulo": "El gasto invisible que destruye tu presupuesto de hogar",
+  "titulos_alternativos": [
+    "La trampa de los electrodomésticos que nadie te explica",
+    "Cuanto cuesta realmente mantener tu casa equipada cada mes"
+  ],
+  "tema": "El costo oculto de la depreciacion acumulada de electrodomesticos dentro del presupuesto de mantenimiento del hogar",
+  "texto_portada": "GASTO INVISIBLE\nEN CASA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus electrodomesticos van a fallar casi al mismo tiempo. Parece una coincidencia malvada pero es pura matematica. Cuando te mudas o equipas tu hogar por primera vez compras la lavadora la nevera y el televisor en la misma epoca. Estos aparatos tienen una vida util similar que suele rondar entre los siete y diez anos. Durante todo ese tiempo crees que tu casa no te cuesta nada extra mas alla de los servicios publicos. Sin embargo cada dia que pasa esos aparatos pierden valor y se desgastan de forma silenciosa. El dia menos pensado la nevera deja de enfriar la lavadora se frena y el microondas saca chispas en la misma semana. Tu presupuesto recibe un golpe demoledor de varios millones de pesos porque nunca calculaste la depreciacion de las cosas que usas todos los dias.",
+      "keywords": [
+        "casa",
+        "estres",
+        "presupuesto"
+      ],
+      "prompt_ia": "A modern home living room with a broken refrigerator and washing machine showing warning lights, stressful atmosphere",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La depreciacion no es un concepto exclusivo de las empresas ni de los contadores. En tu casa la depreciacion es la perdida de valor y de vida util de cada aparato que compraste. Si compras una nevera por tres millones de pesos y sabes que durara diez anos significa que cada ano pierdes trescientos mil pesos de ese activo. Si divides esa cifra entre doce meses descubres que esa nevera te cuesta veinticinco mil pesos cada mes solo por existir y funcionar. La mayoría de familias no incluye este valor en su presupuesto mensual. Tratan la compra de un electrodomestico como un gasto unico que ya quedo en el pasado. El problema es que al no guardar esos veinticinco mil pesos mensuales el dinero para la sustitucion simplemente no existira cuando el aparato cumpla su ciclo.",
+      "keywords": [
+        "calculadora",
+        "dinero",
+        "casa"
+      ],
+      "prompt_ia": "A close up of a clean modern refrigerator with transparent breakdown elements showing financial cost overlay",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo mensual por uso de electrodomesticos",
+        "etiquetas": [
+          "Nevera",
+          "Lavadora",
+          "Televisor"
+        ],
+        "valores": [
+          25000,
+          20000,
+          15000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Sumar el desgaste de todos los equipos del hogar revela una cifra alarmante. Una casa promedio tiene nevera lavadora estufa televisor calentador y computador. Si sumas el costo de reposicion de todos esos elementos puedes estar hablando de diez o doce millones de pesos. Dividido entre una vida util promedio de ocho anos necesitas guardar cerca de ciento veinticinco mil pesos cada mes solo para mantener la casa equipada. Cuando no provisionas esta plata el desgaste se acumula en la sombra. Crees que tu presupuesto esta equilibrado porque cubres los gastos corrientes pero en realidad te estas endeudando con el futuro de tu propia casa. El desgaste acumulado es un cheque a fecha que tarde o temprano tendras que pagar.",
+      "keywords": [
+        "presupuesto",
+        "monedas",
+        "datos"
+      ],
+      "prompt_ia": "Piggy bank beside standard household electronic appliances in a warm home environment",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Provision mensual necesaria para reposicion",
+        "etiquetas": [
+          "Reserva mensual requerida"
+        ],
+        "valores": [
+          125000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "El verdadero peligro de ignorar la depreciación es el uso de la tarjeta de crédito ante las emergencias. Cuando la lavadora se daña de un día para otro no puedes esperar tres meses para juntar el dinero. Sin un fondo de reposición la salida más rápida es tarjetear la compra a veinticuatro cuotas con una tasa del dos coma cinco por ciento mensual. Un equipo que costaba dos millones de pesos termina costando cerca de dos millones setecientos mil pesos debido a los intereses de la deuda. Además el cobro por un técnico de urgencia en fin de semana suele ser hasta un cincuenta por ciento más caro que una revisión programada. La falta de planeación convierte un desgaste natural e inevitable en una crisis financiera cargada de intereses altos y estrés familiar.",
+      "keywords": [
+        "tarjeta",
+        "deuda",
+        "estres"
+      ],
+      "prompt_ia": "A credit card lying on top of a broken appliance with financial charts showing interest rate growth",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo total de reposicion por financiamiento",
+        "etiquetas": [
+          "Pago de contado",
+          "Credito a 24 cuotas"
+        ],
+        "valores": [
+          2000000,
+          2700000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Existe una regla financiera fundamental para saber cuando reparar o cuando cambiar un electrodomestico. Si el costo de la reparacion supera el cincuenta por ciento del valor de un equipo nuevo no vale la pena arreglarlo. Del mismo modo si el aparato ya cumplio mas del setenta por ciento de su vida util estimada reparar una pieza solo pospondra el fallo de otra parte mecanica. Gastar trescientos mil pesos en reparar un motor viejo es botan dinero a la basura si la tarjeta electronica fallara tres meses despues. Evaluar objetivamente el ciclo de vida de tus cosas te evita caer en el pozo sin fondo de las reparaciones constantes que se comen tu salario sin solucionar el problema de fondo.",
+      "keywords": [
+        "ahorro",
+        "compras",
+        "calculadora"
+      ],
+      "prompt_ia": "A technician repairing an old washing machine with financial warning signs overlaid",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "El costo de un equipo viejo no solo esta en su posible ruptura sino en lo que consume cada mes. Un electrodomestico con mas de diez anos de uso puede consumir hasta un cuarenta por ciento mas de energia electrica que un modelo moderno con eficiencia eficiente. Una nevera antigua con los empaques desgastados y el compresor fatigado trabaja el doble de tiempo para enfriar lo mismo. Eso se traduce en un sobrecosto directo en tu recibo de luz mes a mes. Muchas veces mantener un aparato viejo por ahorrarte el costo de la sustitucion te sale mas caro a traves de las facturas mensuales de energia de lo que te costaria financiar un cambio planeado.",
+      "keywords": [
+        "inflacion",
+        "casa",
+        "datos"
+      ],
+      "prompt_ia": "An old refrigerator glowing red showing energy inefficiency and high electricity consumption",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Aumento en consumo energetico por vejez",
+        "etiquetas": [
+          "Consumo extra en aparatos viejos"
+        ],
+        "valores": [
+          40
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "La solucion no es dejar de comprar electrodomesticos sino crear una subcuenta de mantenimiento y reposicion dentro de tu presupuesto. No necesitas complicarte con formulas contables complejas. Revisa la fecha de compra de tus aparatos mas grandes y asigna una vida estimada de ocho anos a cada uno. Toma el precio actual de mercado de esos equipos y divide esa suma entre noventa y seis meses. Ese resultado es la cuota fija mensual que debes transferir a una cuenta de ahorro de alto rendimiento. De este modo cuando un aparato cumpla su ciclo el dinero para comprar su reemplazo estara disponible en efectivo sin tocar tu fondo de emergencia principal.",
+      "keywords": [
+        "banco",
+        "inversion",
+        "ahorro"
+      ],
+      "prompt_ia": "A smartphone screen displaying a digital bank savings account dedicated to home maintenance",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Tener el dinero ahorrado previamente te da un poder de negociacion imbatible en el mercado. Cuando compras de afan porque la nevera se dano te ves obligado a pagar el precio de lista en la tienda mas cercana. En cambio si planeas el reemplazo con seis meses de anticipacion puedes esperar los dias de ofertas especiales o aprovechar descuentos por pago en efectivo. Comprar con liquidez te permite ahorrar entre un quince y un veinticinco por ciento sobre el valor normal del mercado. El mantenimiento preventivo y el reemplazo programado no son un gasto mas sino una estrategia deliberada para proteger tu patrimonio y evitar que las crisis domesticas destruyan tus metas financieras.",
+      "keywords": [
+        "compras",
+        "tranquilidad",
+        "meta"
+      ],
+      "prompt_ia": "A happy family shopping for home appliances calmly with price tags showing discounts",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Ahorro al comprar con liquidez planeada",
+        "etiquetas": [
+          "Compra de emergencia",
+          "Compra con liquidez"
+        ],
+        "valores": [
+          3000000,
+          2400000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Los electrodomesticos no duran para siempre y pretender lo contrario le cuesta muy caro a tu bolsillo. Suma hoy el valor de tus equipos calcula su desgaste mensual y empieza a guardar esa cuota en tu presupuesto. Tu tranquilidad del futuro depende de los datos que analices hoy. Si quieres aprender a gestionar la plata de tu hogar con numeros reales y sin rodeos suscribete a Plata con Datos y activa la campana de notificaciones.",
+      "keywords": [
+        "tranquilidad",
+        "datos",
+        "salario"
+      ],
+      "prompt_ia": "A serene home interior with modern well maintained appliances and financial balance graphics",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "mantenimiento del hogar",
+    "ahorro domestico",
+    "depreciacion electrodomesticos",
+    "presupuesto familiar",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "Con una tasa de interés realista de tarjeta de crédito en Colombia (alrededor del dos coma cinco por ciento mensual, cercana al límite de usura), financiar dos millones de pesos a veinticuatro cuotas genera un total a pagar de aproximadamente dos millones setecientos mil pesos. La cifra de tres millones quinientos mil pesos requeriría una tasa mensual superior al cinco por ciento, lo cual supera por completo el tope legal."
+    }
+  ],
+  "id": "fin_203",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

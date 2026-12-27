@@ -1,0 +1,120 @@
+{
+  "titulo": "El peligro invisible de pagar sin contacto con tu tarjeta",
+  "titulos_alternativos": [
+    "¿Por qué gastas más dinero al pagar sin contacto?",
+    "El truco psicológico que vacía tu cuenta al pagar"
+  ],
+  "tema": "Impacto del pago sin contacto en el consumo inconsciente",
+  "texto_portada": "PAGAR SIN\nCONTACTO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Pagar con un toque anestesia el dolor de gastar. Ves desaparecer miles de pesos en segundos sin tocar un solo billete.",
+      "keywords": [
+        "tarjeta",
+        "dinero"
+      ],
+      "prompt_ia": "Close up of a hand holding a credit card tapping a payment terminal in a store, dynamic lighting",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Cuando entregas billetes físicos, tu cerebro registra una pérdida real. Al acercar la tarjeta, esa fricción desaparece. Estudios de consumo demuestran que gastas hasta un treinta por ciento más al usar pagos digitales sin contacto.",
+      "keywords": [
+        "banco",
+        "compras"
+      ],
+      "prompt_ia": "Split screen comparing hands holding physical paper bills vs a person tapping a smartphone to pay",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto promedio por compra",
+        "etiquetas": [
+          "Efectivo",
+          "Sin contacto"
+        ],
+        "valores": [
+          100,
+          130
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Un café por la mañana y un antojo por la tarde parecen insignificantes. Sin embargo, al no contar los billetes en tu billetera, pierdes la noción de tu saldo y rompes tu presupuesto mensual.",
+      "keywords": [
+        "celular",
+        "presupuesto"
+      ],
+      "prompt_ia": "A person looking thoughtful while buying coffee at a cafe counter, warm mood",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "La solución no es abandonar la tecnología, sino poner barreras al impulso. Definir un tope semanal en efectivo para tus pequeños gustos detiene el consumo automático inmediatamente.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A clean desk with organized paper money in envelopes labeled for weekly expenses",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Aumento del gasto inconsciente",
+        "etiquetas": [
+          "Incremento sin contacto"
+        ],
+        "valores": [
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "El control de tu plata empieza cuando sientes cada pago. Síguenos en Plata con Datos para defender tu bolsillo hoy mismo.",
+      "keywords": [
+        "datos",
+        "salario"
+      ],
+      "prompt_ia": "A confident person looking at financial charts on a modern tablet screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "pago sin contacto",
+    "ahorro",
+    "tarjeta de credito",
+    "gastos hormiga",
+    "psicologia del dinero",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_200",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
