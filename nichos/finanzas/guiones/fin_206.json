@@ -1,0 +1,126 @@
+{
+  "titulo": "El costo oculto de pedir comida por aplicación",
+  "titulos_alternativos": [
+    "Cuanta plata pierdes por no planificar tu mercado",
+    "Comida a domicilio versus mercado semanal"
+  ],
+  "tema": "El impacto presupuestal de la comida a domicilio impulsiva comparado con la planificación semanal de compras.",
+  "texto_portada": "DOMICILIOS VS MERCADO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus pedidos de comida por aplicación devoran tu sueldo. Crees que un antojo de treinta mil pesos no afecta nada. Sin embargo, ese hábito oculta una fuga gigante de plata.",
+      "keywords": [
+        "celular",
+        "compras"
+      ],
+      "prompt_ia": "A person looking shocked at a food delivery receipt on their smartphone in a modern kitchen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Cada pedido incluye domilicio, propina y recargo de servicio. Un almuerzo de veinte mil pesos termina costando treinta y cinco mil en la pantalla. Si pides doce veces al mes, gastas cuatrocientos veinte mil pesos.",
+      "keywords": [
+        "tarjeta",
+        "dinero"
+      ],
+      "prompt_ia": "Close up of credit card payment screen showing food delivery order details",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo de una comida",
+        "etiquetas": [
+          "En local",
+          "Por aplicación"
+        ],
+        "valores": [
+          20000,
+          35000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Hacer una lista de mercado semanal cambia las reglas. Con esos mismos cuatrocientos veinte mil pesos preparas comida saludable para casi tres semanas. El secreto está en comprar únicamente lo planificado.",
+      "keywords": [
+        "presupuesto",
+        "salario"
+      ],
+      "prompt_ia": "A well organized refrigerator full of fresh groceries and meal prep containers",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Al cocinar en casa reduces tu gasto de alimentación a la mitad. Ese pequeño ajuste recupera dos millones quinientos veinte mil pesos al año. Con ese dinero pagas deudas o construyes tu tranquilidad.",
+      "keywords": [
+        "ahorro",
+        "deuda",
+        "tranquilidad"
+      ],
+      "prompt_ia": "Piggy bank beside healthy meal prep boxes on a clean wooden table",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ahorro potencial anual",
+        "etiquetas": [
+          "Pesos recuperados al año"
+        ],
+        "valores": [
+          2520000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Usa las aplicaciones de domicilios como un gusto ocasional y no como rutina. Organiza tu mercado con datos reales y protege tu bolsillo. Suscríbete para dominar tu dinero.",
+      "keywords": [
+        "datos",
+        "meta"
+      ],
+      "prompt_ia": "Happy young adult reviewing budget planner and groceries list thoughtfully",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "domicilios",
+    "presupuesto",
+    "comida",
+    "mercado",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_3",
+      "motivo": "Al reducir a la mitad el gasto mensual de cuatrocientos veinte mil pesos, el ahorro mensual es de doscientos diez mil pesos, lo que equivale a dos millones quinientos veinte mil pesos al año. El valor en la gráfica marcaba dos millones y no coincidía con el cálculo exacto."
+    }
+  ],
+  "id": "fin_206",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

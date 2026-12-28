@@ -1,0 +1,120 @@
+{
+  "titulo": "El peligro de pagar la cuota inicial con avances de tarjeta",
+  "titulos_alternativos": [
+    "No financies la cuota inicial de tu casa con tarjeta",
+    "El costoso error de usar tarjeta para comprar tu casa"
+  ],
+  "tema": "El alto costo financiero de usar avances de tarjeta de crédito para la cuota inicial de una vivienda.",
+  "texto_portada": "ERROR EN LA\nCUOTA INICIAL",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Usar la tarjeta para tu inicial destruye tu bolsillo. Crees que completas la plata para tu casa, pero entras en una trampa financiera.",
+      "keywords": [
+        "tarjeta",
+        "casa"
+      ],
+      "prompt_ia": "A worried young adult holding a plastic credit card while pointing at a model house on a wooden desk.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Los avances con tarjeta cobran las tasas de interés más altas del mercado, bordeando el treinta por ciento anual. Además, el banco calcula cobros desde el primer día sin periodo de gracia.",
+      "keywords": [
+        "banco",
+        "interes"
+      ],
+      "prompt_ia": "A bank teller machine showing glowing high interest percentage icons floating in mid air.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si pides cinco millones de pesos para completar tu cuota inicial a tres años, con una tasa del treinta por ciento anual, terminarás devolviendo cerca de siete millones trescientos mil pesos. Ese dinero extra aplasta tu presupuesto mensual.",
+      "keywords": [
+        "calculadora",
+        "deuda"
+      ],
+      "prompt_ia": "A person writing down financial calculations on paper next to a calculator with stacks of bills.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo total del avance",
+        "etiquetas": [
+          "Monto pedido",
+          "Total a pagar"
+        ],
+        "valores": [
+          5000000,
+          7300000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Al acumular la cuota de la tarjeta con el crédito hipotecario, comprometes más del cincuenta por ciento de tu salario. El margen de error desaparece y la vivienda queda en riesgo.",
+      "keywords": [
+        "salario",
+        "presupuesto"
+      ],
+      "prompt_ia": "A stressed person reviewing two monthly bills side by side at a kitchen table.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "La cuota inicial se construye con ahorro previo, no con deuda cara. Suscríbete a Plata con Datos para tomar decisiones financieras con números reales.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A happy person placing coins in a piggy bank next to house keys.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "credito hipotecario",
+    "tarjetas de credito",
+    "cuota inicial",
+    "ahorro",
+    "comprar casa"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "La cifra total pagada es incorrecta para una tasa realista del treinta por ciento anual. Para un préstamo de cinco millones de pesos a tres años, la suma devuelta es de aproximadamente siete millones trescientos mil pesos, no más de ocho millones y medio (lo que requeriría una tasa superior al cuarenta y cinco por ciento anual, por encima del límite de usura)."
+    }
+  ],
+  "id": "fin_204",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

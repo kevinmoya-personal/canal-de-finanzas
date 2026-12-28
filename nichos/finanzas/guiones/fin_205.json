@@ -1,0 +1,128 @@
+{
+  "titulo": "Tu fondo de emergencia perdió su valor real",
+  "titulos_alternativos": [
+    "Por qué tu fondo de emergencia ya no alcanza",
+    "El error al guardar tu fondo de emergencia"
+  ],
+  "tema": "El descalce financiero al no ajustar la meta del fondo de emergencia con la inflación acumulada anual.",
+  "texto_portada": "TU AHORRO\nYA NO ALCANZA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu fondo de emergencia ya no te cubre. Guardaste tres millones de pesos hace dos años buscando tres meses de tranquilidad. Hoy la inflación acumulada redujo esa plata a dos meses y medio de gastos reales.",
+      "keywords": [
+        "ahorro",
+        "inflacion",
+        "estres"
+      ],
+      "prompt_ia": "A person looking worried while opening a small savings jar with money inside",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El costo de vida sube cada año silenciosamente. Tu arriendo, el mercado y los servicios pasaron de costar un millón de pesos a un millón doscientos mil pesos. Tu meta se quedó congelada en el pasado.",
+      "keywords": [
+        "casa",
+        "compras",
+        "presupuesto"
+      ],
+      "prompt_ia": "A shopping cart with grocery items next to a price chart",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Gasto mensual necesario",
+        "etiquetas": [
+          "Hace dos años",
+          "Hoy"
+        ],
+        "valores": [
+          1000000,
+          1200000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Al enfrentar una emergencia descubres el problema. Creías tener cobertura completa para tres meses. En realidad, por culpa del aumento de precios, la plata solo te alcanza para dos meses y medio.",
+      "keywords": [
+        "dinero",
+        "calculadora",
+        "trabajo"
+      ],
+      "prompt_ia": "A person holding a calculator and reviewing bills on a wooden desk",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Cobertura real actual",
+        "etiquetas": [
+          "Meses de protección"
+        ],
+        "valores": [
+          2.5
+        ],
+        "prefijo": "",
+        "sufijo": " meses"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Recuperar tu seguridad es muy sencillo. Revisa tu presupuesto real al final del año y multiplica esa nueva cifra por tres. Ajusta la meta poco a poco para proteger tu futuro.",
+      "keywords": [
+        "meta",
+        "familia",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person writing down financial goals on a notebook with a pen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Actualiza tu colchón financiero antes de necesitarlo. Suscríbete a Plata con Datos para tomar el control de tu bolsillo con números claros.",
+      "keywords": [
+        "datos",
+        "banco"
+      ],
+      "prompt_ia": "A person locking a small financial safe box with confidence",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "fondo de emergencia",
+    "inflacion",
+    "ahorro",
+    "finanzas personales",
+    "presupuesto",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "La cifra dada es incorrecta. Si se guardaron tres millones para cubrir tres meses de gastos (un millón mensual) y los gastos subieron a un millón doscientos mil pesos, los tres millones alcanzan para dos meses y medio, no menos de dos meses."
+    }
+  ],
+  "id": "fin_205",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

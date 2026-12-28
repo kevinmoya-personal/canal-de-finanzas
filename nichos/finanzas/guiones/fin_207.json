@@ -1,0 +1,210 @@
+{
+  "titulo": "Por qué tu sueldo baja al salir de vacaciones",
+  "titulos_alternativos": [
+    "El impacto real de las vacaciones en tu recibo de nómina",
+    "El engaño del anticipo de vacaciones en tu sueldo"
+  ],
+  "tema": "Finanzas personales / Nómina y Vacaciones",
+  "texto_portada": "VACACIONES QUE\nTE EMPOBRECEN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu próximo cheque de nómina bajará tras salir de vacaciones. Parece una equivocación de la empresa, pero es pura matemática laboral. Miles de empleados en Latinoamérica celebran el inicio de su descanso sin saber que la liquidación del mes siguiente vendrá golpeada. Al regresar al trabajo, descubren que el dinero depositado en su cuenta bancaria es mucho menor al sueldo habitual. Este fenómeno no ocurre por un error del contador ni por un cobro injustificado. Sucede porque el cálculo de las vacaciones cambia las reglas con las que se construye tu pago quincenal o mensual. Si no entiendes cómo funciona este ajuste, terminarás utilizando tarjetas de crédito para cubrir tus gastos básicos al volver de tu viaje. Hoy en Plata con Datos vamos a desarmar peso a peso tu recibo de nómina para que entiendas exactamente adónde fue a parar tu dinero y cómo proteger tu bolsillo.",
+      "keywords": [
+        "salario",
+        "presupuesto",
+        "datos"
+      ],
+      "prompt_ia": "A shocked employee looking at a surprisingly low payroll receipt on a desk in a modern office",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El primer recorte inmediato ocurre en el subsidio o auxilio de transporte. La ley establece que este beneficio se paga exclusivamente para cubrir los desplazamientos físicos desde tu vivienda hasta tu lugar de trabajo. Por lo tanto, durante los días en que estás disfrutando de tus vacaciones, la empresa no tiene la obligación legal de girarte ese valor. Si tu auxilio de transporte mensual equivale a ciento sesenta y dos mil pesos y te ausentas durante quince días, perderás automáticamente la mitad de ese monto. Es decir, ochenta y un mil pesos menos en tu recibo. Aunque parece una cifra pequeña a simple vista, para un trabajador que percibe el salario mínimo representa una disminución directa en su flujo de caja. Al restar este subsidio, el total devengado se reduce desde el primer momento, distorsionando el valor final que esperas recibir en tu cuenta.",
+      "keywords": [
+        "trabajo",
+        "dinero",
+        "calculadora"
+      ],
+      "prompt_ia": "A public bus moving on a city street representing commuting expenses and transport allowances",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Auxilio de transporte mensual",
+        "etiquetas": [
+          "Mes trabajado",
+          "Mes con descanso"
+        ],
+        "valores": [
+          162000,
+          81000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El verdadero golpe psicológico proviene del adelanto de dinero antes de salir. Muchas empresas pagan el valor correspondiente a los días de descanso justo el día anterior a que comiences tu periodo de vacaciones. Si sales a descansar quince días, te entregan por anticipado el sueldo de esas dos semanas. En ese instante sientes que tu cuenta bancaria está más llena que nunca y te das el permiso de gastar ese dinero durante tu viaje. Sin embargo, cuando llega la fecha de cobro habitual a fin de mes, la empresa ya te adelantó esa mitad. Por lo tanto, el depósito del pago quincenal será de cero pesos o únicamente cubrirá los pocos días trabajados del periodo. Creíste que habías recibido un bono extra, pero en realidad estabas consumiendo tu salario futuro antes de tiempo.",
+      "keywords": [
+        "banco",
+        "compras",
+        "estres"
+      ],
+      "prompt_ia": "A person looking anxiously at an ATM screen showing a zero balance after returning from holiday",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Las horas extras y los recargos nocturnos desaparecen por completo de tu liquidación. Si en tu rutina laboral sueles hacer turnos de noche, trabajar domingos o hacer horas adicionales, esos ingresos variables complementan tu sueldo cada mes. No obstante, las vacaciones pagadas se calculan sobre el salario básico acordado en tu contrato de trabajo, a menos que se saque un promedio del último año según la legislación local. Si tenías un ingreso habitual por recargos nocturnos de trescientos mil pesos al mes, ese monto se esfuma durante tu descanso. Tu base de pago vuelve al piso mínimo contratado. Esta diferencia genera una brecha considerable en tu presupuesto mensual. Mucha gente olvida ajustar sus expectativas y gasta suponiendo que volverá a cobrar el mismo monto promedio de siempre.",
+      "keywords": [
+        "salario",
+        "tiempo",
+        "deuda"
+      ],
+      "prompt_ia": "An empty night office shift desk with a clock showing late hours",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Recargos perdidos en vacaciones",
+        "etiquetas": [
+          "Ingreso por recargos no percibido"
+        ],
+        "valores": [
+          300000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Los descuentos por salud y pensión no se detienen mientras descansas en la playa. La seguridad social es obligatoria y se sigue calculando sobre la base del salario que devengas durante tus vacaciones. En varios países de la región, al empleado se le descuenta un cuatro por ciento para salud y otro cuatro por ciento para pensión. Si tu salario básico es de dos millones de pesos, el descuento total por aportes obligatorios suma ciento sesenta mil pesos en el mes. Este valor se resta de forma impecable tanto de los días trabajados como de los días de descanso. El problema ocurre cuando el empleado recibe el adelanto de vacaciones sin fijarse en si los descuentos de seguridad social ya fueron aplicados o si se cobrarán en la siguiente quincena. Si el cobro se acumula en la quincena de regreso, el dinero que llega a tu mano se reduce todavía más.",
+      "keywords": [
+        "datos",
+        "presupuesto",
+        "monedas"
+      ],
+      "prompt_ia": "A clean official payroll document showing detailed social security tax deductions",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "La acumulación de días hábiles crea un desbalance en el calendario de pagos. Las vacaciones legales corresponden habitualmente a quince días hábiles de descanso. En la práctica, al contar sábados, domingos y festivos, tu ausencia de la empresa se extiende durante casi tres semanas completas. Durante ese periodo de tiempo continuas consumiendo servicios en tu hogar, pagando arriendo y comprando alimentos. Sin embargo, la distribución del pago por días calendario frente a días hábiles suele confundir a los trabajadores al leer el desprendible de nómina. En la nómina verás desglosados los días laborados y los días disfrutados con tarifas diarias iguales, pero el desfase entre la fecha de pago y las semanas reales fuera de la oficina suele generar un bache de liquidez severo durante el segundo mes tras tu retorno.",
+      "keywords": [
+        "casa",
+        "tiempo",
+        "calculadora"
+      ],
+      "prompt_ia": "A monthly desk calendar showing marked vacation weeks overlapping weekend days",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Analicemos un ejemplo numérico real con un salario de tres millones de pesos. En un mes ordinario de treinta días, un empleado recibe un salario bruto de tres millones más el auxilio correspondiente si aplica, menos sus aportes de salud y pensión del ocho por ciento total, lo que deja dos millones setecientos sesenta mil pesos libres. Ahora bien, si ese empleado sale quince días de vacaciones y recibe su pago por adelantado, consume un millón quinientos mil pesos durante su viaje. Al regresar para laborar los quince días restantes del mes, se le descuentan los aportes obligatorios completos del periodo sobre los tres millones totales, equivalentes a doscientos cuarenta mil pesos. En su quincena de regreso recibirá exactamente un millón doscientos sesenta mil pesos. La diferencia percibida genera una sensación de iliquidez brutal si no se planificó ese flujo de caja.",
+      "keywords": [
+        "dinero",
+        "inversion",
+        "salario"
+      ],
+      "prompt_ia": "A person writing down income and expense numbers with a calculator on a wooden desk",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Pago quincenal recibido",
+        "etiquetas": [
+          "Quincena regular",
+          "Quincena post vacaciones"
+        ],
+        "valores": [
+          1380000,
+          1260000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Para evitar la trampa de la quincena vacía debes aplicar una estrategia de blindaje financiero. El primer paso es separar de inmediato el dinero que te adelantan antes de viajar. No consideres ese anticipo como presupuesto para hoteles, restaurantes o souvenirs. Ese monto es sencillamente tu sueldo para pagar los compromisos fijos del hogar como el arriendo, las facturas y la comida del periodo en que no estarás recibiendo un pago normal. Una opción muy inteligente es abrir una cuenta de ahorro separada o un depósito de bajo monto en tu celular donde guardes automáticamente la porción correspondiente a tus gastos obligatorios del mes. De esa manera, cuando regreses a trabajar y veas tu cuenta bancaria con un recibo de nómina pequeño o en cero, tus cuentas del hogar ya estarán completamente cubiertas y no tendrás que endeudarte.",
+      "keywords": [
+        "ahorro",
+        "celular",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A mobile smartphone displaying a banking app saving digital wallet account balance",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Entender la filigrana de tu nómina te otorga el control absoluto de tus finanzas. Salir de vacaciones es un derecho conquistado para descansar y compartir con tu familia, pero no debe convertirse en la causa de tus deudas del mes siguiente. Revisa siempre el desglose de tu recibo, verifica los días calculados, contempla la ausencia del auxilio de transporte y separa el anticipo desde el primer día. Si esta explicación te sirvió para comprender cómo funciona tu salario real, haz clic en el botón de suscribirte y activa la campana de notificaciones. En Plata con Datos analizamos los números sin rodeos para que tomes decisiones financieras inteligentes. Suscríbete ahora y acompáñanos en el próximo análisis con datos reales.",
+      "keywords": [
+        "tranquilidad",
+        "familia",
+        "meta"
+      ],
+      "prompt_ia": "A serene family enjoying free time together knowing their personal finances are fully organized",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "nomina",
+    "vacaciones",
+    "salario",
+    "presupuesto",
+    "ahorro",
+    "plata con datos",
+    "descuentos de ley",
+    "auxilio de transporte"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_4",
+      "motivo": "El ocho por ciento (cuatro por ciento de salud más cuatro por ciento de pensión) de dos millones de pesos es ciento sesenta mil pesos, no ciento ochenta mil pesos."
+    }
+  ],
+  "id": "fin_207",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
