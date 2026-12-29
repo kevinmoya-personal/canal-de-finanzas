@@ -1,0 +1,228 @@
+{
+  "titulo": "Cómo calcular tu capacidad real de endeudamiento antes de pedir un crédito",
+  "titulos_alternativos": [
+    "La fórmula exacta para calcular tu capacidad de endeudamiento",
+    "Evita sobreendeudarte al solicitar un crédito de libre inversión"
+  ],
+  "tema": "Cálculo preciso de la capacidad de pago y margen de seguridad antes de tomar un crédito de libre inversión.",
+  "texto_portada": "CAPACIDAD REAL DE DEUDA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "El banco aprobará un crédito que destruirá tus finanzas. Te ofrecen cincuenta millones de pesos en un segundo y crees que puedes pagarlos con tu sueldo actual. Sin embargo, los bancos calculan tu capacidad de endeudamiento usando fórmulas genéricas que ignoran por completo tus gastos personales cotidianos. Si firmas ese contrato guiándote únicamente por la aprobación previa de la entidad financiera, corres el riesgo de ahogar tu presupuesto mensual. En este video vas a aprender a calcular tu capacidad real de pago con datos exactos antes de comprometer tu tranquilidad financiera.",
+      "keywords": [
+        "banco",
+        "deuda",
+        "estres"
+      ],
+      "prompt_ia": "A worried person looking at a smartphone screen showing a approved loan notification with high monthly payments",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La entidad financiera mira tus ingresos brutos pero ignora tus compromisos reales. Para el sistema bancario, si ganas cuatro millones de pesos netos al mes, una cuota de dos millones de pesos resulta aceptable según sus modelos de riesgo automatizados. El algoritmo no sabe que pagas un arriendo costoso, que compras medicamentos para tu familia o que tu mercado subió de precio por la inflación reciente. El banco solo busca prestar la mayor cantidad de plata posible para cobrar más intereses a lo largo del tiempo. Por esa razón, la cifra aprobada en una aplicación móvil jamás debe ser tu referencia para medir lo que realmente puedes pagar.",
+      "keywords": [
+        "datos",
+        "banco",
+        "salario"
+      ],
+      "prompt_ia": "A detailed financial spreadsheet on a desk next to stacked bills and a calculator",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Capacidad simulada vs Gastos reales",
+        "etiquetas": [
+          "Ingreso neto",
+          "Límite banco",
+          "Gastos reales"
+        ],
+        "valores": [
+          4000000,
+          2000000,
+          2800000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El primer paso indispensable consiste en determinar tu ingreso neto disponible sin fantasías. Toma los desprendibles de nómina de los últimos tres meses y observa la cifra final que llega a tu cuenta bancaria. No cuentes la prima de servicios, ni las cesantías, ni probables comisiones futuras que no están garantizadas en un contrato. Si eres trabajador independiente, calcula el promedio de los últimos seis meses descontando de forma rigurosa los impuestos y la seguridad social que pagas por tu cuenta. Tu punto de partida debe ser únicamente el dinero líquido que entra con certeza a tu bolsillo cada mes.",
+      "keywords": [
+        "salario",
+        "calculadora",
+        "dinero"
+      ],
+      "prompt_ia": "Close up of hands writing down monthly income figures in a clean financial ledger",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "El segundo paso exige auditar tus gastos fijos obligatorios de forma implacable. Incluye la cuota del arriendo o la administración de tu vivienda, las facturas de servicios públicos, el mercado básico del hogar, la educación y el transporte diario. Añade los pagos mínimos de tus tarjetas de crédito actuales y cualquier otra deuda previa que estés amortizando. Si tu ingreso neto es de cuatro millones de pesos y tus gastos fijos suman dos millones quinientos mil pesos, tu excedente bruto es de un millón quinientos mil pesos. Este remanente es el valor real sobre el cual debes empezar a hacer cuentas.",
+      "keywords": [
+        "presupuesto",
+        "casa",
+        "compras"
+      ],
+      "prompt_ia": "A magnifying glass resting over receipts and utility bills on a wooden tabletop",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Desglose de gastos del hogar",
+        "etiquetas": [
+          "Ingreso neto",
+          "Gastos fijos",
+          "Excedente"
+        ],
+        "valores": [
+          4000000,
+          2500000,
+          1500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "La regla financiera tradicional sugiere que tus deudas totales no superen el treinta por ciento de tus ingresos netos. En un sueldo de cuatro millones de pesos, ese límite máximo equivale a un millón doscientos mil pesos al mes. Sin embargo, en un crédito de libre inversión debes aplicar un filtro más estricto. Si tus deudas actuales ya consumen quinientos mil pesos mensuales, la nueva cuota no debería superar los setecientos mil pesos para no traspasar ese techo seguro. Exceder el treinta por ciento reduce tu margen de maniobra ante imprevistos cotidianos y aumenta dramáticamente tu nivel de estrés financiero.",
+      "keywords": [
+        "interes",
+        "deuda",
+        "tarjeta"
+      ],
+      "prompt_ia": "A pie chart diagram showing thirty percent maximum limit for monthly debt payments",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Límite máximo recomendado de deuda",
+        "etiquetas": [
+          "Porcentaje del ingreso neto"
+        ],
+        "valores": [
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Los préstamos de libre inversión ocultan costos que inflan la cuota mensual final. Al valor del capital y los intereses contratados debes sumar de manera obligatoria el seguro de vida deudores. Muchas entidades financieras también cobran comisiones de administración o cuotas de manejo vinculadas al producto crediticio. Si la calculadora de la página web te muestra una cuota de seiscientos mil pesos, el cobro real en tu extracto puede subir a seiscientos ochenta mil pesos. Revisa siempre la tasa efectiva anual y el costo financiero total de la operación antes de firmar cualquier pagaré.",
+      "keywords": [
+        "banco",
+        "monedas",
+        "datos"
+      ],
+      "prompt_ia": "A person reading fine print terms on a loan contract document using a pen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Jamás debes comprometer la totalidad de tu flujo libre de dinero en el pago de una cuota. Si tu excedente mensual es de un millón quinientos mil pesos, destinar un millón doscientos mil pesos a una deuda te deja únicamente trescientos mil pesos libres. Cualquier eventualidad de salud, un daño mecánico en tu vehículo o una reparación urgente en el hogar te obligará a usar tarjetas de crédito para cubrir la diferencia. Un cálculo prudente exige reservar al menos un diez por ciento de tus ingresos para ahorro de emergencia antes de definir cuánto dinero destinarás al nuevo crédito.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "estres"
+      ],
+      "prompt_ia": "A piggy bank placed next to an emergency cash fund inside a home safe",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Asignación prudente del saldo libre",
+        "etiquetas": [
+          "Excedente",
+          "Cuota máxima",
+          "Reserva emergencia"
+        ],
+        "valores": [
+          1500000,
+          700000,
+          400000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Repasemos un ejemplo numérico claro para que apliques esta fórmula hoy mismo en tu casa. Ingreso neto mensual de cuatro millones de pesos. Gastos fijos esenciales de dos millones quinientos mil pesos. Excedente bruto de un millón quinientos mil pesos. Si apartas cuatrocientos mil pesos para tu fondo de imprevistos y mantienes tu presupuesto equilibrado, tu cuota máxima recomendada para un crédito de libre inversión es de setecientos mil pesos. Si el préstamo que necesitas exige un pago mensual mayor a esa cifra, debes buscar un plazo más largo o reducir el monto solicitado para no desestabilizar tu economía.",
+      "keywords": [
+        "calculadora",
+        "meta",
+        "presupuesto"
+      ],
+      "prompt_ia": "A notebook showing simple mathematical steps and neat financial planning numbers",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Cuota mensual máxima recomendada",
+        "etiquetas": [
+          "Para un ingreso neto de 4 millones"
+        ],
+        "valores": [
+          700000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Tomar el control de tus números te protege de los abusos y los cobros excesivos del sistema bancario. No dejes que la urgencia o la publicidad engañosa definan tus decisiones financieras de los próximos años. Si este contenido te aportó datos útiles para cuidar tu bolsillo, suscríbete ahora mismo al canal Plata con Datos. Activa la campana de notificaciones para no perderte las próximas herramientas matemáticas que te ayudarán a proteger tu dinero.",
+      "keywords": [
+        "tranquilidad",
+        "dinero",
+        "tiempo"
+      ],
+      "prompt_ia": "A smiling person successfully organizing their monthly budget using a digital tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "capacidad de endeudamiento",
+    "credito de libre inversion",
+    "finanzas personales",
+    "como calcular deudas",
+    "plata con datos",
+    "prestamos bancarios",
+    "presupuesto mensual"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_6",
+      "motivo": "Los valores de la gráfica no corresponden con el porcentaje de reserva de emergencia (diez por ciento de cuatro millones son cuatrocientos mil pesos) ni con el límite seguro de cuota calculado previamente (setecientos mil pesos)."
+    },
+    {
+      "seccion": "punto_7",
+      "motivo": "La cuota máxima recomendada es de setecientos mil pesos y no de ochocientos mil pesos. El límite del treinta por ciento de un ingreso de cuatro millones de pesos es un millón doscientos mil pesos; al restar los quinientos mil pesos de deudas previas ya existentes, el cupo máximo restante para la nueva cuota es setecientos mil pesos."
+    }
+  ],
+  "id": "fin_210",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

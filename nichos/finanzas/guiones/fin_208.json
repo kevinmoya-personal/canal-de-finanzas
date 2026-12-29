@@ -1,0 +1,120 @@
+{
+  "titulo": "El peligro oculto de endeudarte en dólares ganando en pesos",
+  "titulos_alternativos": [
+    "Por qué nunca debes asumir deudas en dólares si ganas pesos",
+    "El riesgo cambiario que está destruyendo tus finanzas"
+  ],
+  "tema": "Riesgo cambiario en deudas personales",
+  "texto_portada": "DEUDAS EN DÓLARES",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Deber dólares ganando pesos puede destruirte en semanas. Compras una laptop o pagas servicios en esa moneda pensando que es poco. Pero cuando el dólar sube, tu factura mensual en pesos se dispara automáticamente.",
+      "keywords": [
+        "deuda",
+        "dinero",
+        "monedas"
+      ],
+      "prompt_ia": "A person looking worried at a credit card bill showing US dollars while holding local paper currency",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Supón que debes cien dólares al mes. Si la tasa pasa de cuatro mil a cinco mil pesos por dólar, tu cuota mensual salta de cuatrocientos mil a quinientos mil pesos. Tu sueldo sigue exactamente igual, pero tu gasto aumentó cien mil pesos.",
+      "keywords": [
+        "banco",
+        "calculadora",
+        "salario"
+      ],
+      "prompt_ia": "A calculator next to Colombian peso bills and US dollar banknotes showing exchange rates",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo mensual de la cuota",
+        "etiquetas": [
+          "Dólar a 4000",
+          "Dólar a 5000"
+        ],
+        "valores": [
+          400000,
+          500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El riesgo cambiario ataca cuando tus ingresos son fijos. Tú no controlas el precio de las monedas globales. Si el dólar se encarece un veinte por ciento, tu deuda crece exactamente ese mismo porcentaje.",
+      "keywords": [
+        "inflacion",
+        "presupuesto",
+        "estres"
+      ],
+      "prompt_ia": "A line chart showing a rising US dollar exchange rate impacting a household financial budget",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para proteger tu plata, asume deudas únicamente en la moneda en que recibes tu nómina. Si compras en dólares, calcula siempre el pago con una tasa más alta para evitar sorpresas.",
+      "keywords": [
+        "tarjeta",
+        "compras",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A person shopping smartly with a credit card while analyzing financial options on a tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "No permitas que el dólar encarezca tus deudas sin darte cuenta. Suscríbete a Plata con Datos para tomar decisiones financieras inteligentes y proteger tu bolsillo.",
+      "keywords": [
+        "datos",
+        "inversion",
+        "meta"
+      ],
+      "prompt_ia": "A person smiling confidently with financial graphics and a smartphone showing savings success",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "riesgo cambiario",
+    "dolares a pesos",
+    "tarjeta de credito",
+    "ahorro e inversion",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_208",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,116 @@
+{
+  "titulo": "El peligro oculto de unificar tus tarjetas de crédito",
+  "titulos_alternativos": [
+    "La trampa de consolidar deudas y conservar las tarjetas",
+    "Por qué consolidar tus tarjetas puede duplicar tu deuda"
+  ],
+  "tema": "El riesgo financiero de consolidar deudas manteniendo activas y disponibles las tarjetas de crédito",
+  "texto_portada": "TRAMPA DE LA\nDOBLE DEUDA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu compra de cartera puede terminar duplicando tu deuda. Crees que aliviaste tu presupuesto al consolidar tus tarjetas, pero cometiste un error peligroso al dejarlas activas.",
+      "keywords": [
+        "deuda",
+        "tarjeta"
+      ],
+      "prompt_ia": "A frustrated person holding credit cards while looking at bills on a wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Al trasvasar diez millones de pesos a un solo crédito con menor tasa, tus plásticos vuelven a quedar en cero. Esa falsa sensación de cupo disponible te tienta a comprar de nuevo.",
+      "keywords": [
+        "banco",
+        "compras"
+      ],
+      "prompt_ia": "A credit card being swiped at a modern store checkout terminal",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Seis meses después debes los diez millones del préstamo unificado más cinco millones adicionales en consumo fresco. Terminas pagando quince millones de pesos con doble cuota mensual.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A desk with financial documents, a calculator showing debt numbers, and coins",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Deuda total tras volver a usar tarjetas",
+        "etiquetas": [
+          "Inicial",
+          "Consolidada con reuso"
+        ],
+        "valores": [
+          10000000,
+          15000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "La unificación de deudas solo funciona si cancelas la tarjeta inmediatamente. Mantener el plástico abierto convierte un salvavidas en una bola de nieve imparable.",
+      "keywords": [
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "Pair of scissors cutting a plastic credit card in half on a desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Toma el control de tus deudas antes de que ellas decidan por ti. Suscríbete a Plata con Datos para defender tu bolsillo con cifras reales.",
+      "keywords": [
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A calm person reviewing clear financial charts on a laptop with relief",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "compra de cartera",
+    "tarjetas de credito",
+    "consolidacion de deudas",
+    "educacion financiera",
+    "ahorro",
+    "deudas"
+  ],
+  "verificacion": [],
+  "id": "fin_209",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
