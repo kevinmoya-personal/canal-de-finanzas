@@ -1,0 +1,122 @@
+{
+  "titulo": "El costo oculto de dividir cuentas con tus amigos",
+  "titulos_alternativos": [
+    "Por qué transferir entre amigos te cuesta plata",
+    "El impuesto invisible al pagar salidas en grupo"
+  ],
+  "tema": "Impuestos y comisiones en transferencias recurrentes entre amigos",
+  "texto_portada": "DIVIDIR CUENTAS\nTE CUESTA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Regalas plata cada vez que divides una cuenta. Mover dinero entre amigos para pagar salidas o arriendo activa el impuesto financiero en cada transferencia.",
+      "keywords": [
+        "dinero",
+        "celular"
+      ],
+      "prompt_ia": "A group of young adults at a restaurant table holding smartphones while discussing a bill.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El impuesto del cuatro por mil cobra cuatro pesos por cada mil transferidos. Si pagas la cena de un millón de pesos y diez amigos te reembolsan su parte, esa plata paga el impuesto en cada transferencia de salida.",
+      "keywords": [
+        "banco",
+        "compras"
+      ],
+      "prompt_ia": "Close up of digital financial transactions moving between smartphones on a dark background.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Impuesto por mover un millón",
+        "etiquetas": [
+          "Costo directo en impuesto"
+        ],
+        "valores": [
+          4000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si mueves dos millones de pesos mensuales en gastos de convivencia, pagas noventa y seis mil pesos al año sin darte cuenta. Esa plata sale directo de tu presupuesto por un simple hábito.",
+      "keywords": [
+        "presupuesto",
+        "estres"
+      ],
+      "prompt_ia": "A frustrated person reviewing monthly expenses and bank apps on a laptop screen.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo anual acumulado por transferencias",
+        "etiquetas": [
+          "Impuesto anual"
+        ],
+        "valores": [
+          96000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Evita esta fuga rotando a la persona que paga los recibos en lugar de transferir dinero entre ustedes. Alternar pagos directos elimina las comisiones innecesarias.",
+      "keywords": [
+        "casa",
+        "ahorro"
+      ],
+      "prompt_ia": "Roommates reviewing utility bills at home and organizing cash comfortably.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Cuida tu bolsillo en cada transferencia diaria. Suscríbete a Plata con Datos para aprender a manejar tu dinero con cifras reales.",
+      "keywords": [
+        "datos",
+        "tranquilidad"
+      ],
+      "prompt_ia": "Financial data graphs floating with modern glow effects in clean minimalist background.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "4 por 1000",
+    "impuestos banco",
+    "ahorrar dinero",
+    "colombia finanzas",
+    "gastos compartidos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "El Gravamen a los Movimientos Financieros (cuatro por mil) en Colombia solo se aplica a las salidas de dinero (débitos) y no a la entrada o recepción de transferencias en la cuenta."
+    }
+  ],
+  "id": "fin_213",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

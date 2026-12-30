@@ -1,0 +1,119 @@
+{
+  "titulo": "El impuesto oculto que reduce tu indemnización laboral",
+  "titulos_alternativos": [
+    "Por qué tu despido te dejará menos plata de la esperada",
+    "El descuento que destruye tu liquidación por despido"
+  ],
+  "tema": "Retención en la fuente e impuestos sobre la indemnización por despido laboral",
+  "texto_portada": "IMPUESTO AL\nDESPIDO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu indemnización por despido vendrá recortada por impuestos. Crees que recibirás la plata completa para cubrir tus gastos mientras buscas trabajo. Sin embargo, la ley exige retener una porción antes del pago.",
+      "keywords": [
+        "trabajo",
+        "salario"
+      ],
+      "prompt_ia": "A worried employee reading a termination letter at an office desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si superas el tope salarial, la retención en la fuente descuenta el veinte por ciento de tu indemnización. De un pago de diez millones de pesos, pierdes dos millones inmediatamente.",
+      "keywords": [
+        "banco",
+        "dinero"
+      ],
+      "prompt_ia": "Close-up of a bank document showing a tax deduction",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Descuento en indemnización",
+        "etiquetas": [
+          "Prometido",
+          "Recibido"
+        ],
+        "valores": [
+          10000000,
+          8000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Ese golpe llega en tu peor momento financiero. Contabas con todo ese dinero para arriendo y comida, pero tu margen de tranquilidad se reduce de golpe.",
+      "keywords": [
+        "estres",
+        "casa"
+      ],
+      "prompt_ia": "A stressed person looking at monthly bills at a kitchen table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Aunque podrías cruzar ese saldo en la declaración de renta del próximo año, hoy te quedas sin liquidez. No dejes que las cuentas te tomen por sorpresa.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "Hands using a calculator to plan a personal budget on a desk",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Retención en la fuente",
+        "etiquetas": [
+          "Descuento directo"
+        ],
+        "valores": [
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Planifica tus finanzas contando siempre con los descuentos legales. Suscríbete a Plata con Datos para proteger tu bolsillo con información real.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A confident person reviewing personal financial charts",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "retencion en la fuente",
+    "despido laboral",
+    "indemnizacion",
+    "impuestos",
+    "liquidacion"
+  ],
+  "verificacion": [],
+  "id": "fin_212",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,112 @@
+{
+  "titulo": "La mentira que te dices tras gastar tu dinero",
+  "titulos_alternativos": [
+    "Por qué justificas tus compras innecesarias",
+    "El truco mental que destruye tus ahorros"
+  ],
+  "tema": "Racionalización a posteriori en finanzas personales",
+  "texto_portada": "MENTIRAS QUE\nTE CUESTAN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Justificas tus gastos impulsivos segundos después de pagar. Crees que necesitabas esas cosas por trabajo o que ahorraste con una oferta. En realidad la psicología llama a esto racionalización a posteriori.",
+      "keywords": [
+        "compras",
+        "datos"
+      ],
+      "prompt_ia": "A person looking at a shopping receipt with a stressed expression in a modern mall",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Primero compras por emoción. Luego tu mente busca argumentos lógicos para no sentir culpa. Dices que era una inversión o un lujo merecido. Ese autoengaño esconde el verdadero golpe a tus finanzas.",
+      "keywords": [
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "A close up of hands holding a credit card next to glowing shopping bags",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "En un gasto impulsivo de doscientos mil pesos la mente inventa un beneficio falso. Si repites este patrón dos veces al mes regalas cuatro millones ochocientos mil pesos al año.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A calculator on a desk next to stack of coins and banknotes",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Fuga anual por autoengaño",
+        "etiquetas": [
+          "Gasto anual en justificaciones"
+        ],
+        "valores": [
+          4800000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Aplica la regla de las veinticuatro horas antes de pasar tu tarjeta. Esperar ese tiempo enfría el cerebro y destruye las excusas falsas.",
+      "keywords": [
+        "tarjeta",
+        "tiempo"
+      ],
+      "prompt_ia": "A hourglass sitting next to a sleek credit card on a wooden table",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Frena la justificación antes de pagar para proteger tu bolsillo. Suscríbete a Plata con Datos para tomar el control de tu dinero.",
+      "keywords": [
+        "tranquilidad",
+        "ahorro"
+      ],
+      "prompt_ia": "A happy person reviewing clean financial charts on a laptop at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "psicologia del dinero",
+    "ahorro",
+    "presupuesto",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_211",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

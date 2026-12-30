@@ -1,0 +1,208 @@
+{
+  "titulo": "El impacto oculto de los servicios públicos en tu arriendo",
+  "titulos_alternativos": [
+    "Por qué los servicios públicos devoran tu salario de arrendatario",
+    "La inflación de los servicios públicos destruye tu presupuesto"
+  ],
+  "tema": "Efecto de la inflación de los servicios públicos en el presupuesto de un hogar arrendatario",
+  "texto_portada": "SERVICIOS DESTRUYEN\nTU PRESUPUESTO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "El recibo de la luz liquida tu presupuesto mensual. Crees que el alquiler de tu vivienda es la única gran obligación que debes controlar. Sin embargo, el costo de los servicios públicos está aumentando a un ritmo muy superior al canon de arriendo. Agua, luz y gas se han convertido en un cobro variable que erosiona tus ganancias fijas. Cada mes destinas una tajada más grande de tus ingresos simplemente a mantener la casa funcionando. Quienes alquilan sufren este impacto por partida doble al no poder hacer mejoras de eficiencia en el inmueble. En este video analizamos los datos reales detrás de la inflación de los servicios y cómo proteger tu bolsillo.",
+      "keywords": [
+        "casa",
+        "dinero",
+        "inflacion"
+      ],
+      "prompt_ia": "A worried young person sitting at a dining table holding electric and water bills looking stressed in a simple apartment",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El incremento de los servicios supera la inflación general. Durante los últimos doce meses, mientras el arriendo se ajusta por norma legal según el índice del año anterior, las tarifas de energía subieron a velocidad récord. Mientras el arriendo sube un doce por ciento, los servicios subieron un veinticuatro por ciento en el mismo periodo. Esta diferencia genera un desbalance financiero inmediato en el hogar. Pagas una suma mayor por el mismo consumo de kilovatios o metros cúbicos. El problema es que pocos arrendatarios ajustan sus cuentas preventivamente. El aumento del arriendo se espera una vez al año, pero los servicios incrementan mes a mes sin previo aviso.",
+      "keywords": [
+        "inflacion",
+        "casa",
+        "presupuesto"
+      ],
+      "prompt_ia": "A close up shot of utility meters for electricity and water moving quickly inside a residential building",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Aumento anual de costos",
+        "etiquetas": [
+          "Arriendo",
+          "Servicios"
+        ],
+        "valores": [
+          12,
+          24
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El porcentaje del sueldo destinado a los servicios públicos crece año tras año. Los servicios públicos ya consumen el quince por ciento de un salario mínimo. En un hogar donde los ingresos son ajustados, este porcentaje marca la diferencia entre ahorrar o endeudarse. Cuando pagas el arriendo te queda un margen previsto para tus demás gastos. Sin embargo, al recibir facturas de agua y luz con aumentos constantes, ese margen desaparece. La prima o las horas extras terminan cubriendo la diferencia en lugar de construir un fondo de emergencia. Tu salario pierde capacidad de compra aunque consigas un aumento de sueldo al inicio del año.",
+      "keywords": [
+        "salario",
+        "presupuesto",
+        "dinero"
+      ],
+      "prompt_ia": "Hands placing paper currency bills alongside utility paper bills on a wooden desk with a calculator nearby",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Porcentaje del salario en servicios",
+        "etiquetas": [
+          "Impacto en ingreso base"
+        ],
+        "valores": [
+          15
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "El estrato de la vivienda modifica directamente tu libertad financiera. Muchas personas eligen alquilar en sectores de estratos más altos buscando comodidad o cercanía al trabajo. Lo que olvidan es que los servicios públicos en esas zonas no cuentan con subsidios estatales y pagan sobretasas de contribución. El mismo consumo de agua en un estrato medio cuesta casi el doble en un estrato alto. Esto significa que el costo real del arriendo no es solo el valor que le transfieres al propietario. Si no calculas el peso de las facturas del sector, tu presupuesto terminará colapsando a mitad del contrato.",
+      "keywords": [
+        "ciudad",
+        "casa",
+        "datos"
+      ],
+      "prompt_ia": "Modern residential apartment buildings in a Latin American city skyline during daytime",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El consumo variable de energía es la fuga de dinero más peligrosa. Un hogar promedio pasa de pagar ciento cincuenta mil pesos a doscientos diez mil pesos mensuales sólo en energía. Este salto de sesenta mil pesos parece pequeño de forma aislada. No obstante, al multiplicarlo por doce meses equivale a desembolsar setecientos veinte mil pesos adicionales en el año. Ese dinero equivale a un mercado completo o al pago de una cuota de tarjeta de crédito. Los aparatos viejos del inmueble alquilado, como neveras o calentadores ineficientes, agravan este problema porque el inquilino rara vez puede reemplazarlos.",
+      "keywords": [
+        "calculadora",
+        "dinero",
+        "ahorro"
+      ],
+      "prompt_ia": "An old refrigerator in an apartment kitchen with open doors showing food items inside",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo mensual de energía",
+        "etiquetas": [
+          "Año anterior",
+          "Año actual"
+        ],
+        "valores": [
+          150000,
+          210000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "La inflación de los servicios reduce tu presupuesto para otras metas. Cada peso adicional que pagas por electricidad o agua es un peso que dejas de invertir o guardar. Tu capacidad de ahorro se congela por culpa de costos fijos que antes considerabas menores. Además, el aumento de tarifas empuja el precio de los bienes y servicios del vecindario. La tienda del barrio y el supermercado local también pagan luz comercial más costosa y trasladan ese valor a los alimentos. De esta manera, la inflación energética te golpea tanto dentro de tu casa como en cada compra cotidiana.",
+      "keywords": [
+        "meta",
+        "compras",
+        "estres"
+      ],
+      "prompt_ia": "A family shopping for groceries in a small local market looking carefully at price labels",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Calcular el costo real de tu alquiler exige sumar todos los servicios. El costo total de mantener la vivienda aumenta en un veinte por ciento anual. Para saber si puedes mantener tu estilo de vida, debes proyectar la suma del canon más el promedio proyectado de las facturas. Si solo miras el valor de la renta, estás cometiendo un error contable grave. Un arriendo aparentemente económico en una zona con servicios caros resulta más costoso que un arriendo ligeramente mayor con tarifas de agua y energía moderadas. Los datos demuestran que la planificación debe incluir una reserva exclusiva para contingencias en las facturas.",
+      "keywords": [
+        "calculadora",
+        "presupuesto",
+        "casa"
+      ],
+      "prompt_ia": "A person writing down financial numbers on a notepad with a pen and smartphone",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Aumento total del costo de vivienda",
+        "etiquetas": [
+          "Incremento real proyectado"
+        ],
+        "valores": [
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Existen medidas concretas para frenar el impacto en tu economía diaria. Lo primero es auditar los consumos de la vivienda al momento de firmar el contrato. Revisa la eficiencia de los electrodomésticos que vienen con el lugar y negocia con el arrendador el cambio de equipos muy antiguos. Instala ahorradores de agua en grifos y duchas, los cuales puedes retirar al mudarte. Monitorea el contador semanalmente para detectar fugas de agua o desviaciones en la lectura de luz. Asignar un tope estricto a las facturas dentro de tu presupuesto mensual te devolverá el control sobre tu dinero.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "tiempo"
+      ],
+      "prompt_ia": "Hands checking a digital electricity meter outside an apartment door with focus and care",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Tomar el control de tus gastos fijos es el primer paso para proteger tus finanzas. No dejes que la subida incesante de los servicios consuma el fruto de tu trabajo diario. Revisa hoy mismo tus facturas de los últimos seis meses y calcula cuánto ha crecido tu gasto en servicios. Haz los ajustes necesarios en tus hábitos antes de que termine el mes. Suscríbete a Plata con Datos para aprender a tomar decisiones financieras inteligentes basadas en números reales y proteger tu presupuesto.",
+      "keywords": [
+        "tranquilidad",
+        "datos",
+        "inversion"
+      ],
+      "prompt_ia": "A person smiling confidently while looking at a clean organized budget on a laptop screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "arriendo",
+    "servicios publicos",
+    "inflacion",
+    "presupuesto familiar",
+    "ahorro de energia",
+    "plata con datos",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_214",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
