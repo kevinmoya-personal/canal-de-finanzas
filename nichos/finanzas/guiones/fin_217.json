@@ -1,0 +1,122 @@
+{
+  "titulo": "La trampa financiera de la garantía extendida en electrodomésticos",
+  "titulos_alternativos": [
+    "Por qué la garantía extendida de tus electrodomésticos no vale la pena",
+    "El gran negocio de las garantías extendidas explicado con datos"
+  ],
+  "tema": "Inconveniencia financiera de contratar garantías extendidas en electrodomésticos frente a las bajas tasas de fallas reales.",
+  "texto_portada": "GARANTÍA ENGAÑOSA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "La garantía extendida destruye tu presupuesto silenciosamente. Crees que proteges tu lavadora nueva, pero le regalas plata al almacén. Pagas un seguro costoso para un riesgo que casi nunca ocurre.",
+      "keywords": [
+        "compras",
+        "dinero"
+      ],
+      "prompt_ia": "A customer standing at a store checkout counter looking hesitant at a cashier pushing paperwork, close-up details.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Las tiendas cobran cerca del veinte por ciento del valor del producto por esta cobertura. En una nevera de dos millones de pesos, entregas cuatrocientos mil pesos por anticipado sin saber si va a fallar.",
+      "keywords": [
+        "casa",
+        "calculadora"
+      ],
+      "prompt_ia": "Modern refrigerator in a kitchen with a glowing price tag nearby, sleek interior.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Costo promedio de garantía",
+        "etiquetas": [
+          "Porcentaje del costo total"
+        ],
+        "valores": [
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Los datos muestran que menos del cinco por ciento de los electrodomésticos sufren daños graves entre el segundo y el quinto año. Mientras tanto, la tienda gana más del cincuenta por ciento de margen puro vendiendo estos contratos.",
+      "keywords": [
+        "datos",
+        "banco",
+        "estres"
+      ],
+      "prompt_ia": "A chart showing low fault rates next to high retail profit margin graphics on a modern tablet screen.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Ganancia tienda vs Falla real",
+        "etiquetas": [
+          "Margen tienda",
+          "Tasa de falla"
+        ],
+        "valores": [
+          50,
+          5
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Es mejor guardar esos cuatrocientos mil pesos en tu propia cuenta de ahorro. Si el aparato falla, usas tu dinero. Si no se daña, conservas la plata completa en tu bolsillo.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad",
+        "presupuesto"
+      ],
+      "prompt_ia": "A piggy bank sitting next to a smartphone displaying a savings app balance.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Deja de financiar las ganancias del almacén en la caja registradora. Suscríbete a Plata con Datos para tomar decisiones inteligentes con tu dinero.",
+      "keywords": [
+        "tarjeta",
+        "tiempo"
+      ],
+      "prompt_ia": "Hands counting money neatly on a wooden desk with a notebook and coffee.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "garantia extendida",
+    "finanzas personales",
+    "ahorro",
+    "electrodomesticos",
+    "plata con datos",
+    "presupuesto",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_217",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,119 @@
+{
+  "titulo": "Por qué ves ganancias donde solo hay pérdidas",
+  "titulos_alternativos": [
+    "El peligro del sesgo en inversiones informales",
+    "La trampa de copiar el éxito de otros"
+  ],
+  "tema": "Sesgo de supervivencia en inversiones de alto riesgo",
+  "texto_portada": "TRAMPA EN TUS AHORROS",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Escuchas a tu amigo multiplicar su plata y caes. Solo ves a los pocos que triunfaron en ese negocio informal, pero nadie habla de la mayoría que lo perdió todo.",
+      "keywords": [
+        "dinero",
+        "inversion"
+      ],
+      "prompt_ia": "A stressed man looking at a financial chart showing sudden loss while sitting at a desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Este engaño mental se llama sesgo de supervivencia. Si diez personas meten un millón de pesos a un esquema riesgoso y solo una gana el doble, esa persona lo publicará feliz. Los otros nueve sufren su pérdida en silencio.",
+      "keywords": [
+        "dinero",
+        "estres",
+        "datos"
+      ],
+      "prompt_ia": "A group of ten people silhouettes with only one illuminated in green light and nine in shadow",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Resultados del negocio informal",
+        "etiquetas": [
+          "Ganadores",
+          "Perdedores"
+        ],
+        "valores": [
+          1,
+          9
+        ],
+        "prefijo": "",
+        "sufijo": " personas"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Al mirar solo al ganador, calculas tu riesgo sobre una ilusión. Crees que tu probabilidad de ganar es alta cuando en la realidad matemática tienes noventa por ciento de posibilidades de perder hasta el último peso depositado.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "Hands typing on a calculator surrounded by stacks of loss accounting documents",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Riesgo de pérdida total",
+        "etiquetas": [
+          "Probabilidad de perder todo"
+        ],
+        "valores": [
+          90
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Antes de entregar tus ahorros por la promesa de retornos milagrosos, exige conocer los casos fallidos. La plata que ganaste con el sudor de tu trabajo no debe apostarse al azar.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A piggy bank on a wooden table beside a protective hand gesture",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Protege tu bolsillo analizando los números reales antes de arriesgar tu capital. Suscríbete a Plata con Datos para tomar decisiones financieras con la cabeza fría.",
+      "keywords": [
+        "ciudad",
+        "jubilacion"
+      ],
+      "prompt_ia": "A confident professional walking through a modern financial district holding a tablet",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "inversiones informales",
+    "sesgo de supervivencia",
+    "ahorro e inversion",
+    "educacion financiera"
+  ],
+  "verificacion": [],
+  "id": "fin_215",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

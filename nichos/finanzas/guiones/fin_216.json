@@ -1,0 +1,127 @@
+{
+  "titulo": "El gasto invisible que destruye el presupuesto de tu casa",
+  "titulos_alternativos": [
+    "Por que la administración de tu conjunto puede endeudarte",
+    "El cobro inesperado que arruina a los propietarios"
+  ],
+  "tema": "Provision de capital para cuotas extraordinarias de administracion residencial",
+  "texto_portada": "CUOTA OCULTA TE QUEBRA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Una cuota extraordinaria de administración puede quebrarte este mes. Compras tu apartamento pensando que la cuota fija es tu único gasto residencial. Sin embargo, un daño en el ascensor o en la fachada exige capital inmediato.",
+      "keywords": [
+        "casa",
+        "estres",
+        "dinero"
+      ],
+      "prompt_ia": "A worried homeowner standing in the hallway of a modern apartment building looking at an unexpected maintenance bill",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El mantenimiento básico de la propiedad horizontal rara vez cubre emergencias estructurales. Cuando la asamblea aprueba un cobro urgente, otorga plazos muy cortos. Sin una reserva, la estabilidad económica de la familia colapsa.",
+      "keywords": [
+        "presupuesto",
+        "datos"
+      ],
+      "prompt_ia": "An assembly meeting room of a residential complex with people discussing financial matters",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Incumplir este pago genera intereses de mora altísimos. Con una tasa de mora del dos coma cinco por ciento mensual, en solo tres meses, un cobro pendiente de dos millones de pesos puede convertirse en dos millones ciento cincuenta mil pesos. La deuda crece mientras tu liquidez desaparece.",
+      "keywords": [
+        "deuda",
+        "interes",
+        "calculadora"
+      ],
+      "prompt_ia": "Close up of a calculator and financial papers showing increasing debt figures",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Deuda por cuota extraordinaria",
+        "etiquetas": [
+          "Cobro inicial",
+          "Con mora"
+        ],
+        "valores": [
+          2000000,
+          2150000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Separar un diez por ciento adicional a tu cuota habitual crea un colchón de protección personal. Guardar cincuenta mil pesos cada mes transforma un cobro de emergencia en un trámite totalmente resuelto.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A piggy bank sitting next to house keys on a neat wooden desk representing financial preparation",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Ahorro mensual sugerido",
+        "etiquetas": [
+          "Fondo de reserva del hogar"
+        ],
+        "valores": [
+          50000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Proteger tu patrimonio exige anticipar los gastos obligatorios del futuro. Suscríbete a Plata con Datos para tomar el control de tus finanzas con información real.",
+      "keywords": [
+        "meta",
+        "trabajo"
+      ],
+      "prompt_ia": "A confident person reviewing financial goals on a digital tablet at home",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "propiedad horizontal",
+    "administracion",
+    "cuotas extraordinarias",
+    "ahorro",
+    "presupuesto",
+    "colombia"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "La cifra no declaraba la tasa de interés y superaba el tope de usura legal en Colombia (alrededor del dos coma cinco por ciento mensual). Aplicando la tasa máxima legal del dos coma cinco por ciento mensual, un cobro de dos millones de pesos acumula ciento cincuenta mil pesos en intereses tras tres meses, alcanzando dos millones ciento cincuenta mil pesos."
+    }
+  ],
+  "id": "fin_216",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
