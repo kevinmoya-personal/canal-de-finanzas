@@ -1,0 +1,126 @@
+{
+  "titulo": "El peligro silencioso de los microgastos digitales en tu ahorro",
+  "titulos_alternativos": [
+    "Como las aplicaciones devoran tu ahorro sin darte cuenta",
+    "Los pequenos pagos en tu celular que destruyen tu presupuesto"
+  ],
+  "tema": "Microgastos en aplicaciones móviles y presupuesto de ahorro",
+  "texto_portada": "FUGA DIGITAL\nDE DINERO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus microgastos digitales devoran tu capacidad de ahorro. Un pago de cuatro mil pesos en una aplicación parece insignificante. Sin embargo, repetir esos pequeños cobros varias veces por semana destruye tu presupuesto mensual.",
+      "keywords": [
+        "celular",
+        "compras",
+        "presupuesto"
+      ],
+      "prompt_ia": "A person looking worried at a smartphone screen showing multiple small transaction notifications.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si pagas tres mil pesos veinticinco veces al mes por quitar anuncios o guardar un archivo y sumas una suscripción olvidada de quince mil pesos, al final del mes dejaste ir noventa mil pesos sin darte cuenta.",
+      "keywords": [
+        "tarjeta",
+        "dinero",
+        "banco"
+      ],
+      "prompt_ia": "Close up of a credit card statement on a tablet displaying small recurring digital fees.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Gasto mensual en micropagos",
+        "etiquetas": [
+          "Fuga mensual silenciosa"
+        ],
+        "valores": [
+          90000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Ese dinero equivale a más de un millón de pesos al año. Con esa plata podrías alimentar tu fondo de emergencia o empezar a invertir. El problema no es el monto, sino la frecuencia.",
+      "keywords": [
+        "ahorro",
+        "inversion",
+        "calculadora"
+      ],
+      "prompt_ia": "A piggy bank sitting next to a growing stack of coins and a calculator.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Fuga anual acumulada",
+        "etiquetas": [
+          "Perdida al ano"
+        ],
+        "valores": [
+          1000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Revisa el extracto de tu tarjeta de crédito hoy mismo. Cancela las pruebas gratuitas que olvidaste cerrar y elimina las compras automáticas. Recuperar ese flujo cambia tu tranquilidad.",
+      "keywords": [
+        "estres",
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A person feeling relieved while reviewing financial documents on a clean desk.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Controlar esas pequeñas fugas protege tus grandes metas. Suscríbete a Plata con Datos para cuidar tu dinero con cifras reales.",
+      "keywords": [
+        "meta",
+        "monedas"
+      ],
+      "prompt_ia": "A clear glowing target symbol surrounded by organized stacks of coins.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "ahorro",
+    "microgastos",
+    "presupuesto",
+    "educacion financiera",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_1",
+      "motivo": "El cálculo no explicita cuántas veces se realiza el pago de tres mil pesos para llegar al total de noventa mil pesos mensuales."
+    }
+  ],
+  "id": "fin_221",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,121 @@
+{
+  "titulo": "Pedir un período de gracia en tu crédito engorda tu deuda",
+  "titulos_alternativos": [
+    "La trampa oculta del período de gracia en tus créditos",
+    "Por qué no pagar tu cuota hoy encarece tu préstamo"
+  ],
+  "tema": "El costo real del período de gracia en los créditos",
+  "texto_portada": "PERÍODO DE GRACIA\nES UNA TRAMPA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Pausar tu cuota mensual engorda tu deuda en silencio. Crees que el banco te da un respiro sin costo. Sin embargo, los intereses se siguen acumulando y terminas pagando mucho más dinero al final.",
+      "keywords": [
+        "banco",
+        "estres"
+      ],
+      "prompt_ia": "A stressed person looking at a mountain of unpaid bills on a wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Durante esos meses sin pagar, tu saldo no se congela. El banco liquida los intereses de cada mes sobre el saldo pendiente.",
+      "keywords": [
+        "banco",
+        "deuda"
+      ],
+      "prompt_ia": "A bank contract on a table with a magnifying glass showing interest details",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Si debes diez millones de pesos y pides seis meses de alivio con una tasa del dos por ciento mensual, tu deuda sube a once millones doscientos sesenta y un mil seiscientos veinticuatro pesos. Tus cuotas futuras aumentan inmediatamente.",
+      "keywords": [
+        "dinero",
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A calculator and financial documents showing rising numbers on paper",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Saldo total de la deuda",
+        "etiquetas": [
+          "Sin pausa",
+          "Con seis meses"
+        ],
+        "valores": [
+          10000000,
+          11261624
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Ocurre la capitalización de intereses. Terminas pagando intereses sobre los propios intereses que no cubriste durante tu tiempo de descanso.",
+      "keywords": [
+        "interes",
+        "datos"
+      ],
+      "prompt_ia": "Stack of coins growing exponentially over calendar pages",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Solicita este beneficio solo ante una emergencia extrema. Sigue a Plata con Datos para proteger tu bolsillo con información real.",
+      "keywords": [
+        "tranquilidad",
+        "tiempo"
+      ],
+      "prompt_ia": "A person calmly managing financial budget on a digital tablet with clear graphs",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "creditos",
+    "periodo de gracia",
+    "finanzas personales",
+    "intereses",
+    "bancos",
+    "deudas"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_2",
+      "motivo": "El cálculo del nuevo saldo depende de la tasa de interés, la cual no está declarada en el texto. Con una tasa realista en Colombia del dos por ciento mensual y considerando la capitalización de intereses mencionada más adelante, el saldo acumulado tras seis meses es de once millones doscientos sesenta y un mil seiscientos veinticuatro pesos."
+    }
+  ],
+  "id": "fin_219",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

@@ -1,0 +1,221 @@
+{
+  "titulo": "Cómo diversificar en renta fija entre plazos cortos y largos",
+  "titulos_alternativos": [
+    "Estrategias de renta fija para proteger tus ahorros hoy",
+    "Plazos cortos o largos: dónde conviene poner tu plata"
+  ],
+  "tema": "Estrategia de diversificación en renta fija comparando plazos cortos frente a plazos largos",
+  "texto_portada": "RENTA FIJA\nINTELIGENTE",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tu CDT a cinco años podría costarte una fortuna. Crees que aseguraste una tasa de interés excelente sin correr ningún riesgo. Sin embargo, las condiciones del mercado cambian constantemente y tu capital puede quedar atrapado ganando rendimientos mediocres mientras la inflación sube. Al mismo tiempo, si dejas toda tu plata en plazos de tres meses, vives con el estrés constante de no saber cuánto te pagarán al renovar. La mayoría de ahorradores comete el error de elegir un solo plazo para todo su capital. Ponen diez millones de pesos a un año completo y celebran la tranquilidad momentánea. Pero la renta fija no funciona como una apuesta de todo o nada. Si entiendes cómo combinar plazos cortos con plazos largos, proteges tu bolsillo contra caídas de tasas y mantienes liquidez para cualquier emergencia cotidiana.",
+      "keywords": [
+        "dinero",
+        "inversion",
+        "estres"
+      ],
+      "prompt_ia": "A worried investor looking at financial charts representing fixed income and inflation terms.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "La renta fija no significa rentabilidad congelada para siempre. Cuando inviertes en un título bancario o en bonos del gobierno, estás prestando tu plata a cambio de un rendimiento pactado. El factor decisivo en este juego es la duración. El plazo determina dos cosas cruciales para tu billetera. Primero, la rapidez con la que puedes recuperar tu dinero sin pagar sanciones. Segundo, la exposición a las decisiones de los bancos centrales sobre los tipos de interés. Si la tasa de referencia sube, las nuevas opciones en el mercado pagan más por tu capital. Si la tasa baja, los títulos antiguos con rentabilidad alta se convierten en un tesoro. Muchos inversionistas colombianos ignoran este mecanismo. Guardan sus cesantías o ahorros en la primera opción que les ofrece el banco sin analizar el horizonte temporal. Ese desconocimiento genera pérdidas invisibles pero continuas.",
+      "keywords": [
+        "banco",
+        "interes",
+        "tiempo"
+      ],
+      "prompt_ia": "A wooden hourglass sitting beside financial contract documents and bank deposit certificates.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Analicemos a fondo la opción del plazo corto. Hablamos de comprometer tu capital a noventa o ciento ochenta días. La gran ventaja de este esquema es la flexibilidad rápida. Si necesitas dinero para reparar el carro o pagar la matrícula, la plata regresa a tu cuenta en poco tiempo. Sin embargo, existe un peligro silencioso llamado riesgo de reinversión. Supongamos que hoy abres un título que te paga el doce por ciento anual durante tres meses. Cuando se vence el plazo, el mercado bajó la tasa al ocho por ciento. Tus ganancias cayeron de golpe y no tienes forma de congelar el rendimiento anterior. En un periodo de doce meses, renovar cuatro veces seguidas a tasas descendentes castiga severamente tu presupuesto final. Los plazos cortos protegen tu liquidez inmediata, pero dejan la puerta abierta a retornos desfavorables si la economía frena sus tasas.",
+      "keywords": [
+        "inflacion",
+        "ahorro",
+        "salario"
+      ],
+      "prompt_ia": "A person checking a banking mobile app on a smartphone inside a brightly lit modern apartment.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Caída de tasa en renovaciones cortas",
+        "etiquetas": [
+          "Trimestre uno",
+          "Trimestre dos",
+          "Trimestre tres",
+          "Trimestre cuatro"
+        ],
+        "valores": [
+          12,
+          10,
+          9,
+          8
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Veamos ahora la otra cara de la moneda con los plazos largos. Comprometer tus ahorros a tres o cinco años garantiza la misma tasa de interés durante todo el trayecto. Si logras asegurar un once por ciento anual durante tres años, mantendrás ese cobro fijo aunque el país enfrente reducciones drásticas de tasas. La tranquilidad de recibir ingresos constantes es enorme. Sin embargo, el riesgo aquí se llama costo de oportunidad y falta de liquidez. Si surge una emergencia familiar grave o aparece un negocio inmobiliario de oportunidad, tu plata está atrapada. Salir antes de tiempo implica penalizaciones dinerarias drásticas por parte de la entidad financiera. Además, si la inflación se dispara inesperadamente al catorce por ciento, tu rendimiento real se vuelve negativo. Tu dinero pierde poder de compra mientras observas el contrato sin poder moverte.",
+      "keywords": [
+        "presupuesto",
+        "monedas",
+        "deuda"
+      ],
+      "prompt_ia": "A closed glass jar filled with coins locked with a heavy metal padlock on a desk.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Rendimiento congelado a cinco años",
+        "etiquetas": [
+          "Tasa fija asegurada al año"
+        ],
+        "valores": [
+          11
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "Para tomar decisiones inteligentes debes mirar la curva de rendimientos. En tiempos normales, un plazo largo paga más que un plazo corto porque asumes más incertidumbre al prestar a mayor tiempo. Sin embargo, existen momentos económicos raros donde ocurre una inversión de la curva. En esas etapas, depositar la plata a noventa días paga más que dejarla guardada tres años. Esto ocurre cuando las autoridades financieras buscan frenar el gasto de golpe subiendo las tasas de corto plazo. Si no revisas estos datos, cometes el error de dejar dinero amarrado a largo plazo ganando menos que las cuentas de ahorro de liquidez diaria. La curva de rendimientos es el mapa que te dice cuándo conviene amarrar tasas elevadas por años y cuándo es preferible esperar en plazos cortos. Un inversionista informado analiza esta cifra antes de firmar cualquier documento.",
+      "keywords": [
+        "datos",
+        "calculadora",
+        "bolsa"
+      ],
+      "prompt_ia": "A financial data graph displayed on a sleek laptop screen showing yield curves in blue and red.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Aquí aparece la primera solución profesional conocida como la estrategia de la escalera. En lugar de meter diez millones de pesos en un solo certificado a un año, divides tu capital en cuatro partes iguales de dos millones quinientos mil pesos. Colocas la primera parte a tres meses, la segunda a seis meses, la tercera a nueve meses y la cuarta a doce meses. Cada tres meses recibirás un vencimiento con dinero disponible más sus intereses. Si no necesitas usar esa plata para un imprevisto, la reinviertes inmediatamente al plazo más largo de un año. De esta forma construyes una rueda continua donde siempre tienes liquidez cercana y al mismo tiempo aprovechas las tasas de plazos mayores. Esta técnica reduce drásticamente el riesgo de equivocar el momento del mercado y equilibra perfectamente el flujo de caja.",
+      "keywords": [
+        "meta",
+        "tranquilidad",
+        "casa"
+      ],
+      "prompt_ia": "Four small stacks of coins arranged in ascending order like staircase steps on a table.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Estrategia de escalera dividida",
+        "etiquetas": [
+          "Tres meses",
+          "Seis meses",
+          "Nueve meses",
+          "Doce meses"
+        ],
+        "valores": [
+          2500000,
+          2500000,
+          2500000,
+          2500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "La segunda alternativa avanzada se llama estrategia de barra o mancuerna. Aquí ignoras los plazos medianos de un año y concentras tus recursos en los dos extremos del espectro. Ubicas un cuarenta por ciento de tu capital en fondos de liquidez inmediata o títulos de muy corto plazo para cubrir gastos operacionales y emergencias. El sesenta por ciento restante lo colocas en bonos o títulos a tres o cinco años para amarrar la rentabilidad más alta posible durante mucho tiempo. Esta estructura te da dos beneficios simultáneos. Tienes un escudo protector disponible hoy mismo y una máquina de generar intereses blindada para el futuro. Si las tasas caen bruscamente, el tramo largo protege tu patrimonio. Si surge una oportunidad de inversión atractiva, usas la porción líquida sin pagar penalizaciones por retiro anticipado.",
+      "keywords": [
+        "emprender",
+        "trabajo",
+        "familia"
+      ],
+      "prompt_ia": "A visual balanced scale showing liquid cash on one side and long term bond certificates on the other.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "Hagamos un cálculo comparativo para ver el impacto real en pesos. Imagina un capital total de veinte millones de pesos invertidos durante un periodo de tres años. Si dejas todo el dinero en plazos cortos renovables y las tasas caen progresivamente del doce al seis por ciento, promediando un nueve por ciento anual, tus intereses acumulados rondarán apenas cinco millones cuatrocientos mil pesos. Si aplicas una combinación equilibrada mediante la estrategia de escalera amarrando una tasa promedio del once por ciento anual, obtienes seis millones seiscientos mil pesos en ganancias totales. La diferencia de un millón doscientos mil pesos demuestra que la estrategia supera al azar. No se trata de adivinar el futuro de la economía nacional. Se trata de estructurar un portafolio que funcione bien en cualquier escenario posible. Proteger tu patrimonio requiere orden numérico y paciencia constante.",
+      "keywords": [
+        "datos",
+        "monedas",
+        "inversion"
+      ],
+      "prompt_ia": "A clean spreadsheet page with mathematical formulas and currency symbols on a wooden desk.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Ganancia acumulada en tres años",
+        "etiquetas": [
+          "Todo a plazo corto",
+          "Estrategia diversificada"
+        ],
+        "valores": [
+          5400000,
+          6600000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Controlar el vencimiento de tus inversiones transforma completamente la estabilidad de tu presupuesto. No le regales tus rendimientos a la improvisación ni dejes tu plata estancada por temor. Revisa hoy mismo los vencimientos de tus títulos bancarios y evalúa si necesitas armar tu propia escalera de ahorro. Si este análisis financiero con datos reales te ayudó a ver más claro el panorama de la renta fija, suscríbete al canal ahora mismo. Sigue aprendiendo a tomar decisiones con números claros para que tu dinero trabaje siempre a tu favor.",
+      "keywords": [
+        "tranquilidad",
+        "dinero"
+      ],
+      "prompt_ia": "A happy person looking at financial growth graphs on a modern computer display in a cozy home office.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "renta fija",
+    "cdt",
+    "inversiones colombia",
+    "diversificacion",
+    "educacion financiera",
+    "ahorro inteligente",
+    "finanzas personales"
+  ],
+  "verificacion": [
+    {
+      "seccion": "punto_7",
+      "motivo": "Si un capital de veinte millones de pesos se invierte durante tres años a plazos cortos y la tasa cae del doce al seis por ciento anual (con un promedio del nueve por ciento anual), los intereses totales son cinco millones cuatrocientos mil pesos, no cuatro millones. Si con la estrategia de escalera se amarra una tasa promedio del once por ciento anual durante los tres años, los intereses suman seis millones seiscientos mil pesos, no seis millones quinientos mil pesos. Por tanto, la diferencia es de un millón doscientos mil pesos y no de dos millones quinientos mil pesos."
+    }
+  ],
+  "id": "fin_222",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

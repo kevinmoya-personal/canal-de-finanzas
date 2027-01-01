@@ -1,0 +1,118 @@
+{
+  "titulo": "El engaño del arriendo barato que arruina tu bolsillo",
+  "titulos_alternativos": [
+    "Por qué caes en la trampa del arriendo rebajado",
+    "El error al buscar arriendo que te cuesta millones"
+  ],
+  "tema": "Efecto de anclaje de precios en el alquiler de vivienda",
+  "texto_portada": "FALSO DESCUENTO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Ese arriendo rebajado te sacará más plata mensual. Ves un apartamento de tres millones rebajado a dos millones y medio. Crees que ganaste, pero caíste en una trampa.",
+      "keywords": [
+        "casa",
+        "dinero"
+      ],
+      "prompt_ia": "A person looking confused at an apartment rental contract on a wooden table.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Tu mente se engancha al primer precio que observa. Ese número inicial inflado funciona como un ancla mental. Si el dueño baja el costo, sientes que ahorras aunque siga estando caro.",
+      "keywords": [
+        "estres",
+        "presupuesto"
+      ],
+      "prompt_ia": "Close up of a glowing anchor metaphor inside a glowing human head silhouette.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Los datos muestran la realidad del mercado. Un apartamento promedio debería costar dos millones de pesos. Pagar dos millones y medio por el efecto del anclaje te cuesta medio millón extra cada mes.",
+      "keywords": [
+        "datos",
+        "calculadora"
+      ],
+      "prompt_ia": "A digital calculator displaying financial figures next to house keys.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Comparativa de arriendo mensual",
+        "etiquetas": [
+          "Precio real",
+          "Precio anclado"
+        ],
+        "valores": [
+          2000000,
+          2500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Tampoco sumas la cuota de administración al presupuesto mensual. Una cuota de cuatrocientos mil pesos suma casi cinco millones de pesos al año al costo total del arriendo.",
+      "keywords": [
+        "salario",
+        "deuda"
+      ],
+      "prompt_ia": "A person holding a monthly utility bill and monthly fee receipt.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Gasto anual en administración",
+        "etiquetas": [
+          "Costo extra al año"
+        ],
+        "valores": [
+          4800000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Compara siempre propiedades similares en la misma zona antes de firmar. No te dejes engañar por ilusiones de descuento. Suscríbete a Plata con Datos para cuidar tu dinero.",
+      "keywords": [
+        "tranquilidad",
+        "ciudad"
+      ],
+      "prompt_ia": "A smiling person walking happily in a modern city neighborhood.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "arriendo",
+    "finanzas personales",
+    "bienes raices",
+    "anclaje de precios",
+    "ahorro"
+  ],
+  "verificacion": [],
+  "id": "fin_220",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
