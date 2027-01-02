@@ -1,0 +1,120 @@
+{
+  "titulo": "El costo oculto de enviar dinero al exterior para invertir",
+  "titulos_alternativos": [
+    "Las comisiones bancarias devoran tus inversiones fuera del país",
+    "Por qué enviar giros internacionales destruye tus ganancias"
+  ],
+  "tema": "Finanzas personales e inversión internacional",
+  "texto_portada": "GIROS OCULTOS\nTE DEVORAN",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Enviar dólares al exterior devora tus ganancias iniciales. Crees que inviertes en la bolsa global, pero las comisiones bancarias y la tasa de cambio se quedan con tu plata antes de empezar.",
+      "keywords": [
+        "inversion",
+        "banco"
+      ],
+      "prompt_ia": "A close up of a smartphone displaying an international wire transfer application, clean modern style",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si envías montos de cien dólares, una comisión fija de treinta dólares te quita el treinta por ciento de tu plata de inmediato.",
+      "keywords": [
+        "dinero",
+        "calculadora"
+      ],
+      "prompt_ia": "A calculator sitting beside small stacks of dollar bills on a dark wooden office table",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pérdida inmediata por envío pequeño",
+        "etiquetas": [
+          "Capital perdido en comisión"
+        ],
+        "valores": [
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "Ahí no termina el cobro. El banco aplica un margen en la tasa de cambio que resta otro tres por ciento en silencio sin que te des cuenta.",
+      "keywords": [
+        "monedas",
+        "estres"
+      ],
+      "prompt_ia": "A worried young Latin professional analyzing bank transaction statements on a tablet screen",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Hacer envíos mensuales multiplica esa pérdida. Es mejor agrupar tus ahorros en giros más grandes para recortar el impacto del cobro fijo a menos del dos por ciento.",
+      "keywords": [
+        "ahorro",
+        "presupuesto"
+      ],
+      "prompt_ia": "A piggy bank placed next to a notebook showing organized financial budget charts",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Costo relativo según frecuencia",
+        "etiquetas": [
+          "Giro mensual",
+          "Giro acumulado"
+        ],
+        "valores": [
+          30,
+          2
+        ],
+        "prefijo": "",
+        "sufijo": " %"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "No regales el fruto de tu trabajo por apresurar una inversión. Suscríbete a Plata con Datos y protege tus finanzas con cifras claras.",
+      "keywords": [
+        "trabajo",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A confident person reviewing clean financial growth charts on a laptop screen in a bright modern room",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "giros internacionales",
+    "inversión en el exterior",
+    "comisiones bancarias",
+    "ahorro",
+    "presupuesto",
+    "dólares"
+  ],
+  "verificacion": [],
+  "id": "fin_225",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

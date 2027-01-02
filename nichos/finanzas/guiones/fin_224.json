@@ -1,0 +1,123 @@
+{
+  "titulo": "Así cambia tu indemnización por despido según tu antigüedad",
+  "titulos_alternativos": [
+    "La verdad sobre el pago de tu indemnización por despido",
+    "¿Cuánta plata te deben pagar si te despiden sin justa causa?"
+  ],
+  "tema": "Indemnización por despido sin justa causa según el tiempo laborado",
+  "texto_portada": "TU DESPIDO\n¿CUÁNTO COBRAS?",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Un año más de trabajo cambia tu indemnización totalmente. Crees que el cálculo es igual siempre, pero el primer año vale mucho más que los siguientes.",
+      "keywords": [
+        "trabajo",
+        "dinero"
+      ],
+      "prompt_ia": "A concerned employee holding a formal employment termination notice inside a modern office space.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "En el primer año de contrato te corresponden treinta días de salario por despido sin justa causa. Si ganas dos millones de pesos, ese periodo vale el sueldo completo.",
+      "keywords": [
+        "salario",
+        "calculadora"
+      ],
+      "prompt_ia": "Hands placing paper currency notes neatly on top of a clean desk next to a calculator.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Pago por primer año laborado",
+        "etiquetas": [
+          "Días de sueldo"
+        ],
+        "valores": [
+          30
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "A partir del segundo año la regla cambia. Cada año adicional solo suma veinte días de salario a tu cheque. Proporcionalmente, cada nuevo año rinde menos.",
+      "keywords": [
+        "tiempo",
+        "datos"
+      ],
+      "prompt_ia": "An hourglass standing on a table with glowing calendar pages turning rapidly in the background.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Por eso, si sumas tres años en la empresa, no cobras noventa días. Te pagan treinta días del primero más cuarenta días por los dos siguientes.",
+      "keywords": [
+        "presupuesto",
+        "estres"
+      ],
+      "prompt_ia": "A professional analyzing financial documents with a marker pen on a modern wooden desk.",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Días pagados por año laborado",
+        "etiquetas": [
+          "Año uno",
+          "Año dos",
+          "Año tres"
+        ],
+        "valores": [
+          30,
+          20,
+          20
+        ],
+        "prefijo": "",
+        "sufijo": " días"
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisar tus números evita que te liquiden menos plata de la legal. Suscríbete a Plata con Datos para defender tu sueldo con cifras reales.",
+      "keywords": [
+        "tranquilidad",
+        "datos"
+      ],
+      "prompt_ia": "A confident person smiling while closing a laptop in a bright and calm room.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "indemnización",
+    "despido sin justa causa",
+    "finanzas personales",
+    "derecho laboral",
+    "liquidacion laboral",
+    "plata con datos",
+    "salario",
+    "ahorro"
+  ],
+  "verificacion": [],
+  "id": "fin_224",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

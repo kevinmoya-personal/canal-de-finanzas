@@ -1,0 +1,210 @@
+{
+  "titulo": "Presupuesto base cero para independientes con ingresos variables",
+  "titulos_alternativos": [
+    "Cómo organizar tus finanzas si ganas dinero de forma variable",
+    "El método de presupuesto definitivo para trabajadores independientes"
+  ],
+  "tema": "Presupuesto por base cero para profesionales independientes",
+  "texto_portada": "PRESUPUESTO BASE CERO",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "Tus ingresos variables quiebran tu bolsillo cada tres meses. Crees que un mes excelente compensa la falta de clientes del mes siguiente, pero la realidad destruye tu tranquilidad. Cuando trabajas por tu cuenta, la incertidumbre financiera no se resuelve ganando más dinero, sino cambiando la forma en que organizas lo que entra. El método tradicional de presupuesto fracasa porque asume que vas a recibir un sueldo fijo cada quince días. La solución es el presupuesto por base cero adaptado a independientes. Con este sistema no gastas esperando futuros pagos, sino que le asignas una tarea específica a cada peso que ya tienes en la mano. Hoy aprenderás la matemática exacta para estabilizar tus finanzas personales aunque tus facturas cambien todos los meses.",
+      "keywords": [
+        "estres",
+        "dinero",
+        "presupuesto"
+      ],
+      "prompt_ia": "A stressed freelancer looking at uneven stacks of cash and bills on a desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "El primer gran error del trabajador independiente es presupuestar con plata fantasma. Haces cuentas mentales sobre la factura que vas a cobrar la próxima semana o el proyecto que vas a entregar el próximo mes. Eso es una trampa mortal. El presupuesto por base cero empieza únicamente con el saldo real disponible hoy en tu cuenta de banco. Si hoy tienes tres millones de pesos, ese es exactamente tu punto de partida. No existen las promesas de pago ni las cuentas por cobrar dentro de esta plantilla. Al eliminar las proyecciones y trabajar solo con el dinero líquido presente, te proteges contra los cobros atrasados y los clientes que se demoran noventa días en pagar. La regla inicial es simple. Si el dinero no está en tu cuenta de banco en este momento, no existe para tu presupuesto.",
+      "keywords": [
+        "banco",
+        "datos",
+        "trabajo"
+      ],
+      "prompt_ia": "A freelancer looking at a banking mobile app showing account balance",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "La esencia del sistema de base cero es matemática pura. Tomas el dinero disponible hoy, le restas cada uno de los gastos que debes cubrir y el resultado al final del cálculo debe ser exactamente cero. Esto no significa que debes gastarte toda tu plata hasta quedar en cero en la billetera. Significa que ningún peso se queda flotando sin un propósito asignado. Si te ingresan cinco millones de pesos, repartes esa cifra exacta entre tus obligaciones. Cincuenta mil pesos para el transporte, dos millones para la vivienda, un millón para ahorro de emergencia y el resto para gastos diarios. Si al restar todos los rubros te quedan cuatrocientos mil pesos sueltos, no has terminado el presupuesto. Debes asignarles un destino final como la inversión o el pago anticipado de deudas.",
+      "keywords": [
+        "calculadora",
+        "presupuesto",
+        "ahorro"
+      ],
+      "prompt_ia": "A financial ledger showing equations reaching a balanced zero total",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Balance en base cero",
+        "etiquetas": [
+          "Ingreso Total",
+          "Gastos y Ahorro",
+          "Saldo Restante"
+        ],
+        "valores": [
+          5000000,
+          5000000,
+          0
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Para que este sistema funcione en un profesional independiente, necesitas construir un colchón de estabilidad dentro de tu presupuesto. Los ingresos fluctuantes generan angustia porque hay meses de bonanza seguidos por meses de escasez. Cuando cobres un contrato grande de diez millones de pesos, no aumentas tu nivel de vida de forma inmediata. En lugar de eso, alimentas tu cuenta de estabilidad. Esta cuenta actúa como un amortiguador financiero. Si tus gastos indispensables suman cuatro millones de pesos al mes, el objetivo de la cuenta de estabilidad es guardar lo necesario para cubrir los meses donde tus ventas caigan a cero. El método de base cero te obliga a destinar el excedente de los meses buenos a este fondo antes de autorizar cualquier gasto de entretenimiento o lujo innecesario.",
+      "keywords": [
+        "tranquilidad",
+        "monedas",
+        "deuda"
+      ],
+      "prompt_ia": "A glass jar labeled buffer fund filled with coins on a wooden desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_4",
+      "texto": "El siguiente paso consiste en organizar tus gastos por niveles de prioridad estrictos. El nivel uno corresponde a tu supervivencia absoluta. Aquí entran la comida de la semana, el arriendo de la vivienda, los servicios públicos y la salud. El nivel dos incluye el pago mínimo de tus deudas, los seguros y el ahorro obligatorio para impuestos. El nivel tres reúne el entretenimiento, las salidas a restaurantes y los gustos personales. Cuando preparas tu presupuesto de base cero al inicio del mes, vas llenando las casillas desde el nivel uno hacia abajo. Si tus gastos indispensables del nivel uno suman dos millones de pesos, los del nivel dos suman un millón y el nivel tres quinientos mil pesos, asignas la plata en ese orden. Si el dinero acumulado solo alcanza para los primeros niveles, el presupuesto se frena ahí de inmediato.",
+      "keywords": [
+        "casa",
+        "compras",
+        "presupuesto"
+      ],
+      "prompt_ia": "A pyramid chart illustrating prioritized budget buckets from essential to optional",
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Niveles de prioridad mensual",
+        "etiquetas": [
+          "Nivel 1 Básico",
+          "Nivel 2 Deudas",
+          "Nivel 3 Estilo"
+        ],
+        "valores": [
+          2000000,
+          1000000,
+          500000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_5",
+      "texto": "Como trabajador independiente debes separar completamente tus finanzas personales de las finanzas de tu actividad productiva. La forma más segura de lograrlo mediante el base cero es fijarte un sueldo mensual. Tu cuenta de negocios recibe los pagos de tus clientes y paga los costos operativos de tu labor. Luego, una vez al mes, transfieres un monto fijo hacia tu cuenta personal. Supongamos que te fijas un salario de tres millones de pesos. Tu presupuesto de base cero personal se realiza sobre esos tres millones de pesos exactos, no sobre la facturación total de tu emprendimiento. En los meses donde la empresa facture quince millones de pesos, tu sueldo personal sigue siendo de tres millones. El excedente se queda en la cuenta del negocio como reserva operativa para pagar equipos o contratistas.",
+      "keywords": [
+        "emprender",
+        "salario",
+        "banco"
+      ],
+      "prompt_ia": "An entrepreneur executing a bank transfer from business account to personal account",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Sueldo fijo mensual asignado",
+        "etiquetas": [
+          "Salario personal del independiente"
+        ],
+        "valores": [
+          3000000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_6",
+      "texto": "Los independientes suelen olvidar los gastos anuales e impuestos hasta que llega la fecha de pago y sufren un descuadre brutal. El presupuesto por base cero soluciona este problema mediante la reserva prorrateada. Si debes pagar tres millones de pesos de impuestos al año, la matemática te exige guardar doscientos cincuenta mil pesos cada mes. En tu presupuesto mensual, esos doscientos cincuenta mil pesos son un gasto obligatorio que va directo a una cuenta separada. Lo mismo aplica para las vacaciones, el mantenimiento de tus equipos de trabajo o las primas que quieras pagarte a ti mismo. Al convertir un pago anual enorme en doce cuotas mensuales pequeñas dentro de tu base cero, eliminas por completo los sustos financieros al cierre del año fiscal.",
+      "keywords": [
+        "tiempo",
+        "inflacion",
+        "calculadora"
+      ],
+      "prompt_ia": "A calendar showing monthly small savings accumulating for an annual tax bill",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Reserva mensual de impuestos",
+        "etiquetas": [
+          "Ahorro mensual prorrateado"
+        ],
+        "valores": [
+          250000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_7",
+      "texto": "¿Qué debes hacer cuando llega un mes con ingresos excepcionales? Es fácil caer en la tentación de aumentar el gasto diario o comprar aparatos costosos. En el presupuesto por base cero, los excedentes de facturación tienen reglas de asignación previas. El primer destino de la plata sobrante es completar el fondo de estabilidad hasta alcanzar mínimo seis meses de gastos operativos. Si ese fondo ya está lleno, el siguiente porcentaje se envía a inversiones de largo plazo para tu jubilación. Solo un porcentaje menor, como el diez por ciento del excedente, se destina a premios inmediatos o gustos personales. Definir este destino antes de recibir el dinero evita que la emoción del momento malgaste meses de esfuerzo y trabajo duro.",
+      "keywords": [
+        "inversion",
+        "jubilacion",
+        "meta"
+      ],
+      "prompt_ia": "A person looking at growth charts representing long term investments",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Manejar ingresos fluctuantes no tiene por qué significar vivir en el estrés constante. Al aplicar el presupuesto por base cero le quitas la emoción al dinero y dejas que la matemática proteja tu estabilidad. Bautizar cada peso que entra a tu cuenta antes de gastarlo te da el control total de tu trabajo independiente. Empieza hoy a revisar tus saldos reales y elimina las suposiciones de tus finanzas. Suscríbete a Plata con Datos para dominar la matemática detrás de tus decisiones financieras. Deja un comentario contándonos cómo administras tus ingresos variables y comparte este video con otro profesional independiente que necesite ordenar su bolsillo.",
+      "keywords": [
+        "tranquilidad",
+        "datos",
+        "ahorro"
+      ],
+      "prompt_ia": "A confident freelancer smiling while organizing finances on a clean desk",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "presupuesto base cero",
+    "ingresos variables",
+    "finanzas para independientes",
+    "ahorro freelancer",
+    "presupuesto personal",
+    "plata con datos"
+  ],
+  "verificacion": [],
+  "id": "fin_226",
+  "formato": "largo",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}

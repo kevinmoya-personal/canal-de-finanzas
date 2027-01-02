@@ -1,0 +1,127 @@
+{
+  "titulo": "El costo oculto de tener activo un sobregiro bancario",
+  "titulos_alternativos": [
+    "Por qué el sobregiro bancario reduce tu dinero sin usarlo",
+    "El cobro invisible en tu cuenta que deberías cancelar hoy"
+  ],
+  "tema": "Cobros por mantenimiento de cupo de sobregiro bancario",
+  "texto_portada": "SOBREGIRO\nTE COBRA",
+  "secciones": [
+    {
+      "nombre": "hook",
+      "texto": "El cupo de sobregiro no te cobra solo por estar disponible en tu cuenta. Únicamente genera costos cuando usas más dinero del que tienes. Crees que es un respaldo de emergencia, pero al activarse se convierte en un crédito costoso.",
+      "keywords": [
+        "banco",
+        "dinero"
+      ],
+      "prompt_ia": "A close up of a hand holding a smartphone with a banking application showing balance deduction warnings.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_1",
+      "texto": "Si tu producto bancario incluye una cuota de manejo de quince mil pesos cada mes, al año regalas ciento ochenta mil pesos por mantener servicios que tal vez no aprovechas.",
+      "keywords": [
+        "calculadora",
+        "presupuesto"
+      ],
+      "prompt_ia": "A calculator next to Latin American banknotes and a monthly calendar highlighted in red.",
+      "grafica": {
+        "tipo": "numero",
+        "titulo": "Gasto anual por cupo sin uso",
+        "etiquetas": [
+          "Costo acumulado en doce meses"
+        ],
+        "valores": [
+          180000
+        ],
+        "prefijo": "$",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_2",
+      "texto": "El problema grave ocurre cuando usas ese cupo por accidente. Las tasas de interés del sobregiro están entre las más altas del mercado, cercanas al tope de usura. Cada día de uso suma intereses diarios y cobros que encarecen rápidamente tu deuda.",
+      "keywords": [
+        "interes",
+        "deuda"
+      ],
+      "prompt_ia": "A stressed person looking at an unexpected bank statement credit charge on paper.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "punto_3",
+      "texto": "Si mantienes ese cupo por miedo, tu presupuesto pierde eficiencia. Un fondo de emergencia en una cuenta de ahorro te da tranquilidad sin pagar comisiones absurdas al banco.",
+      "keywords": [
+        "ahorro",
+        "tranquilidad"
+      ],
+      "prompt_ia": "A glass piggy bank full of coins sitting safely on a wooden desk next to a notebook.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    },
+    {
+      "nombre": "cierre",
+      "texto": "Revisa tu extracto bancario y cancela los cupos que no utilizas. Suscríbete a Plata con Datos para defender tu presupuesto con cifras reales.",
+      "keywords": [
+        "datos",
+        "salario"
+      ],
+      "prompt_ia": "A modern digital screen displaying financial statistics and growth charts in a clean office setting.",
+      "grafica": {
+        "tipo": "ninguna",
+        "titulo": "",
+        "etiquetas": [],
+        "valores": [],
+        "prefijo": "",
+        "sufijo": ""
+      }
+    }
+  ],
+  "tags": [
+    "finanzas personales",
+    "sobregiro bancario",
+    "cuota de manejo",
+    "ahorro de dinero",
+    "bancos colombia",
+    "consejos financieros",
+    "plata con datos"
+  ],
+  "verificacion": [
+    {
+      "seccion": "hook",
+      "motivo": "En Colombia, los cupos de sobregiro preaprobados en cuentas bancarias no cobran comisiones mensuales ni cuotas por el solo hecho de tenerlos disponibles sin usarlos; únicamente generan cobros de intereses y comisiones cuando se efectúa un sobregiro."
+    },
+    {
+      "seccion": "punto_1",
+      "motivo": "Los bancos en Colombia no cobran una cuota fija mensual por mantener un cupo de sobregiro sin usar. Para mantener la validez de la cifra y el cálculo de ciento ochenta mil pesos al año (quince mil pesos por doce meses), la sección debe contextualizarse a un costo fijo real de manejo de cuenta o tarifa del producto."
+    },
+    {
+      "seccion": "punto_2",
+      "motivo": "Afirmar que un descuido de dos días duplica el costo es matemáticamente falso e irreal para el mercado colombiano, donde la tasa de sobregiro está limitada por el tope de usura (alrededor del dos coma cinco por ciento mensual), cobrando un interés proporcional por cada día de uso."
+    }
+  ],
+  "id": "fin_223",
+  "formato": "short",
+  "estado": "pendiente",
+  "proveedor": "gemini"
+}
